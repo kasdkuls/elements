@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <index>
 	<info>
 		<name>Supplements</name>
@@ -57,6 +57,8 @@
 		<file name="quests-from-the-infinite-staircase.index" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/quests-from-the-infinite-staircase.index" />
 		<file name="astarions-book-of-hungers.index" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/astarions-book-of-hungers.index" />
 		<file name="netherils-fall.index" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/netherils-fall.index" />
+		<file name="forgotten-realms-heroes-of-faerun.index" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/forgotten-realms-heroes-of-faerun.index" />
+		<file name="forgotten-realms-adventures-in-faerun.index" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/forgotten-realms-adventures-in-faerun.index" />
 
 		<file name="adventurers-league.index" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/adventurers-league.index" />
 		<file name="dnd-beyond.index" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/dnd-beyond.index" />
