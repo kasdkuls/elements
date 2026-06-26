@@ -1,11 +1,11 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Epic Boon Feats</name>
 		<description>Epic Boon Feats from Eberron: Forge of the Artificer.</description>
 		<author url="https://marketplace.dndbeyond.com/category/5147000?pid=DB5147000/">Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="feats-epic-boons.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/eberron-forge-of-the-artificer/feats/feats-epic-boons.xml" />
+			<file name="feats-epic-boons.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/eberron-forge-of-the-artificer/feats/feats-epic-boons.xml" />
 		</update>
 	</info>
 		
@@ -19,7 +19,7 @@
 			<p class="flavor">Epic Boon Feat (Prerequisite: Level 19+, Eberron Campaign)</p>
 			<p>You gain the following benefits.</p>
 			<p class="indent"><b><i>Ability Score Increase.</i></b> Increase one ability score of your choice by 1, to a maximum of 30.</p>
-			<p class="indent"><b><i>Aberrant Magic.</i></b> Choose a level 8 or lower spell from the Sorcerer spell list or a spell from the Siberys Dragonmark Spells table (the table includes dragonmark suggestions if you’d like to associate a spell with one of the marks). You always have that spell prepared. You can cast it once without a spell slot or spell components, and you regain the ability to cast it in that way when you finish a Short or Long Rest. You can also cast this spell using any spell slots you have of the appropriate level. Intelligence, Wisdom, or Charisma is your spellcasting ability for this spell (choose when you gain this feat).</p>
+			<p class="indent"><b><i>Aberrant Magic.</i></b> Choose a level 8 or lower spell from the Sorcerer spell list or a spell from the Siberys Dragonmark Spells table (the table includes dragonmark suggestions if youâ€™d like to associate a spell with one of the marks). You always have that spell prepared. You can cast it once without a spell slot or spell components, and you regain the ability to cast it in that way when you finish a Short or Long Rest. You can also cast this spell using any spell slots you have of the appropriate level. Intelligence, Wisdom, or Charisma is your spellcasting ability for this spell (choose when you gain this feat).</p>
 			<h5>SIBERYS DRAGONMARK SPELLS</h5>
 			<table>
 				<thead>
@@ -50,7 +50,7 @@
 		<compendium display="false" />
 		<supports>Boon of Siberys</supports>
 		<description>
-			<p>Choose a level 8 or lower spell from the Sorcerer spell list or a spell from the Siberys Dragonmark Spells table (the table includes dragonmark suggestions if you’d like to associate a spell with one of the marks). You always have that spell prepared. You can cast it once without a spell slot or spell components, and you regain the ability to cast it in that way when you finish a Short or Long Rest. You can also cast this spell using any spell slots you have of the appropriate level. Intelligence is your spellcasting ability for this spell.</p>
+			<p>Choose a level 8 or lower spell from the Sorcerer spell list or a spell from the Siberys Dragonmark Spells table (the table includes dragonmark suggestions if youâ€™d like to associate a spell with one of the marks). You always have that spell prepared. You can cast it once without a spell slot or spell components, and you regain the ability to cast it in that way when you finish a Short or Long Rest. You can also cast this spell using any spell slots you have of the appropriate level. Intelligence is your spellcasting ability for this spell.</p>
 			<h5>SIBERYS DRAGONMARK SPELLS</h5>
 			<table>
 				<thead>
@@ -78,7 +78,7 @@
 		<compendium display="false" />
 		<supports>Boon of Siberys</supports>
 		<description>
-			<p>Choose a level 8 or lower spell from the Sorcerer spell list or a spell from the Siberys Dragonmark Spells table (the table includes dragonmark suggestions if you’d like to associate a spell with one of the marks). You always have that spell prepared. You can cast it once without a spell slot or spell components, and you regain the ability to cast it in that way when you finish a Short or Long Rest. You can also cast this spell using any spell slots you have of the appropriate level. Wisdom is your spellcasting ability for this spell.</p>
+			<p>Choose a level 8 or lower spell from the Sorcerer spell list or a spell from the Siberys Dragonmark Spells table (the table includes dragonmark suggestions if youâ€™d like to associate a spell with one of the marks). You always have that spell prepared. You can cast it once without a spell slot or spell components, and you regain the ability to cast it in that way when you finish a Short or Long Rest. You can also cast this spell using any spell slots you have of the appropriate level. Wisdom is your spellcasting ability for this spell.</p>
 			<h5>SIBERYS DRAGONMARK SPELLS</h5>
 			<table>
 				<thead>
@@ -106,7 +106,7 @@
 		<compendium display="false" />
 		<supports>Boon of Siberys</supports>
 		<description>
-			<p>Choose a level 8 or lower spell from the Sorcerer spell list or a spell from the Siberys Dragonmark Spells table (the table includes dragonmark suggestions if you’d like to associate a spell with one of the marks). You always have that spell prepared. You can cast it once without a spell slot or spell components, and you regain the ability to cast it in that way when you finish a Short or Long Rest. You can also cast this spell using any spell slots you have of the appropriate level. Charisma is your spellcasting ability for this spell.</p>
+			<p>Choose a level 8 or lower spell from the Sorcerer spell list or a spell from the Siberys Dragonmark Spells table (the table includes dragonmark suggestions if youâ€™d like to associate a spell with one of the marks). You always have that spell prepared. You can cast it once without a spell slot or spell components, and you regain the ability to cast it in that way when you finish a Short or Long Rest. You can also cast this spell using any spell slots you have of the appropriate level. Charisma is your spellcasting ability for this spell.</p>
 			<h5>SIBERYS DRAGONMARK SPELLS</h5>
 			<table>
 				<thead>
@@ -156,3 +156,4 @@
 		<supports>Symbol</supports>
 	</append>
 </elements>
+

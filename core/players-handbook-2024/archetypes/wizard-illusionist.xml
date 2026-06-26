@@ -1,12 +1,12 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<update version="0.0.1">
-		<file name="wizard-illusionist.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/core/players-handbook-2024/archetypes/wizard-illusionist.xml" />
+		<file name="wizard-illusionist.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/core/players-handbook-2024/archetypes/wizard-illusionist.xml" />
 		</update>
 	</info>
 
-	<element name="Illusionist" type="Archetype" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_WIZARD_ILLUSIONIST">
+	<element name="Illusionist" type="Archetype" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_WIZARD_ILLUSIONIST">
 		<supports>Wizard Subclass</supports>
 		<description>
 			<p class="flavor"><p class="flavor">Weave Subtle Spells of Deception</p></p>
@@ -27,7 +27,7 @@
 		</rules>
 	</element>
 
-	<element name="Level 3: Illusion Savant" type="Archetype Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_WIZARD_ILLUSIONIST_ILLUSION_SAVANT">
+	<element name="Level 3: Illusion Savant" type="Archetype Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_WIZARD_ILLUSIONIST_ILLUSION_SAVANT">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_WIZARD_ILLUSIONIST_ILLUSION_SAVANT</requirements>
 		<description>
 			<p>Choose two Wizard spells from the Illusion school, each of which must be no higher than level 2, and add them to your spellbook for free.</p>
@@ -46,7 +46,7 @@
 		</rules>
 	</element>
 
-	<element name="Level 3: Improved Illusions" type="Archetype Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_WIZARD_ILLUSIONIST_IMPROVED_ILLUSIONS">
+	<element name="Level 3: Improved Illusions" type="Archetype Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_WIZARD_ILLUSIONIST_IMPROVED_ILLUSIONS">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_WIZARD_ILLUSIONIST_IMPROVED_ILLUSIONS</requirements>
 		<description>
 			<p>You can cast Illusion spells without providing Verbal components, and if an Illusion spell you cast has a range of 10+ feet, the range increases by 60 feet.</p>
@@ -60,7 +60,7 @@
 		</rules>
 	</element>
 
-	<element name="Level 6: Phantasmal Creatures" type="Archetype Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_WIZARD_ILLUSIONIST_PHANTASMAL_CREATURES">
+	<element name="Level 6: Phantasmal Creatures" type="Archetype Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_WIZARD_ILLUSIONIST_PHANTASMAL_CREATURES">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_WIZARD_ILLUSIONIST_PHANTASMAL_CREATURES</requirements>
 		<description>
 			<p>You always have the <i>Summon Beast</i> and <i>Summon Fey</i> spells prepared. Whenever you cast either spell, you can change its school to Illusion, which causes the summoned creature to appear spectral. You can cast the Illusion version of each spell without expending a spell slot, but casting it without a slot halves the creature's Hit Points. Once you cast either spell without a spell slot, you must finish a Long Rest before you can cast the spell in that way again.</p>
@@ -74,11 +74,11 @@
 		</rules>
 	</element>
 
-	<element name="Level 10: Illusory Self" type="Archetype Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_WIZARD_ILLUSIONIST_ILLUSORY_SELF">
+	<element name="Level 10: Illusory Self" type="Archetype Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_WIZARD_ILLUSIONIST_ILLUSORY_SELF">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_WIZARD_ILLUSIONIST_ILLUSORY_SELF</requirements>
 		<description>
 			<p>When a creature hits you with an attack roll, you can take a Reaction to interpose an illusory duplicate of yourself between the attacker and yourself. The attack automatically misses you, then the illusion dissipates.</p>
-			<p class="indent">Once you use this feature, you can’t use it again until you finish a short or long rest.</p>
+			<p class="indent">Once you use this feature, you canâ€™t use it again until you finish a short or long rest.</p>
 		</description>
 		<sheet alt="Illusory Self" action="Reaction" usage="1/Short Rest">
 			<description>When a creature hits you with an attack roll, you can make it so the attack misses you instead. &#13;
@@ -86,7 +86,7 @@
 		</sheet>
 	</element>
 
-	<element name="Level 14: Illusory Reality" type="Archetype Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_WIZARD_ILLUSIONIST_ILLUSORY_REALITY">
+	<element name="Level 14: Illusory Reality" type="Archetype Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_WIZARD_ILLUSIONIST_ILLUSORY_REALITY">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_WIZARD_ILLUSIONIST_ILLUSORY_REALITY</requirements>
 		<description>
 			<p>You have learned to weave shadow magic into your illusions to give them a semi-reality. When you cast an Illusion spell with a spell slot, you can choose one inanimate, nonmagical object that is part of the illusion and make that object real. You can do this on your turn as a Bonus Action while the spell is ongoing. The object remains real for 1 minute, during which it can't deal damage or give any conditions. For example, you can create an illusion of a bridge over a chasm and then make it real and cross it.</p>
@@ -103,3 +103,4 @@
 	<element name="Illusory Self Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_WIZARD_ILLUSIONIST_ILLUSORY_SELF" />
 	<element name="Illusory Reality Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_WIZARD_ILLUSIONIST_ILLUSORY_REALITY" />
 </elements>
+

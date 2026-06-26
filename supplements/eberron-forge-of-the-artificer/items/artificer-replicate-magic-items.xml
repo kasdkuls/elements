@@ -1,11 +1,11 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Replicate Magic Items</name>
 		<description>Replicate Magic Items options from Eberron: Forge of the Artificer.</description>
 		<author url="https://marketplace.dndbeyond.com/category/5147000?pid=D5147000">Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="artificer-replicate-magic-items.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/eberron-forge-of-the-artificer/items/artificer-replicate-magic-items.xml" />
+			<file name="artificer-replicate-magic-items.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/eberron-forge-of-the-artificer/items/artificer-replicate-magic-items.xml" />
 		</update>
 	</info>
 
@@ -936,7 +936,7 @@
 				<tr><td>Ring of Jumping</td><td>Yes</td></tr>
 				<tr><td>Ring of Mind Shielding</td><td>Yes</td></tr>
 				<tr><td>Shield, +2</td><td>No</td></tr>
-				<tr><td>Uncommon Wondrous Item that isn’t cursed*</td><td>Varies</td></tr>
+				<tr><td>Uncommon Wondrous Item that isnâ€™t cursed*</td><td>Varies</td></tr>
 				<tr><td>Wand of the War Mage, +2</td><td>Yes</td></tr>
 				<tr><td>Weapon, +2</td><td>No</td></tr>
 				<tr><td>Wraps of Unarmed Power, +2</td><td>No</td></tr>
@@ -950,7 +950,7 @@
 				<tr><td>Armor, +2</td><td>No</td></tr>
 				<tr><td>Arrow-Catching Shield</td><td>Yes</td></tr>
 				<tr><td>Flame Tongue</td><td>Yes</td></tr>
-				<tr><td>Rare Wondrous Item that isn’t cursed*</td><td>Varies</td></tr>
+				<tr><td>Rare Wondrous Item that isnâ€™t cursed*</td><td>Varies</td></tr>
 				<tr><td>Ring of Free Action</td><td>Yes</td></tr>
 				<tr><td>Ring of Protection</td><td>Yes</td></tr>
 				<tr><td>Ring of the Ram</td><td>Yes</td></tr>
@@ -960,3 +960,4 @@
 	</element>
 
 </elements>
+

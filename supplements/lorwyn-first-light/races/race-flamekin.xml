@@ -1,11 +1,11 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Flamekin</name>
 		<description>The Flamekin species from Lorwyn: First Light.</description>
 		<author url="https://marketplace.dndbeyond.com/category/DBU4HPAC7">Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="race-flamekin.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/lorwyn-first-light/races/race-flamekin.xml" />
+			<file name="race-flamekin.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/lorwyn-first-light/races/race-flamekin.xml" />
 		</update>
 	</info>
 	
@@ -21,7 +21,7 @@
 			<h5>FLAMEKIN TRAITS</h5>
 			<ul class="unstyled" style="text-indent:-1em; margin-left:1em; margin-bottom:5px">
 				<li><strong>Creature Type:</strong> Humanoid</li>
-				<li><strong>Size:</strong> Medium (about 4–7 feet tall) or Small (about 2–4 feet tall), chosen when you select this species</li>
+				<li><strong>Size:</strong> Medium (about 4â€“7 feet tall) or Small (about 2â€“4 feet tall), chosen when you select this species</li>
 				<li><strong>Speed:</strong> 30 feet</li>
 			</ul>
 			<p>As a Flamekin, you have these special traits.</p>
@@ -110,3 +110,4 @@
 	<element name="Reach to the Blaze Replacement" type="Grants" source="Internal" id="ID_INTERNAL_LFL_RACIAL_TRAIT_REPLACEMENT_FLAMEKIN_REACH_TO_THE_BLAZE" />
 
 </elements>
+

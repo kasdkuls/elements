@@ -1,11 +1,11 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Creatures</name>
-		<description>Creatures statblocks from the Dungeon Master’s Guide 2024.</description>
+		<description>Creatures statblocks from the Dungeon Masterâ€™s Guide 2024.</description>
 		<author url="https://dndstore.wizards.com/us/en/product/1001494/2024-player-s-handbook-digital-plus-physical-bundle">Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="creatures.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/core/dungeon-masters-guide-2024/creatures.xml" />
+			<file name="creatures.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/core/dungeon-masters-guide-2024/creatures.xml" />
 		</update>
 	</info>
 
@@ -37,7 +37,7 @@
 			<h4 style="margin-top:5px">ACTIONS</h4>
 				<p><b><i>Multiattack.</i></b> The elemental makes two Thunderous Slam attacks.</p>
 				<p><b><i>Thunderous Slam.</i></b> <i>Melee Attack Roll:</i> +8, reach 10 ft.  <i>Hit:</i> 14 (2d8 + 5) Thunder damage.</p>
-				<p><b><i>Whirlwind. (Recharge 4–6)</i></b> <i>Strength Saving Throw:</i> DC 13, one Medium or smaller creature in the elemental's space.  <i>Failure:</i> 24 (4d10 + 2) Thunder damage, and the target is pushed up to 20 feet straight away from the elemental and has the Prone condition.  <i>Success:</i> Half damage only.</p>
+				<p><b><i>Whirlwind. (Recharge 4â€“6)</i></b> <i>Strength Saving Throw:</i> DC 13, one Medium or smaller creature in the elemental's space.  <i>Failure:</i> 24 (4d10 + 2) Thunder damage, and the target is pushed up to 20 feet straight away from the elemental and has the Prone condition.  <i>Success:</i> Half damage only.</p>
 		</description>
 	</element>
 	<element name="Animated Broom" type="Information" source="Monster Manual (2025)" id="ID_WOTC_MM25_INFORMATION_ANIMATED_BROOM_STATBLOCK">
@@ -67,7 +67,7 @@
 				<p><b><i>Slam.</i></b> <i>Melee Attack Roll:</i> +5, reach 5 ft.  <i>Hit:</i> 5 (1d4 + 3) Bludgeoning damage.</p>
 		</description>
 	</element>
-	<element name="Avatar of Death" type="Information" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_INFORMATION_AVATAR_OF_DEATH_STATBLOCK">
+	<element name="Avatar of Death" type="Information" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_INFORMATION_AVATAR_OF_DEATH_STATBLOCK">
 		<compendium display="false" />
 		<description>
 			<p style="margin-bottom:5px"><i>Medium Undead, Neutral Evil</i></p>
@@ -305,7 +305,7 @@
 				<p><b><i>Slam.</i></b> <i>Melee Attack Roll:</i> +7, reach 5 ft.  <i>Hit:</i> 13 (2d8 + 4) Bludgeoning damage plus 4 (1d8) Lightning damage.</p>
 		</description>
 	</element>
-	<element name="Giant Fly" type="Information" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_INFORMATION_GIANT_FLY_STATBLOCK">
+	<element name="Giant Fly" type="Information" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_INFORMATION_GIANT_FLY_STATBLOCK">
 		<compendium display="false" />
 		<description>
 			<p style="margin-bottom:5px"><i>Large Beast, Unaligned</i></p>
@@ -692,7 +692,8 @@
 			<h4 style="margin-top:5px">ACTIONS</h4>
 				<p><b><i>Multiattack.</i></b> The elemental makes two Slam attacks.</p>
 				<p><b><i>Slam.</i></b> <i>Melee Attack Roll:</i> +7, reach 5 ft.  <i>Hit:</i> 13 (2d8 + 4) Bludgeoning damage. If the target is a Medium or smaller creature, it has the Prone condition.</p>
-				<p><b><i>Whelm (Recharge 4–6).</i></b> <i>Strength Saving Throw:</i> DC 15, each creature in the elemental's space.  <i>Failure:</i> 22 (4d8 + 4) Bludgeoning damage. If the target is a Large or smaller creature, it has the Grappled condition (escape DC 14). Until the grapple ends, the target has the Restrained condition, is suffocating unless it can breathe water, and takes 9 (2d8) Bludgeoning damage at the start of each of the elemental's turns. The elemental can grapple one Large creature or up to two Medium or smaller creatures at a time with Whelm. As an action, a creature within 5 feet of the elemental can pull a creature out of it by succeeding on a DC 14 Strength (Athletics) check.  <i>Success:</i> Half damage only.</p>
+				<p><b><i>Whelm (Recharge 4â€“6).</i></b> <i>Strength Saving Throw:</i> DC 15, each creature in the elemental's space.  <i>Failure:</i> 22 (4d8 + 4) Bludgeoning damage. If the target is a Large or smaller creature, it has the Grappled condition (escape DC 14). Until the grapple ends, the target has the Restrained condition, is suffocating unless it can breathe water, and takes 9 (2d8) Bludgeoning damage at the start of each of the elemental's turns. The elemental can grapple one Large creature or up to two Medium or smaller creatures at a time with Whelm. As an action, a creature within 5 feet of the elemental can pull a creature out of it by succeeding on a DC 14 Strength (Athletics) check.  <i>Success:</i> Half damage only.</p>
 		</description>
 	</element>
 </elements>
+

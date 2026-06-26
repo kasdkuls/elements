@@ -1,22 +1,22 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Dragonborn</name>
-		<description>The Dragonborn species from the Player’s Handbook 2024.</description>
+		<description>The Dragonborn species from the Playerâ€™s Handbook 2024.</description>
 		<author url="https://dndstore.wizards.com/us/en/product/1001494/2024-player-s-handbook-digital-plus-physical-bundle">Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="race-dragonborn.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/core/players-handbook-2024/races/race-dragonborn.xml" />
+			<file name="race-dragonborn.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/core/players-handbook-2024/races/race-dragonborn.xml" />
 		</update>
 	</info>
 	
-	<element name="Dragonborn" type="Race" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_RACE_DRAGONBORN">
+	<element name="Dragonborn" type="Race" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_RACE_DRAGONBORN">
 		<description>
-			<p>The ancestors of dragonborn hatched from the eggs of chromatic and metallic dragons. One story holds that these eggs were blessed by the dragon gods Bahamut and Tiamat, who wanted to populate the multiverse with people created in their image. Another story claims that dragons created the first dragonborn without the gods’ blessings. Whatever their origin, dragonborn have made homes for themselves on the Material Plane.</p>
-			<p class="indent">Dragonborn look like wingless, bipedal dragons—scaly, bright-eyed, and thick-boned with horns on their heads—and their coloration and other features are reminiscent of their draconic ancestors.</p>
+			<p>The ancestors of dragonborn hatched from the eggs of chromatic and metallic dragons. One story holds that these eggs were blessed by the dragon gods Bahamut and Tiamat, who wanted to populate the multiverse with people created in their image. Another story claims that dragons created the first dragonborn without the godsâ€™ blessings. Whatever their origin, dragonborn have made homes for themselves on the Material Plane.</p>
+			<p class="indent">Dragonborn look like wingless, bipedal dragonsâ€”scaly, bright-eyed, and thick-boned with horns on their headsâ€”and their coloration and other features are reminiscent of their draconic ancestors.</p>
 			<h5>DRAGONBORN TRAITS</h5>
 			<ul class="unstyled" style="text-indent:-1em; margin-left:1em; margin-bottom:5px">
 				<li><strong>Creature Type:</strong> Humanoid</li>
-				<li><strong>Size:</strong> Medium (about 5–7 feet tall)</li>
+				<li><strong>Size:</strong> Medium (about 5â€“7 feet tall)</li>
 				<li><strong>Speed:</strong> 30 feet</li>
 			</ul>
 			<p>As a Dragonborn, you have these special traits.</p>
@@ -36,7 +36,7 @@
 			<p class="indent">You can use this Breath Weapon a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.</p>
 			<p class="indent"><strong><em>Damage Resistance.</em></strong> You have Resistance to the damage type determined by your Draconic Ancestry trait.</p>
 			<p class="indent"><strong><em>Darkvision.</em></strong> You have Darkvision with a range of 60 feet.</p>
-			<p class="indent"><strong><em>Draconic Flight.</em></strong> When you reach character level 5, you can channel draconic magic to give yourself temporary flight. As a Bonus Action, you sprout spectral wings on your back that last for 10 minutes or until you retract the wings (no action required) or have the Incapacitated condition. During that time, you have a Fly Speed equal to your Speed. Your wings appear to be made of the same energy as your Breath Weapon. Once you use this trait, you can’t use it again until you finish a Long Rest.</p>
+			<p class="indent"><strong><em>Draconic Flight.</em></strong> When you reach character level 5, you can channel draconic magic to give yourself temporary flight. As a Bonus Action, you sprout spectral wings on your back that last for 10 minutes or until you retract the wings (no action required) or have the Incapacitated condition. During that time, you have a Fly Speed equal to your Speed. Your wings appear to be made of the same energy as your Breath Weapon. Once you use this trait, you canâ€™t use it again until you finish a Long Rest.</p>
 		</description>
 		<sheet display="false" />
 		<rules>
@@ -57,7 +57,7 @@
 		</rules>
 	</element>
 
-	<element name="Draconic Ancestry" type="Racial Trait" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_DRACONIC_ANCESTRY">
+	<element name="Draconic Ancestry" type="Racial Trait" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_DRACONIC_ANCESTRY">
 		<requirements>!ID_INTERNAL_PHB24_RACIAL_TRAIT_REPLACEMENT_DRAGONBORN_DRACONIC_ANCESTRY</requirements>
 		<description>
 			<p>Your lineage stems from a dragon progenitor. Choose the kind of dragon from the Draconic Ancestors table. Your choice affects your Breath Weapon and Damage Resistance traits as well as your appearance.</p>
@@ -78,7 +78,7 @@
 			<select type="Racial Trait" name="Draconic Ancestry" supports="Draconic Ancestry 2024" />
 		</rules>
 	</element>
-	<element name="Black" type="Racial Trait" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_DRACONIC_ANCESTRY_BLACK">
+	<element name="Black" type="Racial Trait" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_DRACONIC_ANCESTRY_BLACK">
 		<supports>Draconic Ancestry 2024</supports>
 		<compendium display="false" />
 		<description>
@@ -88,7 +88,7 @@
 			<description>Your lineage stems from a Black Dragon. Your Draconic Ancestry damage type is Acid.</description>
 		</sheet>
 	</element>
-	<element name="Blue" type="Racial Trait" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_DRACONIC_ANCESTRY_BLUE">
+	<element name="Blue" type="Racial Trait" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_DRACONIC_ANCESTRY_BLUE">
 		<supports>Draconic Ancestry 2024</supports>
 		<compendium display="false" />
 		<description>
@@ -99,7 +99,7 @@
 		</sheet>
 	</element>
 
-	<element name="Brass" type="Racial Trait" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_DRACONIC_ANCESTRY_BRASS">
+	<element name="Brass" type="Racial Trait" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_DRACONIC_ANCESTRY_BRASS">
 		<supports>Draconic Ancestry 2024</supports>
 		<compendium display="false" />
 		<description>
@@ -109,7 +109,7 @@
 			<description>Your lineage stems from a Brass Dragon. Your Draconic Ancestry damage type is Fire.</description>
 		</sheet>
 	</element>
-	<element name="Bronze" type="Racial Trait" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_DRACONIC_ANCESTRY_BRONZE">
+	<element name="Bronze" type="Racial Trait" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_DRACONIC_ANCESTRY_BRONZE">
 		<supports>Draconic Ancestry 2024</supports>
 		<compendium display="false" />
 		<description>
@@ -119,7 +119,7 @@
 			<description>Your lineage stems from a Bronze Dragon. Your Draconic Ancestry damage type is Lightning.</description>
 		</sheet>
 	</element>
-	<element name="Copper" type="Racial Trait" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_DRACONIC_ANCESTRY_COPPER">
+	<element name="Copper" type="Racial Trait" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_DRACONIC_ANCESTRY_COPPER">
 		<supports>Draconic Ancestry 2024</supports>
 		<compendium display="false" />
 		<description>
@@ -129,7 +129,7 @@
 			<description>Your lineage stems from a Copper Dragon. Your Draconic Ancestry damage type is Acid.</description>
 		</sheet>
 	</element>
-	<element name="Gold" type="Racial Trait" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_DRACONIC_ANCESTRY_GOLD">
+	<element name="Gold" type="Racial Trait" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_DRACONIC_ANCESTRY_GOLD">
 		<supports>Draconic Ancestry 2024</supports>
 		<compendium display="false" />
 		<description>
@@ -139,7 +139,7 @@
 			<description>Your lineage stems from a Gold Dragon. Your Draconic Ancestry damage type is Fire.</description>
 		</sheet>
 	</element>
-	<element name="Green" type="Racial Trait" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_DRACONIC_ANCESTRY_GREEN">
+	<element name="Green" type="Racial Trait" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_DRACONIC_ANCESTRY_GREEN">
 		<supports>Draconic Ancestry 2024</supports>
 		<compendium display="false" />
 		<description>
@@ -149,7 +149,7 @@
 			<description>Your lineage stems from a Green Dragon. Your Draconic Ancestry damage type is Poison.</description>
 		</sheet>
 	</element>
-	<element name="Red" type="Racial Trait" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_DRACONIC_ANCESTRY_RED">
+	<element name="Red" type="Racial Trait" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_DRACONIC_ANCESTRY_RED">
 		<supports>Draconic Ancestry 2024</supports>
 		<compendium display="false" />
 		<description>
@@ -159,7 +159,7 @@
 			<description>Your lineage stems from a Red Dragon. Your Draconic Ancestry damage type is Fire.</description>
 		</sheet>
 	</element>
-	<element name="Silver" type="Racial Trait" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_DRACONIC_ANCESTRY_SILVER">
+	<element name="Silver" type="Racial Trait" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_DRACONIC_ANCESTRY_SILVER">
 		<supports>Draconic Ancestry 2024</supports>
 		<compendium display="false" />
 		<description>
@@ -169,7 +169,7 @@
 			<description>Your lineage stems from a Silver Dragon. Your Draconic Ancestry damage type is Cold.</description>
 		</sheet>
 	</element>
-	<element name="White" type="Racial Trait" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_DRACONIC_ANCESTRY_WHITE">
+	<element name="White" type="Racial Trait" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_DRACONIC_ANCESTRY_WHITE">
 		<supports>Draconic Ancestry 2024</supports>
 		<compendium display="false" />
 		<description>
@@ -180,7 +180,7 @@
 		</sheet>
 	</element>
 
-	<element name="Breath Weapon" type="Racial Trait" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_BREATH_WEAPON">
+	<element name="Breath Weapon" type="Racial Trait" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_BREATH_WEAPON">
 		<requirements>!ID_INTERNAL_PHB24_RACIAL_TRAIT_REPLACEMENT_DRAGONBORN_BREATH_WEAPON</requirements>
 		<description>
 			<p>When you take the Attack action on your turn, you can replace one of your attacks with an exhalation of magical energy in either a 15-foot Cone or a 30-foot Line that is 5 feet wide (choose the shape each time). Each creature in that area must make a Dexterity saving throw (DC 8 plus your Constitution modifier and Proficiency Bonus). On a failed save, a creature takes 1d10 damage of the type determined by your Draconic Ancestry trait. On a successful save, a creature takes half as much damage. This damage increases by 1d10 when you reach character levels 5 (2d10), 11 (3d10), and 17 (4d10).</p> 
@@ -208,68 +208,68 @@
 		</rules>
 	</element>
 
-	<element name="Breath Weapon (Black)" type="Racial Trait" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_BREATH_WEAPON_BLACK">
+	<element name="Breath Weapon (Black)" type="Racial Trait" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_BREATH_WEAPON_BLACK">
 		<compendium display="false" />
 		<sheet alt="Breath Weapon" action="Attack" usage="{{proficiency}}/Long Rest">
 			<description>You exhale magical energy in either a 15-foot Cone or a 30-foot Line that is 5 feet wide (choose the shape each time). Each creature in the area must make a Dexterity saving throw against a DC{{breath weapon:dc}}. On a failed save, a creature takes {{breath weapon:dice count}}d10 Acid damage, or half as much damage on a successful one.</description>
 		</sheet>
 	</element>
-	<element name="Breath Weapon (Blue)" type="Racial Trait" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_BREATH_WEAPON_BLUE">
+	<element name="Breath Weapon (Blue)" type="Racial Trait" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_BREATH_WEAPON_BLUE">
 		<compendium display="false" />
 		<sheet alt="Breath Weapon" action="Attack" usage="{{proficiency}}/Long Rest">
 			<description>You exhale magical energy in either a 15-foot Cone or a 30-foot Line that is 5 feet wide (choose the shape each time). Each creature in the area must make a Dexterity saving throw against a DC{{breath weapon:dc}}. On a failed save, a creature takes {{breath weapon:dice count}}d10 Lightning damage, or half as much damage on a successful one.</description>
 		</sheet>
 	</element>
-	<element name="Breath Weapon (Brass)" type="Racial Trait" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_BREATH_WEAPON_BRASS">
+	<element name="Breath Weapon (Brass)" type="Racial Trait" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_BREATH_WEAPON_BRASS">
 		<compendium display="false" />
 		<sheet alt="Breath Weapon" action="Attack" usage="{{proficiency}}/Long Rest">
 			<description>You exhale magical energy in either a 15-foot Cone or a 30-foot Line that is 5 feet wide (choose the shape each time). Each creature in the area must make a Dexterity saving throw against a DC{{breath weapon:dc}}. On a failed save, a creature takes {{breath weapon:dice count}}d10 Fire damage, or half as much damage on a successful one.</description>
 		</sheet>
 	</element>
-	<element name="Breath Weapon (Bronze)" type="Racial Trait" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_BREATH_WEAPON_BRONZE">
+	<element name="Breath Weapon (Bronze)" type="Racial Trait" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_BREATH_WEAPON_BRONZE">
 		<compendium display="false" />
 		<sheet alt="Breath Weapon" action="Attack" usage="{{proficiency}}/Long Rest">
 			<description>You exhale magical energy in either a 15-foot Cone or a 30-foot Line that is 5 feet wide (choose the shape each time). Each creature in the area must make a Dexterity saving throw against a DC{{breath weapon:dc}}. On a failed save, a creature takes {{breath weapon:dice count}}d10 Lightning damage, or half as much damage on a successful one.</description>
 		</sheet>
 	</element>
-	<element name="Breath Weapon (Copper)" type="Racial Trait" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_BREATH_WEAPON_COPPER">
+	<element name="Breath Weapon (Copper)" type="Racial Trait" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_BREATH_WEAPON_COPPER">
 		<compendium display="false" />
 		<sheet alt="Breath Weapon" action="Attack" usage="{{proficiency}}/Long Rest">
 			<description>You exhale magical energy in either a 15-foot Cone or a 30-foot Line that is 5 feet wide (choose the shape each time). Each creature in the area must make a Dexterity saving throw against a DC{{breath weapon:dc}}. On a failed save, a creature takes {{breath weapon:dice count}}d10 Acid damage, or half as much damage on a successful one.</description>
 		</sheet>
 	</element>
-	<element name="Breath Weapon (Gold)" type="Racial Trait" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_BREATH_WEAPON_GOLD">
+	<element name="Breath Weapon (Gold)" type="Racial Trait" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_BREATH_WEAPON_GOLD">
 		<compendium display="false" />
 		<sheet alt="Breath Weapon" action="Attack" usage="{{proficiency}}/Long Rest">
 			<description>You exhale magical energy in either a 15-foot Cone or a 30-foot Line that is 5 feet wide (choose the shape each time). Each creature in the area must make a Dexterity saving throw against a DC{{breath weapon:dc}}. On a failed save, a creature takes {{breath weapon:dice count}}d10 Fire damage, or half as much damage on a successful one.</description>
 		</sheet>
 	</element>
-	<element name="Breath Weapon (Green)" type="Racial Trait" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_BREATH_WEAPON_GREEN">
+	<element name="Breath Weapon (Green)" type="Racial Trait" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_BREATH_WEAPON_GREEN">
 		<compendium display="false" />
 		<sheet alt="Breath Weapon" action="Attack" usage="{{proficiency}}/Long Rest">
 			<description>You exhale magical energy in either a 15-foot Cone or a 30-foot Line that is 5 feet wide (choose the shape each time). Each creature in the area must make a Dexterity saving throw against a DC{{breath weapon:dc}}. On a failed save, a creature takes {{breath weapon:dice count}}d10 Poison damage, or half as much damage on a successful one.</description>
 		</sheet>
 	</element>
-	<element name="Breath Weapon (Red)" type="Racial Trait" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_BREATH_WEAPON_RED">
+	<element name="Breath Weapon (Red)" type="Racial Trait" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_BREATH_WEAPON_RED">
 		<compendium display="false" />
 		<sheet alt="Breath Weapon" action="Attack" usage="{{proficiency}}/Long Rest">
 			<description>You exhale magical energy in either a 15-foot Cone or a 30-foot Line that is 5 feet wide (choose the shape each time). Each creature in the area must make a Dexterity saving throw against a DC{{breath weapon:dc}}. On a failed save, a creature takes {{breath weapon:dice count}}d10 Fire damage, or half as much damage on a successful one.</description>
 		</sheet>
 	</element>
-	<element name="Breath Weapon (Silver)" type="Racial Trait" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_BREATH_WEAPON_SILVER">
+	<element name="Breath Weapon (Silver)" type="Racial Trait" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_BREATH_WEAPON_SILVER">
 		<compendium display="false" />
 		<sheet alt="Breath Weapon" action="Attack" usage="{{proficiency}}/Long Rest">
 			<description>You exhale magical energy in either a 15-foot Cone or a 30-foot Line that is 5 feet wide (choose the shape each time). Each creature in the area must make a Dexterity saving throw against a DC{{breath weapon:dc}}. On a failed save, a creature takes {{breath weapon:dice count}}d10 Cold damage, or half as much damage on a successful one.</description>
 		</sheet>
 	</element>
-	<element name="Breath Weapon (White)" type="Racial Trait" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_BREATH_WEAPON_WHITE">
+	<element name="Breath Weapon (White)" type="Racial Trait" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_BREATH_WEAPON_WHITE">
 		<compendium display="false" />
 		<sheet alt="Breath Weapon" action="Attack" usage="{{proficiency}}/Long Rest">
 			<description>You exhale magical energy in either a 15-foot Cone or a 30-foot Line that is 5 feet wide (choose the shape each time). Each creature in the area must make a Dexterity saving throw against a DC{{breath weapon:dc}}. On a failed save, a creature takes {{breath weapon:dice count}}d10 Cold damage, or half as much damage on a successful one.</description>
 		</sheet>
 	</element>
 
-	<element name="Draconic Resistance" type="Racial Trait" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_DAMAGE_RESISTANCE">
+	<element name="Draconic Resistance" type="Racial Trait" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_DAMAGE_RESISTANCE">
 		<requirements>!ID_INTERNAL_PHB24_RACIAL_TRAIT_REPLACEMENT_DRAGONBORN_DAMAGE_RESISTANCE</requirements>
 		<description>
 			<p>You have Resistance to the damage type determined by your Draconic Ancestry trait.</p>
@@ -289,10 +289,10 @@
 		</rules>
 	</element>
 
-	<element name="Draconic Flight" type="Racial Trait" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_DRACONIC_FLIGHT">
+	<element name="Draconic Flight" type="Racial Trait" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_DRACONIC_FLIGHT">
 		<requirements>!ID_INTERNAL_PHB24_RACIAL_TRAIT_REPLACEMENT_DRAGONBORN_DRACONIC_FLIGHT</requirements>
 		<description>
-			<p>When you reach character level 5, you can channel draconic magic to give yourself temporary flight. As a Bonus Action, you sprout spectral wings on your back that last for 10 minutes or until you retract the wings or have the Incapacitated condition. During that time, you have a Fly Speed equal to your Speed. Your wings appear to be made of the same energy as your Breath Weapon. Once you use this trait, you can’t use it again until you finish a Long Rest.</p>
+			<p>When you reach character level 5, you can channel draconic magic to give yourself temporary flight. As a Bonus Action, you sprout spectral wings on your back that last for 10 minutes or until you retract the wings or have the Incapacitated condition. During that time, you have a Fly Speed equal to your Speed. Your wings appear to be made of the same energy as your Breath Weapon. Once you use this trait, you canâ€™t use it again until you finish a Long Rest.</p>
 		</description>
 		<sheet action="Bonus Action" usage="{{proficiency}}/Long Rest">
 			<description>You sprout spectral wings on your back that last for 10 minutes or until you retract the wings (no action required) or have the Incapacitated condition. During that time, you have a Fly Speed of {{speed}}.</description>
@@ -307,3 +307,4 @@
 	<element name="Draconic Flight Trait Replacement" type="Grants" source="Internal" id="ID_INTERNAL_PHB24_RACIAL_TRAIT_REPLACEMENT_DRAGONBORN_DRACONIC_FLIGHT" />
 
 </elements>
+

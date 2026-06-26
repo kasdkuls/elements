@@ -1,9 +1,9 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Feats</name>
 		<update version="0.0.4">
-			<file name="feats.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/sigil-and-the-outlands/feats.xml" />
+			<file name="feats.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/sigil-and-the-outlands/feats.xml" />
 		</update>
 	</info>
 
@@ -347,3 +347,4 @@
 
 	<element name="Feat Unlocker" type="Grants" source="Sigil and the Outlands" id="ID_WOTC_SATO_GRANTS_FEAT_UNLOCKER" />
 </elements>
+

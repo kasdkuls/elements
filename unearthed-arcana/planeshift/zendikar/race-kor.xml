@@ -1,11 +1,11 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Kor</name>
 		<description>Kor Race from Planeshift: Zendikar</description>
 		<author url="https://media.wizards.com/2016/downloads/magic/Plane%20Shift%20Zendikar.pdf">Planeshift: Zendikar</author>
 		<update version="0.0.5">
-			<file name="race-kor.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/unearthed-arcana/planeshift/zendikar/race-kor.xml" />
+			<file name="race-kor.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/unearthed-arcana/planeshift/zendikar/race-kor.xml" />
 		</update>
 	</info>
 
@@ -62,3 +62,4 @@
 	</element>
 
 </elements>
+

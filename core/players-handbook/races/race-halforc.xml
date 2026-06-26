@@ -1,20 +1,20 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Half-Orc</name>
 		<update version="0.2.3">
-			<file name="race-halforc.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/core/players-handbook/races/race-halforc.xml" />
+			<file name="race-halforc.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/core/players-handbook/races/race-halforc.xml" />
 		</update>
 	</info>
-	<element name="Half-Orc" type="Race" source="Player’s Handbook" id="ID_RACE_HALFORC">
+	<element name="Half-Orc" type="Race" source="Playerâ€™s Handbook" id="ID_RACE_HALFORC">
 		<description>
 			<p class="flavor">Whether united under the leadership of a mighty warlock or having fought to a standstill after years of conflict, orc and human tribes sometimes form alliances, joining forces into a larger horde to the terror of civilized lands nearby. When these alliances are sealed by marriages, half-orcs are born. Some half-orcs rise to become proud chiefs of orc tribes, their human blood giving them an edge over their full-blooded orc rivals. Some venture into the world to prove their worth among humans and other more civilized races. Many of these become adventurers, achieving greatness for their mighty deeds and notoriety for their barbaric customs and savage fury.</p>
 			<h4>SCARRED AND STRONG</h4>
-			<p>Half-orcs’ grayish pigmentation, sloping foreheads, jutting jaws, prominent teeth, and towering builds make their orcish heritage plain for all to see. Half-orcs stand between 6 and 7 feet tall and usually weigh between 180 and 250 pounds.</p>
+			<p>Half-orcsâ€™ grayish pigmentation, sloping foreheads, jutting jaws, prominent teeth, and towering builds make their orcish heritage plain for all to see. Half-orcs stand between 6 and 7 feet tall and usually weigh between 180 and 250 pounds.</p>
 			<p class="indent">Orcs regard battle scars as tokens of pride and ornamental scars as things of beauty. Other scars, though, mark an orc or half-orc as a former slave or a disgraced exile. Any half-orc who has lived among or near orcs has scars, whether they are marks of humiliation or of pride, recounting their past exploits and injuries. Such a half-orc living among humans might display these scars proudly or hide them in shame.</p>
 			<h4>THE MARK OF GRUUMSH</h4>
-			<p>The one-eyed god Gruumsh created the orc s, and even those orcs who turn away from his worship can’t fully escape his influence. The same is true of half-orcs, though their human blood moderates the impact of their orcish heritage. Some half-orcs hear the whispers of Gruumsh in their dreams, calling them to unleash the rage that simmers within them. Others feel Gruumsh’s exultation when they join in melee combat—and either exult along with him or shiver with fear and loathing. Half-orcs are not evil by nature, but evil does lurk within them, whether they embrace it or rebel against it.</p>
-			<p class="indent">Beyond the rage of Gruumsh, half-orcs feel emotion powerfully. Rage doesn’t just quicken their pulse, it makes their bodies burn. An insult stings like acid, and sadness saps their strength. But they laugh loudly and heartily, and simple bodily pleasures—feasting, drinking, wrestling, drumming, and wild dancing—fill their hearts with joy. They tend to be short-tempered and sometimes sullen, more inclined to action than contemplation and to fighting than arguing. The most accomplished half-orcs are those with enough selfcontrol to get by in a civilized land.</p>
+			<p>The one-eyed god Gruumsh created the orc s, and even those orcs who turn away from his worship canâ€™t fully escape his influence. The same is true of half-orcs, though their human blood moderates the impact of their orcish heritage. Some half-orcs hear the whispers of Gruumsh in their dreams, calling them to unleash the rage that simmers within them. Others feel Gruumshâ€™s exultation when they join in melee combatâ€”and either exult along with him or shiver with fear and loathing. Half-orcs are not evil by nature, but evil does lurk within them, whether they embrace it or rebel against it.</p>
+			<p class="indent">Beyond the rage of Gruumsh, half-orcs feel emotion powerfully. Rage doesnâ€™t just quicken their pulse, it makes their bodies burn. An insult stings like acid, and sadness saps their strength. But they laugh loudly and heartily, and simple bodily pleasuresâ€”feasting, drinking, wrestling, drumming, and wild dancingâ€”fill their hearts with joy. They tend to be short-tempered and sometimes sullen, more inclined to action than contemplation and to fighting than arguing. The most accomplished half-orcs are those with enough selfcontrol to get by in a civilized land.</p>
 			<h4>TRIBES AND SLUMS</h4>
 			<p>Half-orcs most often live among orc s. Of the other races, humans are most likely to accept half-orcs, and halforcs almost always live in human lands when not living among orc tribes. Whether proving themselves among rough barbarian tribes or scrabbling to survive in the slums of larger cities, half-orcs get by on their physical might, their endurance, and the sheer determination they inherit from their human ancestry.</p>
 			<h4>HALF-ORC NAMES</h4>
@@ -33,8 +33,8 @@
 			<p class="indent"><strong><em>Speed.</em></strong> Your base walking speed is 30 feet.</p>
 			<p class="indent"><strong><em>Darkvision.</em></strong> Thanks to your orc blood, you have superior vision in dark and dim conditions. You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You can't discern color in darkness, only shades of gray.</p>
 			<p class="indent"><strong><em>Menacing.</em></strong> You gain proficiency in the Intimidation skill.</p>
-			<p class="indent"><strong><em>Relentless Endurance.</em></strong> When you are reduced to 0 hit points but not killed outright, you can drop to 1 hit point instead. You can’t use this feature again until you finish a long rest.</p>
-			<p class="indent"><strong><em>Savage Attacks.</em></strong> When you score a critical hit with a melee weapon attack, you can roll one of the weapon’s damage dice one additional time and add it to the extra damage of the critical hit.</p>
+			<p class="indent"><strong><em>Relentless Endurance.</em></strong> When you are reduced to 0 hit points but not killed outright, you can drop to 1 hit point instead. You canâ€™t use this feature again until you finish a long rest.</p>
+			<p class="indent"><strong><em>Savage Attacks.</em></strong> When you score a critical hit with a melee weapon attack, you can roll one of the weaponâ€™s damage dice one additional time and add it to the extra damage of the critical hit.</p>
 			<p class="indent"><strong><em>Languages.</em></strong> You can speak, read, and write Common and Orc. Orc is a harsh, grating language with hard consonants. It has no script of its own but is written in the Dwarvish script.</p>
 		</description>
 		<sheet display="false" />
@@ -63,7 +63,7 @@
 			<select type="Race Variant" name="Half-Orc Variant" supports="Half-Orc Variant" optional="true" />
 		</rules>
 	</element>	
-	<element name="Menacing" type="Racial Trait" source="Player’s Handbook" id="ID_RACIAL_TRAIT_MENACING">
+	<element name="Menacing" type="Racial Trait" source="Playerâ€™s Handbook" id="ID_RACIAL_TRAIT_MENACING">
 		<description>
 			<p>You gain proficiency in the Intimidation skill.</p>
 		</description>
@@ -75,20 +75,21 @@
 			<select type="Proficiency" name="Customized Skill Proficiency" supports="Skill" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_PROFICIENCY" />
 		</rules>
 	</element>
-	<element name="Relentless Endurance" type="Racial Trait" source="Player’s Handbook" id="ID_RACIAL_TRAIT_RELENTLESS_ENDURANCE">
+	<element name="Relentless Endurance" type="Racial Trait" source="Playerâ€™s Handbook" id="ID_RACIAL_TRAIT_RELENTLESS_ENDURANCE">
 		<description>
-			<p>When you are reduced to 0 hit points but not killed outright, you can drop to 1 hit point instead. You can’t use this feature again until you finish a long rest.</p>
+			<p>When you are reduced to 0 hit points but not killed outright, you can drop to 1 hit point instead. You canâ€™t use this feature again until you finish a long rest.</p>
 		</description>
 		<sheet usage="1/Long Rest">
 			<description>When you are reduced to 0 hps but not killed outright, you can drop to 1 hp instead.</description>
 		</sheet>
 	</element>
-	<element name="Savage Attacks" type="Racial Trait" source="Player’s Handbook" id="ID_RACIAL_TRAIT_SAVAGE_ATTACKS">
+	<element name="Savage Attacks" type="Racial Trait" source="Playerâ€™s Handbook" id="ID_RACIAL_TRAIT_SAVAGE_ATTACKS">
 		<description>
-			<p>When you score a critical hit with a melee weapon attack, you can roll one of the weapon’s damage dice one additional time and add it to the extra damage of the critical hit.</p>
+			<p>When you score a critical hit with a melee weapon attack, you can roll one of the weaponâ€™s damage dice one additional time and add it to the extra damage of the critical hit.</p>
 		</description>
 		<sheet>
-			<description>When you score a critical hit with a melee weapon attack, you can roll one of the weapon’s damage dice one additional time and add it to the extra damage of the critical hit.</description>
+			<description>When you score a critical hit with a melee weapon attack, you can roll one of the weaponâ€™s damage dice one additional time and add it to the extra damage of the critical hit.</description>
 		</sheet>
 	</element>
 </elements>
+

@@ -1,9 +1,9 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>College of Eloquence</name>
 		<update version="0.0.1">
-			<file name="bard-eloquence.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/mythic-odysseys-of-theros/archetypes/bard-eloquence.xml" />
+			<file name="bard-eloquence.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/mythic-odysseys-of-theros/archetypes/bard-eloquence.xml" />
 		</update>
 	</info>
 	<element name="College of Eloquence" type="Archetype" source="Mythic Odysseys of Theros" id="ID_WOTC_MOOT_ARCHETYPE_BARD_COLLEGE_OF_ELOQUENCE">

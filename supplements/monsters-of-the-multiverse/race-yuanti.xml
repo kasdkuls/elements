@@ -1,9 +1,9 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Yuan-Ti from Monsters of the Multiverse</name>
 		<update version="0.0.2">
-			<file name="race-yuanti.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/monsters-of-the-multiverse/race-yuanti.xml" />
+			<file name="race-yuanti.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/monsters-of-the-multiverse/race-yuanti.xml" />
 		</update>
 	</info>
 	
@@ -19,7 +19,7 @@
 			<p class="indent"><strong><em>Darkvision.</em></strong> You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You discern colors in that darkness only as shades of gray.</p>
 			<p class="indent"><strong><em>Magic Resistance.</em></strong> You have advantage on saving throws against spells.</p>
 			<p class="indent"><strong><em>Poison Resilience.</em></strong> You have advantage on saving throws you make to avoid or end the poisoned condition on yourself. You also have resistance to poison damage.</p>
-			<p class="indent"><strong><em>Serpentine Spellcasting.</em></strong> You know the <i>poison spray</i> cantrip. You can cast <i>animal friendship</i> an unlimited number of times with this trait, but you can target only snakes with it. Starting at 3rd level, you can also cast <i>suggestion</i> with this trait. Once you cast it, you can’t do so again until you finish a long rest. You can also cast it using any spell slots you have of 2nd level or higher.</p>
+			<p class="indent"><strong><em>Serpentine Spellcasting.</em></strong> You know the <i>poison spray</i> cantrip. You can cast <i>animal friendship</i> an unlimited number of times with this trait, but you can target only snakes with it. Starting at 3rd level, you can also cast <i>suggestion</i> with this trait. Once you cast it, you canâ€™t do so again until you finish a long rest. You can also cast it using any spell slots you have of 2nd level or higher.</p>
 			<p class="indent">Intelligence, Wisdom, or Charisma is your spellcasting ability for these spells when you cast them with this trait (choose when you select this race).</p>
 		</description>
 		<sheet display="false" />
@@ -63,7 +63,7 @@
 
 	<element name="Serpentine Spellcasting" type="Racial Trait" source="Monsters of the Multiverse" id="ID_WOTC_MOTM_RACIAL_TRAIT_YUANTI_SERPENTINE_SPELLCASTING">
 		<description>
-			<p>You know the <i>poison spray</i> cantrip. You can cast <i>animal friendship</i> an unlimited number of times with this trait, but you can target only snakes with it. Starting at 3rd level, you can also cast <i>suggestion</i> with this trait. Once you cast it, you can’t do so again until you finish a long rest. You can also cast it using any spell slots you have of 2nd level or higher.</p>
+			<p>You know the <i>poison spray</i> cantrip. You can cast <i>animal friendship</i> an unlimited number of times with this trait, but you can target only snakes with it. Starting at 3rd level, you can also cast <i>suggestion</i> with this trait. Once you cast it, you canâ€™t do so again until you finish a long rest. You can also cast it using any spell slots you have of 2nd level or higher.</p>
 			<p class="indent">Intelligence, Wisdom, or Charisma is your spellcasting ability for these spells when you cast them with this trait (choose when you select this race).</p>
 		</description>
 		<sheet display="false" />
@@ -113,3 +113,4 @@
 		</sheet>
 	</element>
 </elements>
+

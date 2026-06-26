@@ -1,9 +1,9 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Fairy from Monsters of the Multiverse</name>
 		<update version="0.0.2">
-			<file name="race-fairy.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/monsters-of-the-multiverse/race-fairy.xml" />
+			<file name="race-fairy.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/monsters-of-the-multiverse/race-fairy.xml" />
 		</update>
 	</info>
 	<element name="Fairy" type="Race" source="Monsters of the Multiverse" id="ID_WOTC_MOTM_RACE_FAIRY">
@@ -120,3 +120,4 @@
 		</sheet>
 	</element>
 </elements>
+

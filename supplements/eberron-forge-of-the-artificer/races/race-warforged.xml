@@ -1,11 +1,11 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Warforged</name>
 		<description>The Warforged species from Eberron: Forge of the Artificer.</description>
 		<author url="https://marketplace.dndbeyond.com/category/5147000?pid=D5147000">Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="race-warforged.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/eberron-forge-of-the-artificer/races/race-warforged.xml" />
+			<file name="race-warforged.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/eberron-forge-of-the-artificer/races/race-warforged.xml" />
 		</update>
 	</info>
 	
@@ -16,15 +16,15 @@
 			
 			<h4>Warforged Traits</h4>
 			<p style="margin-top:15px"><strong><em>Creature Type:</em></strong> Construct</p>
-			<p><strong><em>Size:</em></strong> Medium (about 6–8 feet tall) or Small (about 3–4 feet tall), chosen when you select this species</p>
+			<p><strong><em>Size:</em></strong> Medium (about 6â€“8 feet tall) or Small (about 3â€“4 feet tall), chosen when you select this species</p>
 			<p><strong><em>Speed:</em></strong> 30 feet</p>
 			
 			<p>As a Warforged, you have these special traits.</p>
 			<p class="indent"><strong><em>Construct Resilience.</em></strong> You have Resistance to Poison damage. You also have Advantage on saving throws to avoid or end the Poisoned condition.</p>
-			<p class="indent"><strong><em>Integrated Protection.</em></strong> You gain a +1 bonus to your Armor Class. In addition, armor you have donned can’t be removed against your will while you’re alive.</p>
-			<p class="indent"><strong><em>Sentry's Rest.</em></strong> You don’t need to sleep, and magic can’t put you to sleep. You can finish a Long Rest in 6 hours if you spend those hours in an inactive, motionless state. During this time, you appear inert but remain conscious.</p> 
+			<p class="indent"><strong><em>Integrated Protection.</em></strong> You gain a +1 bonus to your Armor Class. In addition, armor you have donned canâ€™t be removed against your will while youâ€™re alive.</p>
+			<p class="indent"><strong><em>Sentry's Rest.</em></strong> You donâ€™t need to sleep, and magic canâ€™t put you to sleep. You can finish a Long Rest in 6 hours if you spend those hours in an inactive, motionless state. During this time, you appear inert but remain conscious.</p> 
 			<p class="indent"><strong><em>Specialized Design.</em></strong> You gain one skill proficiency and one tool proficiency of your choice.</p> 
-			<p class="indent"><strong><em>Tireless.</em></strong> You don’t gain Exhaustion levels from dehydration, malnutrition, or suffocation.</p> 
+			<p class="indent"><strong><em>Tireless.</em></strong> You donâ€™t gain Exhaustion levels from dehydration, malnutrition, or suffocation.</p> 
 		</description>
 		<sheet display="false" />
 		<rules>
@@ -60,10 +60,10 @@
 	</element>
 	<element name="Integrated Protection" type="Racial Trait" source="Eberron: Forge of the Artificer" id="ID_WOTC_EFOTA_RACIAL_TRAIT_WARFORGED_INTEGRATED_PROTECTION">
 		<description>
-			<p>You gain a +1 bonus to your Armor Class. In addition, armor you have donned can’t be removed against your will while you’re alive.</p>
+			<p>You gain a +1 bonus to your Armor Class. In addition, armor you have donned canâ€™t be removed against your will while youâ€™re alive.</p>
 		</description>
 		<sheet>
-			<description>Armor you have donned can’t be removed against your will while you’re alive.</description>
+			<description>Armor you have donned canâ€™t be removed against your will while youâ€™re alive.</description>
 		</sheet>
 		<rules>
 			<stat name="ac:misc" value="1" alt="Integrated Protection" />
@@ -71,18 +71,18 @@
 	</element>
 	<element name="Sentry's Rest" type="Racial Trait" source="Eberron: Forge of the Artificer" id="ID_WOTC_EFOTA_RACIAL_TRAIT_WARFORGED_SENTRYS_REST">
 		<description>
-			<p>You don’t need to sleep, and magic can’t put you to sleep. You can finish a Long Rest in 6 hours if you spend those hours in an inactive, motionless state. During this time, you appear inert but remain conscious.</p>
+			<p>You donâ€™t need to sleep, and magic canâ€™t put you to sleep. You can finish a Long Rest in 6 hours if you spend those hours in an inactive, motionless state. During this time, you appear inert but remain conscious.</p>
 		</description>
 		<sheet>
-			<description>You don’t need to sleep, and magic can’t put you to sleep. You can finish a Long Rest in 6 hours if you spend those hours in an inactive, motionless state. During this time, you appear inert but remain conscious.</description>
+			<description>You donâ€™t need to sleep, and magic canâ€™t put you to sleep. You can finish a Long Rest in 6 hours if you spend those hours in an inactive, motionless state. During this time, you appear inert but remain conscious.</description>
 		</sheet>
 	</element>
 	<element name="Tireless" type="Racial Trait" source="Eberron: Forge of the Artificer" id="ID_WOTC_EFOTA_RACIAL_TRAIT_WARFORGED_TIRELESS">
 		<description>
-			<p>You don’t gain Exhaustion levels from dehydration, malnutrition, or suffocation.</p>
+			<p>You donâ€™t gain Exhaustion levels from dehydration, malnutrition, or suffocation.</p>
 		</description>
 		<sheet>
-			<description>You don’t gain Exhaustion levels from dehydration, malnutrition, or suffocation.</description>
+			<description>You donâ€™t gain Exhaustion levels from dehydration, malnutrition, or suffocation.</description>
 		</sheet>
 	</element>
 
@@ -94,3 +94,4 @@
 	<element name="Tireless Protection Replacement" type="Grants" source="Internal" id="ID_WOTC_EFOTA_RACIAL_TRAIT_REPLACEMENT_WARFORGED_TIRELESS" />
 
 </elements>
+

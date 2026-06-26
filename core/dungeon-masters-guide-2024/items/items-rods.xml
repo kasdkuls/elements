@@ -1,15 +1,15 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Rods</name>
-		<description>Magical Rods from the Dungeon Master’s Guide 2024</description>
+		<description>Magical Rods from the Dungeon Masterâ€™s Guide 2024</description>
 		<author url="https://marketplace.dndbeyond.com/core-rules/3710000?pid=DB3710000">Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="items-rods.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/core/dungeon-masters-guide-2024/items/items-rods.xml" />
+			<file name="items-rods.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/core/dungeon-masters-guide-2024/items/items-rods.xml" />
 		</update>
 	</info>
 
-	<element name="Rod of the Pact Keeper, +1" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ROD_OF_THE_PACT_KEEPER_1">
+	<element name="Rod of the Pact Keeper, +1" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ROD_OF_THE_PACT_KEEPER_1">
 		<description>
 			<p>While holding this rod, you gain a +1 bonus to spell attack rolls and to the saving throw DCs of your Warlock spells.</p>
 			<p class="indent">In addition, you can regain one spell slot as a Magic action while holding the rod. You can't use this property again until you finish a Long Rest.</p>
@@ -30,7 +30,7 @@
 			<stat name="warlock:spellcasting:dc" value="1" bonus="rod of the pact keeper" />
 		</rules>
 	</element>
-	<element name="Rod of the Pact Keeper, +2" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ROD_OF_THE_PACT_KEEPER_2">
+	<element name="Rod of the Pact Keeper, +2" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ROD_OF_THE_PACT_KEEPER_2">
 		<description>
 			<p>While holding this rod, you gain a +2 bonus to spell attack rolls and to the saving throw DCs of your Warlock spells.</p>
 			<p class="indent">In addition, you can regain one spell slot as a Magic action while holding the rod. You can't use this property again until you finish a Long Rest.</p>
@@ -51,7 +51,7 @@
 			<stat name="warlock:spellcasting:dc" value="2" bonus="rod of the pact keeper" />
 		</rules>
 	</element>
-	<element name="Rod of the Pact Keeper, +3" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ROD_OF_THE_PACT_KEEPER_3">
+	<element name="Rod of the Pact Keeper, +3" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ROD_OF_THE_PACT_KEEPER_3">
 		<description>
 			<p>While holding this rod, you gain a +3 bonus to spell attack rolls and to the saving throw DCs of your Warlock spells.</p>
 			<p class="indent">In addition, you can regain one spell slot as a Magic action while holding the rod. You can't use this property again until you finish a Long Rest.</p>
@@ -72,9 +72,9 @@
 			<stat name="warlock:spellcasting:dc" value="3" bonus="rod of the pact keeper" />
 		</rules>
 	</element>
-	<element name="Rod of Absorption" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ROD_OF_ABSORPTION">
+	<element name="Rod of Absorption" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ROD_OF_ABSORPTION">
 		<description>
-			<p>While holding this rod, you can take a Reaction to absorb a spell that is targeting only you and doesn't create an area of effect. The absorbed spell's effect is canceled, and the spell's energy—not the spell itself—is stored in the rod. The energy has the same level as the spell when it was cast. A canceled spell dissipates with no effect, and any resources used to cast it are wasted. The rod can absorb and store up to 50 levels of energy over the course of its existence. Once the rod absorbs 50 levels of energy, it can't absorb more. If you are targeted by a spell that the rod can't store, the rod has no effect on that spell.</p>
+			<p>While holding this rod, you can take a Reaction to absorb a spell that is targeting only you and doesn't create an area of effect. The absorbed spell's effect is canceled, and the spell's energyâ€”not the spell itselfâ€”is stored in the rod. The energy has the same level as the spell when it was cast. A canceled spell dissipates with no effect, and any resources used to cast it are wasted. The rod can absorb and store up to 50 levels of energy over the course of its existence. Once the rod absorbs 50 levels of energy, it can't absorb more. If you are targeted by a spell that the rod can't store, the rod has no effect on that spell.</p>
 			<p class="indent">When you become attuned to the rod, you know how many levels of energy the rod has absorbed over the course of its existence and how many levels of spell energy it currently has stored.</p>
 			<p class="indent">If you are a spellcaster holding the rod, you can convert energy stored in it into spell slots to cast spells you have prepared or know. You can create spell slots only of a level equal to or lower than your own spell slots, up to a maximum of level 5. You use the stored levels in place of your slots but otherwise cast the spell as normal. For example, you can use 3 levels stored in the rod as a level 3 spell slot.</p>
 			<p class="indent">A newly found rod typically has 1d10 levels of spell energy stored in it. A rod that can no longer absorb spell energy and has no energy remaining becomes nonmagical.</p>
@@ -90,7 +90,7 @@
 			<set name="rarity">Very Rare</set>
 		</setters>
 	</element>
-	<element name="Rod of Alertness" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ROD_OF_ALERTNESS">
+	<element name="Rod of Alertness" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ROD_OF_ALERTNESS">
 		<description>
 			<p>This rod has the following properties.</p>
 			<p class="indent"><b><i>Alertness.</i></b> While holding the rod, you have Advantage on Wisdom (Perception) checks and on Initiative rolls.</p>
@@ -130,7 +130,7 @@
 			<grant type="Grants" id="ID_INTERNAL_GRANTS_INITIATIVE_ADVANTAGE" />
 		</rules>
 	</element>
-	<element name="Rod of Lordly Might" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ROD_OF_LORDLY_MIGHT">
+	<element name="Rod of Lordly Might" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ROD_OF_LORDLY_MIGHT">
 		<description>
 			<p>This rod has a flanged head, and it functions as a magic Mace that grants a +3 bonus to attack rolls and damage rolls made with it. The rod has properties associated with six different buttons that are set in a row along the haft. It has three other properties as well, detailed below.</p>
 			<p><b><i>Buttons.</i></b> You can press one of the following buttons as a Bonus Action; a button's effect lasts until you push a different button or until you push the same button again, which causes the rod to revert to its normal form:</p>
@@ -156,7 +156,7 @@
 			<set name="enhancement">3</set>
 		</setters>
 	</element>
-	<element name="Rod of Resurrection" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ROD_OF_RESURRECTION">
+	<element name="Rod of Resurrection" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ROD_OF_RESURRECTION">
 		<description>
 			<p>The rod has 5 charges. While you hold it, you can cast one of the following spells from it: <i>Heal</i> (1 charge) or <i>Resurrection</i> (5 charges).</p>
 			<p class="indent">The rod regains 1 expended charge daily at dawn. If you expend the last charge, roll 1d20. On a 1, the rod disappears in a harmless burst of radiance.</p>
@@ -179,7 +179,7 @@
 			<set name="charges">5</set>
 		</setters>
 	</element>
-	<element name="Rod of Rulership" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ROD_OF_RULERSHIP">
+	<element name="Rod of Rulership" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ROD_OF_RULERSHIP">
 		<description>
 			<p>You can take a Magic action to present the rod and command obedience from each creature of your choice that you can see within 120 feet of yourself. Each target must succeed on a DC 15 Wisdom saving throw or have the Charmed condition for 8 hours. While Charmed in this way, the creature regards you as its trusted leader. If harmed by you or your allies or commanded to do something contrary to its nature, a target ceases to be Charmed in this way. Once used, this property can't be used again until the next dawn.</p>
 		</description>
@@ -194,7 +194,7 @@
 			<set name="rarity">Rare</set>
 		</setters>
 	</element>
-	<element name="Rod of Security" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ROD_OF_SECURITY">
+	<element name="Rod of Security" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ROD_OF_SECURITY">
 		<description>
 			<p>While holding this rod, you can take a Magic action to activate it. The rod then instantly transports you and up to 199 other willing creatures you can see to a demiplane. You choose the form the demiplane takes. It could be a tranquil garden, a cheery tavern, an immense palace, a tropical island, a fantastic carnival, or whatever else you can imagine. Regardless of its nature, the demiplane contains enough water and food to sustain its visitors, and the demiplane's environment can't harm its occupants. Everything else that can be interacted with there can exist only there. For example, a flower picked from a garden there disappears if it is taken outside the demiplane.</p>
 			<p class="indent">For each hour spent in the demiplane, a visitor regains Hit Points as if it had spent 1 Hit Point Die. Also, creatures don't age while there, although time passes normally. Visitors can remain there for up to 200 days divided by the number of creatures present (round down).</p>
@@ -210,7 +210,7 @@
 			<set name="rarity">Very Rare</set>
 		</setters>
 	</element>
-	<element name="Tentacle Rod" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_TENTACLE_ROD">
+	<element name="Tentacle Rod" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_TENTACLE_ROD">
 		<description>
 			<p>This rod ends in three rubbery tentacles. While holding the rod, you can take a Magic action to direct the tentacles to stretch outward, each one attacking a creature you can see within 15 feet of yourself. For each tentacle, make a melee attack roll with a +9 bonus. A tentacle deals 1d6 Psychic damage on a hit. If you hit the same target with all three tentacles, the target must succeed on a DC 15 Dexterity saving throw or have the Restrained condition until you have the Incapacitated condition, until you take a Bonus Action to release the target, or until the target is no longer within 15 feet of you. While Restrained in this way, the target takes 3d6 Psychic damage at the start of each of its turns. At the end of each of its turns, the target repeats the save, ending the effect on itself on a success.</p>
 		</description>
@@ -227,3 +227,4 @@
 	</element>
 
 </elements>
+

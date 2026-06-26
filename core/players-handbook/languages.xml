@@ -1,14 +1,14 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Languages</name>
 		<update version="0.0.2">
-			<file name="languages.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/core/players-handbook/languages.xml" />
+			<file name="languages.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/core/players-handbook/languages.xml" />
 		</update>
 	</info>
 
 	<!-- most languages were moved to Core's ALE.xml -->
-	<element name="Draconic" type="Language" source="Player’s Handbook" id="ID_LANGUAGE_DRACONIC">
+	<element name="Draconic" type="Language" source="Playerâ€™s Handbook" id="ID_LANGUAGE_DRACONIC">
 		<requirements>!ID_WOTC_PHB24_LANGUAGE_DRACONIC</requirements>
 		<supports>Exotic</supports>
 		<description>
@@ -22,3 +22,4 @@
 	</element>
 
 </elements>
+

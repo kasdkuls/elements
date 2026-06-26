@@ -1,19 +1,19 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Oath of Vengeance</name>
-		<description>The Oath of Vengeance subclass from the Player’s Handbook 2024.</description>
+		<description>The Oath of Vengeance subclass from the Playerâ€™s Handbook 2024.</description>
 		<author url="https://dndstore.wizards.com/us/en/product/1001494/2024-player-s-handbook-digital-plus-physical-bundle">Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="paladin-vengeance.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/core/players-handbook-2024/archetypes/paladin-vengeance.xml" />
+			<file name="paladin-vengeance.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/core/players-handbook-2024/archetypes/paladin-vengeance.xml" />
 		</update>
 	</info>
 
-	<element name="Oath of Vengeance" type="Archetype" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_PALADIN_OATH_OF_VENGEANCE">
+	<element name="Oath of Vengeance" type="Archetype" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_PALADIN_OATH_OF_VENGEANCE">
 		<supports>Paladin Subclass</supports>
 		<description>
 			<p class="flavor">Punish Evildoers at Any Cost</p>
-			<p>The Oath of Vengeance is a solemn commitment to punish those who have committed grievously evil acts. When evil armies slaughter helpless villagers, when a tyrant defies the will of the gods, when a thieves' guild grows too violent, when a dragon rampages through the countryside—at times like these, paladins arise and swear an Oath of Vengeance to set right what has gone wrong.</p>
+			<p>The Oath of Vengeance is a solemn commitment to punish those who have committed grievously evil acts. When evil armies slaughter helpless villagers, when a tyrant defies the will of the gods, when a thieves' guild grows too violent, when a dragon rampages through the countrysideâ€”at times like these, paladins arise and swear an Oath of Vengeance to set right what has gone wrong.</p>
 			<p class="indent">These paladins share the following tenets:</p>
 			<ul style="margin-top:-1em; margin-bottom: 0.5em">
 				<li>Show the wicked no mercy.</li>
@@ -36,7 +36,7 @@
 		</rules>
 	</element>
 
-	<element name="Level 3: Oath Spells" type="Archetype Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_VENGEANCE_OATH_SPELLS">
+	<element name="Level 3: Oath Spells" type="Archetype Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_VENGEANCE_OATH_SPELLS">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_PALADIN_OATH_OF_VENGEANCE_OATH_SPELLS</requirements>
 		<description>
 			<p>The magic of your oath ensures you always have certain spells ready; when you reach a Paladin level specified in the Oath of Vengeance Spells table, you thereafter always have the listed spells prepared.</p>
@@ -67,7 +67,7 @@
 		</rules>
 	</element>
 
-	<element name="Level 3: Vow of Enmity" type="Archetype Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_VENGEANCE_VOW_OF_ENMITY">
+	<element name="Level 3: Vow of Enmity" type="Archetype Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_VENGEANCE_VOW_OF_ENMITY">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_PALADIN_OATH_OF_VENGEANCE_VOW_OF_ENMITY</requirements>
 		<description>
 			<p>When you take the Attack action, you can expend one use of your Channel Divinity to utter a vow of enmity against a creature you can see within 30 feet of yourself. You have Advantage on attack rolls against the creature for 1 minute or until you use this feature again.</p>
@@ -78,7 +78,7 @@
 		</sheet>
 	</element>
 
-	<element name="Level 7: Relentless Avenger" type="Archetype Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_VENGEANCE_RELENTLESS_AVENGER">
+	<element name="Level 7: Relentless Avenger" type="Archetype Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_VENGEANCE_RELENTLESS_AVENGER">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_PALADIN_OATH_OF_VENGEANCE_RELENTLESS_AVENGER</requirements>
 		<description>
 			<p>Your supernatural focus helps you close off a foe's retreat. When you hit a creature with an Opportunity Attack, you can reduce the creature's Speed to 0 until the end of the current turn. You can then move up to half your Speed as part of the same Reaction. This movement doesn't provoke Opportunity Attacks.</p>
@@ -88,7 +88,7 @@
 		</sheet>
 	</element>
 
-	<element name="Level 15: Soul of Vengeance" type="Archetype Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_VENGEANCE_SOUL_OF_VENGEANCE">
+	<element name="Level 15: Soul of Vengeance" type="Archetype Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_VENGEANCE_SOUL_OF_VENGEANCE">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_PALADIN_OATH_OF_VENGEANCE_SOUL_OF_VENGEANCE</requirements>
 		<description>
 			<p>Immediately after a creature under the effect of your Vow of Enmity hits or misses with an attack roll, you can take a Reaction to make a melee attack against that creature if it's within range.</p>
@@ -98,7 +98,7 @@
 		</sheet>
 	</element>
 
-	<element name="Level 20: Avenging Angel" type="Archetype Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_VENGEANCE_AVENGING_ANGEL">
+	<element name="Level 20: Avenging Angel" type="Archetype Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_VENGEANCE_AVENGING_ANGEL">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_PALADIN_OATH_OF_VENGEANCE_AVENGING_ANGEL</requirements>
 		<description>
 			<p>As a Bonus Action, you gain the benefits below for 10 minutes or until you end them (no action required). Once you use this feature, you can't use it again until you finish a Long Rest. You can also restore your use of it by expending a level 5 spell slot (no action required).</p>
@@ -107,9 +107,9 @@
 		</description>
 		<sheet alt="Avenging Angel" action="Bonus Action" usage="1/Long Rest">
 			<description>For 10 minutes or until you end them, your gain the following benefits: &#13;
-			• You gain spectral wings that give you 60ft. Fly Speed and ability to hover &#13;
-			• Whenever an enemy starts its turn in your Aura of Protection, that creature must succeed on a DC{{paladin:spellcasting:dc}} Wisdom saving throw or become Frightened for 1 minute or until it takes any damage. &#13;
-			• Attack rolls against the Frightened creature have Advantage. &#13;
+			â€¢ You gain spectral wings that give you 60ft. Fly Speed and ability to hover &#13;
+			â€¢ Whenever an enemy starts its turn in your Aura of Protection, that creature must succeed on a DC{{paladin:spellcasting:dc}} Wisdom saving throw or become Frightened for 1 minute or until it takes any damage. &#13;
+			â€¢ Attack rolls against the Frightened creature have Advantage. &#13;
 			You can restore a use of this feature by expending a level 5 spell slot.</description>
 		</sheet>
 	</element>
@@ -121,3 +121,4 @@
 	<element name="Soul of Vengeance Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_PALADIN_OATH_OF_VENGEANCE_SOUL_OF_VENGEANCE" />
 	<element name="Avenging Angel Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_PALADIN_OATH_OF_VENGEANCE_AVENGING_ANGEL" />
 </elements>
+

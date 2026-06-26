@@ -1,14 +1,14 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Tools</name>
-		<description>Tools, Gaming Sets and Musical Instruments from the Player’s Handbook 2024.</description>
+		<description>Tools, Gaming Sets and Musical Instruments from the Playerâ€™s Handbook 2024.</description>
 		<update version="0.0.1">
-			<file name="items-tools.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/core/players-handbook-2024/items/items-tools.xml" />
+			<file name="items-tools.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/core/players-handbook-2024/items/items-tools.xml" />
 		</update>
 	</info>
 
-	<element name="Alchemist’s Supplies" type="Item" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_ALCHEMISTS_SUPPLIES">
+	<element name="Alchemistâ€™s Supplies" type="Item" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_ALCHEMISTS_SUPPLIES">
 		<description>
 			<ul class="unstyled">
 				<li style="margin-bottom:-1em"><strong>Ability:</strong> Intelligence</li>
@@ -27,7 +27,7 @@
 		</setters>
 	</element>
 
-	<element name="Brewer’s Supplies" type="Item" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_BREWERS_SUPPLIES">
+	<element name="Brewerâ€™s Supplies" type="Item" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_BREWERS_SUPPLIES">
 		<description>
 			<ul class="unstyled">
 				<li style="margin-bottom:-1em"><strong>Ability:</strong> Intelligence</li>
@@ -46,7 +46,7 @@
 		</setters>
 	</element>
 
-	<element name="Calligrapher’s Supplies" type="Item" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_CALLIGRAPHERS_SUPPLIES">
+	<element name="Calligrapherâ€™s Supplies" type="Item" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_CALLIGRAPHERS_SUPPLIES">
 		<description>
 			<ul class="unstyled">
 				<li style="margin-bottom:-1em"><strong>Ability:</strong> Dexterity</li>
@@ -65,7 +65,7 @@
 		</setters>
 	</element>
 
-	<element name="Carpenter’s Tools" type="Item" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_CARPENTERS_TOOLS">
+	<element name="Carpenterâ€™s Tools" type="Item" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_CARPENTERS_TOOLS">
 		<description>
 			<ul class="unstyled">
 				<li style="margin-bottom:-1em"><strong>Ability:</strong> Strength</li>
@@ -84,7 +84,7 @@
 		</setters>
 	</element>
 
-	<element name="Cartographer’s Tools" type="Item" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_CARTOGRAPHERS_TOOLS">
+	<element name="Cartographerâ€™s Tools" type="Item" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_CARTOGRAPHERS_TOOLS">
 		<description>
 			<ul class="unstyled">
 				<li style="margin-bottom:-1em"><strong>Ability:</strong> Wisdom</li>
@@ -103,12 +103,12 @@
 		</setters>
 	</element>
 
-	<element name="Cobbler’s Tools" type="Item" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_COBBLERS_TOOLS">
+	<element name="Cobblerâ€™s Tools" type="Item" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_COBBLERS_TOOLS">
 		<description>
 			<ul class="unstyled">
 				<li style="margin-bottom:-1em"><strong>Ability:</strong> Dexterity</li>
 				<li style="text-align:right; margin-top:-1em"><strong>Weight:</strong> 5 lb.</li>
-				<li><strong>Utilize:</strong> Modify footwear to give Advantage on the wearer’s next Dexterity (Acrobatics) check (DC 10)</li>
+				<li><strong>Utilize:</strong> Modify footwear to give Advantage on the wearerâ€™s next Dexterity (Acrobatics) check (DC 10)</li>
 				<li><strong>Craft:</strong> Climber's Kit</li>
 			</ul>
 		</description>
@@ -122,12 +122,12 @@
 		</setters>
 	</element>
 
-	<element name="Cook’s Utensils" type="Item" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_COOKS_UTENSILS">
+	<element name="Cookâ€™s Utensils" type="Item" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_COOKS_UTENSILS">
 		<description>
 			<ul class="unstyled">
 				<li style="margin-bottom:-1em"><strong>Ability:</strong> Wisdom</li>
 				<li style="text-align:right; margin-top:-1em"><strong>Weight:</strong> 8 lb.</li>
-				<li><strong>Utilize:</strong> Improve food’s flavor (DC 10), or detect spoiled or poisoned food (DC 15)</li>
+				<li><strong>Utilize:</strong> Improve foodâ€™s flavor (DC 10), or detect spoiled or poisoned food (DC 15)</li>
 				<li><strong>Craft:</strong> Rations</li>
 			</ul>
 		</description>
@@ -141,7 +141,7 @@
 		</setters>
 	</element>
 
-	<element name="Glassblower’s Tools" type="Item" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_GLASSBLOWERS_TOOLS">
+	<element name="Glassblowerâ€™s Tools" type="Item" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_GLASSBLOWERS_TOOLS">
 		<description>
 			<ul class="unstyled">
 				<li style="margin-bottom:-1em"><strong>Ability:</strong> Intelligence</li>
@@ -160,12 +160,12 @@
 		</setters>
 	</element>
 
-	<element name="Jeweler’s Tools" type="Item" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_JEWELERS_TOOLS">
+	<element name="Jewelerâ€™s Tools" type="Item" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_JEWELERS_TOOLS">
 		<description>
 			<ul class="unstyled">
 				<li style="margin-bottom:-1em"><strong>Ability:</strong> Intelligence</li>
 				<li style="text-align:right; margin-top:-1em"><strong>Weight:</strong> 2 lb.</li>
-				<li><strong>Utilize:</strong> Discern a gem’s value (DC 15)</li>
+				<li><strong>Utilize:</strong> Discern a gemâ€™s value (DC 15)</li>
 				<li><strong>Craft:</strong> Arcane Focus, Holy Symbol</li>
 			</ul>
 		</description>
@@ -179,7 +179,7 @@
 		</setters>
 	</element>
 
-	<element name="Leatherworker’s Tools" type="Item" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_LEATHERWORKERS_TOOLS">
+	<element name="Leatherworkerâ€™s Tools" type="Item" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_LEATHERWORKERS_TOOLS">
 		<description>
 			<ul class="unstyled">
 				<li style="margin-bottom:-1em"><strong>Ability:</strong> Dexterity</li>
@@ -198,7 +198,7 @@
 		</setters>
 	</element>
 
-	<element name="Mason’s Tools" type="Item" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_MASONS_TOOLS">
+	<element name="Masonâ€™s Tools" type="Item" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_MASONS_TOOLS">
 		<description>
 			<ul class="unstyled">
 				<li style="margin-bottom:-1em"><strong>Ability:</strong> Strength</li>
@@ -217,7 +217,7 @@
 		</setters>
 	</element>
 
-	<element name="Painter’s Supplies" type="Item" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_PAINTERS_SUPPLIES">
+	<element name="Painterâ€™s Supplies" type="Item" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_PAINTERS_SUPPLIES">
 		<description>
 			<ul class="unstyled">
 				<li style="margin-bottom:-1em"><strong>Ability:</strong> Wisdom</li>
@@ -236,7 +236,7 @@
 		</setters>
 	</element>
 
-	<element name="Potter’s Tools" type="Item" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_POTTERS_TOOLS">
+	<element name="Potterâ€™s Tools" type="Item" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_POTTERS_TOOLS">
 		<description>
 			<ul class="unstyled">
 				<li style="margin-bottom:-1em"><strong>Ability:</strong> Intelligence</li>
@@ -255,7 +255,7 @@
 		</setters>
 	</element>
 
-	<element name="Smith’s Tools" type="Item" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_SMITHS_TOOLS">
+	<element name="Smithâ€™s Tools" type="Item" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_SMITHS_TOOLS">
 		<description>
 			<ul class="unstyled">
 				<li style="margin-bottom:-1em"><strong>Ability:</strong> Strength</li>
@@ -274,7 +274,7 @@
 		</setters>
 	</element>
 
-	<element name="Tinker’s Tools" type="Item" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_TINKERS_TOOLS">
+	<element name="Tinkerâ€™s Tools" type="Item" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_TINKERS_TOOLS">
 		<description>
 			<ul class="unstyled">
 				<li style="margin-bottom:-1em"><strong>Ability:</strong> Dexterity</li>
@@ -293,13 +293,13 @@
 		</setters>
 	</element>
 
-	<element name="Weaver’s Tools" type="Item" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_WEAVERS_TOOLS">
+	<element name="Weaverâ€™s Tools" type="Item" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_WEAVERS_TOOLS">
 		<description>
 			<ul class="unstyled">
 				<li style="margin-bottom:-1em"><strong>Ability:</strong> Dexterity</li>
 				<li style="text-align:right; margin-top:-1em"><strong>Weight:</strong> 5 lb.</li>
 				<li><strong>Utilize:</strong> Mend a tear in clothing (DC 10), or sew a Tiny design (DC 10)</li>
-				<li><strong>Craft:</strong> Padded Armor, Basket, Bedroll, Blanket, Fine Clothes, Net, Robe, Rope, Sack, String, Tent, Traveler’s Clothes</li>
+				<li><strong>Craft:</strong> Padded Armor, Basket, Bedroll, Blanket, Fine Clothes, Net, Robe, Rope, Sack, String, Tent, Travelerâ€™s Clothes</li>
 			</ul>
 		</description>
 		<setters>
@@ -312,7 +312,7 @@
 		</setters>
 	</element>
 
-	<element name="Woodcarver’s Tools" type="Item" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_WOODCARVERS_TOOLS">
+	<element name="Woodcarverâ€™s Tools" type="Item" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_WOODCARVERS_TOOLS">
 		<description>
 			<ul class="unstyled">
 				<li style="margin-bottom:-1em"><strong>Ability:</strong> Dexterity</li>
@@ -331,7 +331,7 @@
 		</setters>
 	</element>
 
-	<element name="Disguise Kit" type="Item" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_DISGUISE_KIT">
+	<element name="Disguise Kit" type="Item" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_DISGUISE_KIT">
 		<description>
 			<ul class="unstyled">
 				<li style="margin-bottom:-1em"><strong>Ability:</strong> Charisma</li>
@@ -349,12 +349,12 @@
 		</setters>
 	</element>
 
-	<element name="Forgery Kit" type="Item" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_FORGERY_KIT">
+	<element name="Forgery Kit" type="Item" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_FORGERY_KIT">
 		<description>
 			<ul class="unstyled">
 				<li style="margin-bottom:-1em"><strong>Ability:</strong> Dexterity</li>
 				<li style="text-align:right; margin-top:-1em"><strong>Weight:</strong> 5 lb.</li>
-				<li><strong>Utilize:</strong> Mimic 10 or fewer words of someone else’s handwriting (DC 15), or duplicate a wax seal (DC 20)</li>
+				<li><strong>Utilize:</strong> Mimic 10 or fewer words of someone elseâ€™s handwriting (DC 15), or duplicate a wax seal (DC 20)</li>
 			</ul>
 		</description>
 		<setters>
@@ -366,11 +366,11 @@
 		</setters>
 	</element>
 
-	<element name="Dice Set" type="Item" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_DICE_SET">
+	<element name="Dice Set" type="Item" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_DICE_SET">
 		<description>
 			<ul class="unstyled">
 				<li style="margin-bottom:-1em"><strong>Ability:</strong> Wisdom</li>
-				<li style="text-align:right; margin-top:-1em"><strong>Weight:</strong> — lb.</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Weight:</strong> â€” lb.</li>
 				<li><strong>Utilize:</strong> Discern whether someone is cheating (DC 10), or win the game (DC 20)</li>
 			</ul>
 		</description>
@@ -378,17 +378,17 @@
 			<set name="keywords">game, gaming set</set>
 			<set name="category">Tools</set>
 			<set name="cost" currency="sp">1</set>
-			<set name="weight" lb="0">—</set>
+			<set name="weight" lb="0">â€”</set>
 			<set name="type">Gaming Set</set>
 			<set name="proficiency">ID_PROFICIENCY_GAMING_SET_PROFICIENCY_DICE_SET</set>
 		</setters>
 	</element>
 
-	<element name="Dragonchess Set" type="Item" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_DRAGONCHESS_SET">
+	<element name="Dragonchess Set" type="Item" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_DRAGONCHESS_SET">
 		<description>
 			<ul class="unstyled">
 				<li style="margin-bottom:-1em"><strong>Ability:</strong> Wisdom</li>
-				<li style="text-align:right; margin-top:-1em"><strong>Weight:</strong> — lb.</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Weight:</strong> â€” lb.</li>
 				<li><strong>Utilize:</strong> Discern whether someone is cheating (DC 10), or win the game (DC 20)</li>
 			</ul>
 		</description>
@@ -396,17 +396,17 @@
 			<set name="keywords">game, gaming set</set>
 			<set name="category">Tools</set>
 			<set name="cost" currency="sp">1</set>
-			<set name="weight" lb="0">—</set>
+			<set name="weight" lb="0">â€”</set>
 			<set name="type">Gaming Set</set>
 			<set name="proficiency">ID_PROFICIENCY_GAMING_SET_PROFICIENCY_DRAGONCHESS_SET</set>
 		</setters>
 	</element>
 
-	<element name="Playing Cards Set" type="Item" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_PLAYING_CARDS_SET">
+	<element name="Playing Cards Set" type="Item" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_PLAYING_CARDS_SET">
 		<description>
 			<ul class="unstyled">
 				<li style="margin-bottom:-1em"><strong>Ability:</strong> Wisdom</li>
-				<li style="text-align:right; margin-top:-1em"><strong>Weight:</strong> — lb.</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Weight:</strong> â€” lb.</li>
 				<li><strong>Utilize:</strong> Discern whether someone is cheating (DC 10), or win the game (DC 20)</li>
 			</ul>
 		</description>
@@ -414,17 +414,17 @@
 			<set name="keywords">game, gaming set</set>
 			<set name="category">Tools</set>
 			<set name="cost" currency="sp">1</set>
-			<set name="weight" lb="0">—</set>
+			<set name="weight" lb="0">â€”</set>
 			<set name="type">Gaming Set</set>
 			<set name="proficiency">ID_PROFICIENCY_GAMING_SET_PROFICIENCY_PLAYING_CARD_SET</set>
 		</setters>
 	</element>
 
-	<element name="Three-Dragon Ante Set" type="Item" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_THREE_DRAGON_ANTE_SET">
+	<element name="Three-Dragon Ante Set" type="Item" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_THREE_DRAGON_ANTE_SET">
 		<description>
 			<ul class="unstyled">
 				<li style="margin-bottom:-1em"><strong>Ability:</strong> Wisdom</li>
-				<li style="text-align:right; margin-top:-1em"><strong>Weight:</strong> — lb.</li>
+				<li style="text-align:right; margin-top:-1em"><strong>Weight:</strong> â€” lb.</li>
 				<li><strong>Utilize:</strong> Discern whether someone is cheating (DC 10), or win the game (DC 20)</li>
 			</ul>
 		</description>
@@ -432,19 +432,19 @@
 			<set name="keywords">game, gaming set</set>
 			<set name="category">Tools</set>
 			<set name="cost" currency="sp">1</set>
-			<set name="weight" lb="0">—</set>
+			<set name="weight" lb="0">â€”</set>
 			<set name="type">Gaming Set</set>
 			<set name="proficiency">ID_PROFICIENCY_GAMING_SET_PROFICIENCY_THREE_DRAGON_ANTE_SET</set>
 		</setters>
 	</element>
 
-	<element name="Herbalism Kit" type="Item" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_HERBALISM_KIT">
+	<element name="Herbalism Kit" type="Item" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_HERBALISM_KIT">
 		<description>
 			<ul class="unstyled">
 				<li style="margin-bottom:-1em"><strong>Ability:</strong> Intelligence</li>
 				<li style="text-align:right; margin-top:-1em"><strong>Weight:</strong> 3 lb.</li>
 				<li><strong>Utilize:</strong> Identify a plant (DC 10)</li>
-				<li><strong>Craft:</strong> Antitoxin, Candle, Healer’s Kit, <i>Potion of Healing</i></li>
+				<li><strong>Craft:</strong> Antitoxin, Candle, Healerâ€™s Kit, <i>Potion of Healing</i></li>
 			</ul>
 		</description>
 		<setters>
@@ -456,7 +456,7 @@
 		</setters>
 	</element>
 
-	<element name="Bagpipes" type="Item" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_INSTRUMENT_BAGPIPES">
+	<element name="Bagpipes" type="Item" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_INSTRUMENT_BAGPIPES">
 		<description>
 			<ul class="unstyled">
 				<li style="margin-bottom:-1em"><strong>Ability:</strong> Charisma</li>
@@ -474,7 +474,7 @@
 		</setters>
 	</element>
 
-	<element name="Drum" type="Item" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_INSTRUMENT_DRUM">
+	<element name="Drum" type="Item" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_INSTRUMENT_DRUM">
 		<description>
 			<ul class="unstyled">
 				<li style="margin-bottom:-1em"><strong>Ability:</strong> Charisma</li>
@@ -492,7 +492,7 @@
 		</setters>
 	</element>
 
-	<element name="Dulcimer" type="Item" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_INSTRUMENT_DULCIMER">
+	<element name="Dulcimer" type="Item" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_INSTRUMENT_DULCIMER">
 		<description>
 			<ul class="unstyled">
 				<li style="margin-bottom:-1em"><strong>Ability:</strong> Charisma</li>
@@ -510,7 +510,7 @@
 		</setters>
 	</element>
 
-	<element name="Flute" type="Item" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_INSTRUMENT_FLUTE">
+	<element name="Flute" type="Item" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_INSTRUMENT_FLUTE">
 		<description>
 			<ul class="unstyled">
 				<li style="margin-bottom:-1em"><strong>Ability:</strong> Charisma</li>
@@ -528,7 +528,7 @@
 		</setters>
 	</element>
 
-	<element name="Horn" type="Item" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_INSTRUMENT_HORN">
+	<element name="Horn" type="Item" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_INSTRUMENT_HORN">
 		<description>
 			<ul class="unstyled">
 				<li style="margin-bottom:-1em"><strong>Ability:</strong> Charisma</li>
@@ -546,7 +546,7 @@
 		</setters>
 	</element>
 
-	<element name="Lute" type="Item" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_INSTRUMENT_LUTE">
+	<element name="Lute" type="Item" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_INSTRUMENT_LUTE">
 		<description>
 			<ul class="unstyled">
 				<li style="margin-bottom:-1em"><strong>Ability:</strong> Charisma</li>
@@ -564,7 +564,7 @@
 		</setters>
 	</element>
 
-	<element name="Lyre" type="Item" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_INSTRUMENT_LYRE">
+	<element name="Lyre" type="Item" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_INSTRUMENT_LYRE">
 		<description>
 			<ul class="unstyled">
 				<li style="margin-bottom:-1em"><strong>Ability:</strong> Charisma</li>
@@ -582,7 +582,7 @@
 		</setters>
 	</element>
 
-	<element name="Pan flute" type="Item" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_INSTRUMENT_PANFLUTE">
+	<element name="Pan flute" type="Item" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_INSTRUMENT_PANFLUTE">
 		<description>
 			<ul class="unstyled">
 				<li style="margin-bottom:-1em"><strong>Ability:</strong> Charisma</li>
@@ -600,7 +600,7 @@
 		</setters>
 	</element>
 
-	<element name="Shawm" type="Item" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_INSTRUMENT_SHAWM">
+	<element name="Shawm" type="Item" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_INSTRUMENT_SHAWM">
 		<description>
 			<ul class="unstyled">
 				<li style="margin-bottom:-1em"><strong>Ability:</strong> Charisma</li>
@@ -618,7 +618,7 @@
 		</setters>
 	</element>
 
-	<element name="Viol" type="Item" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_INSTRUMENT_VIOL">
+	<element name="Viol" type="Item" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_INSTRUMENT_VIOL">
 		<description>
 			<ul class="unstyled">
 				<li style="margin-bottom:-1em"><strong>Ability:</strong> Charisma</li>
@@ -636,7 +636,7 @@
 		</setters>
 	</element>
 
-	<element name="Navigator’s Tools" type="Item" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_NAVIGATORS_TOOLS">
+	<element name="Navigatorâ€™s Tools" type="Item" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_NAVIGATORS_TOOLS">
 		<description>
 			<ul class="unstyled">
 				<li style="margin-bottom:-1em"><strong>Ability:</strong> Wisdom</li>
@@ -653,7 +653,7 @@
 		</setters>
 	</element>
 
-	<element name="Poisoner’s Kit" type="Item" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_POISONERS_KIT">
+	<element name="Poisonerâ€™s Kit" type="Item" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_POISONERS_KIT">
 		<description>
 			<ul class="unstyled">
 				<li style="margin-bottom:-1em"><strong>Ability:</strong> Intelligence</li>
@@ -671,7 +671,7 @@
 		</setters>
 	</element>
 
-	<element name="Thieves’ Tools" type="Item" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_THIEVES_TOOLS">
+	<element name="Thievesâ€™ Tools" type="Item" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_TOOL_THIEVES_TOOLS">
 		<description>
 			<ul class="unstyled">
 				<li style="margin-bottom:-1em"><strong>Ability:</strong> Dexterity</li>
@@ -689,3 +689,4 @@
 	</element>
 
 </elements>
+

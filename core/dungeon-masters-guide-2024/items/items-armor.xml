@@ -1,15 +1,15 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Armor</name>
-		<description>Magical Armors from the Dungeon Master’s Guide 2024</description>
+		<description>Magical Armors from the Dungeon Masterâ€™s Guide 2024</description>
 		<author url="https://marketplace.dndbeyond.com/core-rules/3710000?pid=DB3710000">Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="items-armor.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/core/dungeon-masters-guide-2024/items/items-armor.xml" />
+			<file name="items-armor.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/core/dungeon-masters-guide-2024/items/items-armor.xml" />
 		</update>
 	</info>
 
-	<element name="Adamantine Armor" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ADAMANTINE_ARMOR">
+	<element name="Adamantine Armor" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ADAMANTINE_ARMOR">
 		<supports>Armor</supports>
 		<description>
 			<p>This suit of armor is reinforced with adamantine, one of the hardest substances in existence. While you're wearing it, any Critical Hit against you becomes a normal hit.</p>
@@ -25,7 +25,7 @@
 			<set name="name-format">Adamantine {{parent}}</set>
 		</setters>
 	</element>
-	<element name="Armor, +1" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ARMOR_1">
+	<element name="Armor, +1" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ARMOR_1">
 		<description>
 			<p>You have a +1 bonus to AC while wearing this armor.</p>
 		</description>
@@ -43,7 +43,7 @@
 			<stat name="ac:armored:enhancement" value="1" bonus="enhancement" />
 		</rules>
 	</element>
-	<element name="Armor, +2" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ARMOR_2">
+	<element name="Armor, +2" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ARMOR_2">
 		<description>
 			<p>You have a +2 bonus to AC while wearing this armor.</p>
 		</description>
@@ -61,7 +61,7 @@
 			<stat name="ac:armored:enhancement" value="2" bonus="enhancement" />
 		</rules>
 	</element>
-	<element name="Armor, +3" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ARMOR_3">
+	<element name="Armor, +3" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ARMOR_3">
 		<description>
 			<p>You have a +3 bonus to AC while wearing this armor.</p>
 		</description>
@@ -79,7 +79,7 @@
 			<stat name="ac:armored:enhancement" value="3" bonus="enhancement" />
 		</rules>
 	</element>	
-	<element name="Armor of Gleaming" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ARMOR_OF_GLEAMING">
+	<element name="Armor of Gleaming" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ARMOR_OF_GLEAMING">
 		<description>
 			<p>This armor never gets dirty.</p>
 		</description>
@@ -93,7 +93,7 @@
 			<set name="name-format">{{parent}} of Gleaming</set>
 		</setters>
 	</element>
-	<element name="Armor of Invulnerability" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ARMOR_OF_INVULNERABILITY">
+	<element name="Armor of Invulnerability" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ARMOR_OF_INVULNERABILITY">
 		<description>
 			<p>You have Resistance to Bludgeoning, Piercing, and Slashing damage while you wear this armor.</p>
 			<p class="indent"><b><i>Metal Shell.</i></b> You can take a Magic Action to give yourself Immunity to Bludgeoning, Piercing, and Slashing damage for 10 minutes or until you are no longer wearing the armor. Once this property is used, it can't be used again until the next dawn.</p>
@@ -114,7 +114,7 @@
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_PIERCING" />
 		</rules>
 	</element>
-	<element name="Armor of Resistance" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ARMOR_OF_RESISTANCE">
+	<element name="Armor of Resistance" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ARMOR_OF_RESISTANCE">
 		<description>
 			<p>You have Resistance to one type of damage while you wear this armor. The DM chooses the type or determines it randomly by rolling on the following table.</p>
 			<table>
@@ -146,7 +146,7 @@
 		<rules>
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_ACID" />
 		</rules>
-	</element>	<element name="Armor of Resistance, Acid" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ARMOR_OF_RESISTANCE_ACID">
+	</element>	<element name="Armor of Resistance, Acid" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ARMOR_OF_RESISTANCE_ACID">
 		<description>
 			<p>You have resistance to acid damage while you wear this armor.</p>
 		</description>
@@ -165,7 +165,7 @@
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_ACID" />
 		</rules>
 	</element>
-	<element name="Armor of Resistance, Cold" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ARMOR_OF_RESISTANCE_COLD">
+	<element name="Armor of Resistance, Cold" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ARMOR_OF_RESISTANCE_COLD">
 		<description>
 			<p>You have resistance to cold damage while you wear this armor.</p>
 		</description>
@@ -184,7 +184,7 @@
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_COLD" />
 		</rules>
 	</element>	
-	<element name="Armor of Resistance, Fire" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ARMOR_OF_RESISTANCE_FIRE">
+	<element name="Armor of Resistance, Fire" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ARMOR_OF_RESISTANCE_FIRE">
 		<description>
 			<p>You have resistance to fire damage while you wear this armor.</p>
 		</description>
@@ -203,7 +203,7 @@
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FIRE" />
 		</rules>
 	</element>	
-	<element name="Armor of Resistance, Force" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ARMOR_OF_RESISTANCE_FORCE">
+	<element name="Armor of Resistance, Force" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ARMOR_OF_RESISTANCE_FORCE">
 		<description>
 			<p>You have resistance to force damage while you wear this armor.</p>
 		</description>
@@ -222,7 +222,7 @@
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FORCE" />
 		</rules>
 	</element>	
-	<element name="Armor of Resistance, Lightning" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ARMOR_OF_RESISTANCE_LIGHTNING">
+	<element name="Armor of Resistance, Lightning" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ARMOR_OF_RESISTANCE_LIGHTNING">
 		<description>
 			<p>You have resistance to lightning damage while you wear this armor.</p>
 		</description>
@@ -241,7 +241,7 @@
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_LIGHTNING" />
 		</rules>
 	</element>	
-	<element name="Armor of Resistance, Necrotic" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ARMOR_OF_RESISTANCE_NECROTIC">
+	<element name="Armor of Resistance, Necrotic" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ARMOR_OF_RESISTANCE_NECROTIC">
 		<description>
 			<p>You have resistance to necrotic damage while you wear this armor.</p>
 		</description>
@@ -260,7 +260,7 @@
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_NECROTIC" />
 		</rules>
 	</element>	
-	<element name="Armor of Resistance, Poison" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ARMOR_OF_RESISTANCE_POISON">
+	<element name="Armor of Resistance, Poison" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ARMOR_OF_RESISTANCE_POISON">
 		<description>
 			<p>You have resistance to poison damage while you wear this armor.</p>
 		</description>
@@ -279,7 +279,7 @@
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_POISON" />
 		</rules>
 	</element>	
-	<element name="Armor of Resistance, Psychic" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ARMOR_OF_RESISTANCE_PSYCHIC">
+	<element name="Armor of Resistance, Psychic" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ARMOR_OF_RESISTANCE_PSYCHIC">
 		<description>
 			<p>You have resistance to psychic damage while you wear this armor.</p>
 		</description>
@@ -298,7 +298,7 @@
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_PSYCHIC" />
 		</rules>
 	</element>	
-	<element name="Armor of Resistance, Radiant" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ARMOR_OF_RESISTANCE_RADIANT">
+	<element name="Armor of Resistance, Radiant" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ARMOR_OF_RESISTANCE_RADIANT">
 		<description>
 			<p>You have resistance to radiant damage while you wear this armor.</p>
 		</description>
@@ -317,7 +317,7 @@
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_RADIANT" />
 		</rules>
 	</element>	
-	<element name="Armor of Resistance, Thunder" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ARMOR_OF_RESISTANCE_THUNDER">
+	<element name="Armor of Resistance, Thunder" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ARMOR_OF_RESISTANCE_THUNDER">
 		<description>
 			<p>You have resistance to thunder damage while you wear this armor.</p>
 		</description>
@@ -336,7 +336,7 @@
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_THUNDER" />
 		</rules>
 	</element>
-	<element name="Armor of Vulnerability, Bludgeoning" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ARMOR_OF_VULNERABILITY_BLUDGEONING">
+	<element name="Armor of Vulnerability, Bludgeoning" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ARMOR_OF_VULNERABILITY_BLUDGEONING">
 		<description>
 			<p>While wearing this armor, you have Resistance to Bludgeoning damage.</p>
 			<p class="indent"><b><i>Curse.</i></b> This armor is cursed, a fact that is revealed only when the <i>Identify</i> spell is cast on the armor or you attune to it. Attuning to the armor curses you until you are targeted by a <i>Remove Curse</i> spell or similar magic; removing the armor fails to end the curse. While cursed, you have Vulnerability to Piercing and Slashing damage.</p>
@@ -359,7 +359,7 @@
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_VULNERABILITY_SLASHING" />
 		</rules>
 	</element>
-	<element name="Armor of Vulnerability, Piercing" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ARMOR_OF_VULNERABILITY_PIERCING">
+	<element name="Armor of Vulnerability, Piercing" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ARMOR_OF_VULNERABILITY_PIERCING">
 		<description>
 			<p>While wearing this armor, you have Resistance to Piercing damage.</p>
 			<p class="indent"><b><i>Curse.</i></b> This armor is cursed, a fact that is revealed only when the <i>Identify</i> spell is cast on the armor or you attune to it. Attuning to the armor curses you until you are targeted by a <i>Remove Curse</i> spell or similar magic; removing the armor fails to end the curse. While cursed, you have Vulnerability to Bludgeoning and Slashing damage.</p>
@@ -382,7 +382,7 @@
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_VULNERABILITY_SLASHING" />
 		</rules>
 	</element>
-	<element name="Armor of Vulnerability, Slashing" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ARMOR_OF_VULNERABILITY_SLASHING">
+	<element name="Armor of Vulnerability, Slashing" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ARMOR_OF_VULNERABILITY_SLASHING">
 		<description>
 			<p>While wearing this armor, you have Resistance to Slashing damage.</p>
 			<p class="indent"><b><i>Curse.</i></b> This armor is cursed, a fact that is revealed only when the <i>Identify</i> spell is cast on the armor or you attune to it. Attuning to the armor curses you until you are targeted by a <i>Remove Curse</i> spell or similar magic; removing the armor fails to end the curse. While cursed, you have Vulnerability to Bludgeoning and Piercing damage.</p>
@@ -406,7 +406,7 @@
 		</rules>
 	</element>
 
-	<element name="Cast-Off Armor" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_CAST_OFF_ARMOR">
+	<element name="Cast-Off Armor" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_CAST_OFF_ARMOR">
 		<description>
 			<p>You can doff this armor as a Magic Action.</p>
 		</description>
@@ -420,7 +420,7 @@
 			<set name="name-format">Cast-Off {{parent}}</set>
 		</setters>
 	</element>
-	<element name="Demon Armor" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_DEMON_ARMOR">
+	<element name="Demon Armor" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_DEMON_ARMOR">
 		<description>
 			<p>While wearing this armor, you gain a +1 bonus to Armor Class, and you know Abyssal. In addition, the armor's clawed gauntlets allow your Unarmed Strikes to deal 1d8 Slashing damage instead of the usual Bludgeoning damage, and you gain a +1 bonus to the attack and damage rolls of your Unarmed Strikes.</p>
 			<p class="indent"><b><i>Curse.</i></b> Once you don this cursed armor, you can't doff it unless you are targeted by a <i>Remove Curse</i> spell or similar magic. While wearing the armor, you have Disadvantage on attack rolls against demons and on saving throws against their spells and special abilities.</p>
@@ -443,7 +443,7 @@
 		</rules>
 	</element>
 
-	<element name="Dragon Scale Mail, Black" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_DRAGON_SCALE_MAIL_BLACK">
+	<element name="Dragon Scale Mail, Black" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_DRAGON_SCALE_MAIL_BLACK">
 		<description>
 			<p>Dragon Scale Mail is made of the scales of one kind of dragon. Sometimes dragons collect their cast-off scales and gift them. Other times, hunters carefully preserve the hide of a dead dragon. In either case, Dragon Scale Mail is highly valued.</p>
 			<p class="indent">While wearing this armor, you gain a +1 bonus to Armor Class, you have Advantage on saving throws against the breath weapons of Dragons, and you have Resistance to Acid damage.</p>
@@ -465,7 +465,7 @@
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_ACID" />
 		</rules>
 	</element>
-	<element name="Dragon Scale Mail, Blue" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_DRAGON_SCALE_MAIL_BLUE">
+	<element name="Dragon Scale Mail, Blue" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_DRAGON_SCALE_MAIL_BLUE">
 		<description>
 			<p>Dragon Scale Mail is made of the scales of one kind of dragon. Sometimes dragons collect their cast-off scales and gift them. Other times, hunters carefully preserve the hide of a dead dragon. In either case, Dragon Scale Mail is highly valued.</p>
 			<p class="indent">While wearing this armor, you gain a +1 bonus to Armor Class, you have Advantage on saving throws against the breath weapons of Dragons, and you have Resistance to Lightning damage.</p>
@@ -487,7 +487,7 @@
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_LIGHTNING" />
 		</rules>
 	</element>
-	<element name="Dragon Scale Mail, Brass" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_DRAGON_SCALE_MAIL_BRASS">
+	<element name="Dragon Scale Mail, Brass" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_DRAGON_SCALE_MAIL_BRASS">
 		<description>
 			<p>Dragon Scale Mail is made of the scales of one kind of dragon. Sometimes dragons collect their cast-off scales and gift them. Other times, hunters carefully preserve the hide of a dead dragon. In either case, Dragon Scale Mail is highly valued.</p>
 			<p class="indent">While wearing this armor, you gain a +1 bonus to Armor Class, you have Advantage on saving throws against the breath weapons of Dragons, and you have Resistance to Fire damage.</p>
@@ -509,7 +509,7 @@
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FIRE" />
 		</rules>
 	</element>
-	<element name="Dragon Scale Mail, Bronze" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_DRAGON_SCALE_MAIL_BRONZE">
+	<element name="Dragon Scale Mail, Bronze" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_DRAGON_SCALE_MAIL_BRONZE">
 		<description>
 			<p>Dragon Scale Mail is made of the scales of one kind of dragon. Sometimes dragons collect their cast-off scales and gift them. Other times, hunters carefully preserve the hide of a dead dragon. In either case, Dragon Scale Mail is highly valued.</p>
 			<p class="indent">While wearing this armor, you gain a +1 bonus to Armor Class, you have Advantage on saving throws against the breath weapons of Dragons, and you have Resistance to Lightning damage.</p>
@@ -531,7 +531,7 @@
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_LIGHTNING" />
 		</rules>
 	</element>
-	<element name="Dragon Scale Mail, Copper" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_DRAGON_SCALE_MAIL_COPPER">
+	<element name="Dragon Scale Mail, Copper" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_DRAGON_SCALE_MAIL_COPPER">
 		<description>
 			<p>Dragon Scale Mail is made of the scales of one kind of dragon. Sometimes dragons collect their cast-off scales and gift them. Other times, hunters carefully preserve the hide of a dead dragon. In either case, Dragon Scale Mail is highly valued.</p>
 			<p class="indent">While wearing this armor, you gain a +1 bonus to Armor Class, you have Advantage on saving throws against the breath weapons of Dragons, and you have Resistance to Acid damage.</p>
@@ -553,7 +553,7 @@
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_ACID" />
 		</rules>
 	</element>
-	<element name="Dragon Scale Mail, Gold" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_DRAGON_SCALE_MAIL_GOLD">
+	<element name="Dragon Scale Mail, Gold" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_DRAGON_SCALE_MAIL_GOLD">
 		<description>
 			<p>Dragon Scale Mail is made of the scales of one kind of dragon. Sometimes dragons collect their cast-off scales and gift them. Other times, hunters carefully preserve the hide of a dead dragon. In either case, Dragon Scale Mail is highly valued.</p>
 			<p class="indent">While wearing this armor, you gain a +1 bonus to Armor Class, you have Advantage on saving throws against the breath weapons of Dragons, and you have Resistance to Fire damage.</p>
@@ -575,7 +575,7 @@
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FIRE" />
 		</rules>
 	</element>
-	<element name="Dragon Scale Mail, Green" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_DRAGON_SCALE_MAIL_GREEN">
+	<element name="Dragon Scale Mail, Green" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_DRAGON_SCALE_MAIL_GREEN">
 		<description>
 			<p>Dragon Scale Mail is made of the scales of one kind of dragon. Sometimes dragons collect their cast-off scales and gift them. Other times, hunters carefully preserve the hide of a dead dragon. In either case, Dragon Scale Mail is highly valued.</p>
 			<p class="indent">While wearing this armor, you gain a +1 bonus to Armor Class, you have Advantage on saving throws against the breath weapons of Dragons, and you have Resistance to Poison damage.</p>
@@ -597,7 +597,7 @@
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_POISON" />
 		</rules>
 	</element>
-	<element name="Dragon Scale Mail, Red" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_DRAGON_SCALE_MAIL_RED">
+	<element name="Dragon Scale Mail, Red" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_DRAGON_SCALE_MAIL_RED">
 		<description>
 			<p>Dragon Scale Mail is made of the scales of one kind of dragon. Sometimes dragons collect their cast-off scales and gift them. Other times, hunters carefully preserve the hide of a dead dragon. In either case, Dragon Scale Mail is highly valued.</p>
 			<p class="indent">While wearing this armor, you gain a +1 bonus to Armor Class, you have Advantage on saving throws against the breath weapons of Dragons, and you have Resistance to Fire damage.</p>
@@ -619,7 +619,7 @@
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FIRE" />
 		</rules>
 	</element>
-	<element name="Dragon Scale Mail, Silver" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_DRAGON_SCALE_MAIL_SILVER">
+	<element name="Dragon Scale Mail, Silver" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_DRAGON_SCALE_MAIL_SILVER">
 		<description>
 			<p>Dragon Scale Mail is made of the scales of one kind of dragon. Sometimes dragons collect their cast-off scales and gift them. Other times, hunters carefully preserve the hide of a dead dragon. In either case, Dragon Scale Mail is highly valued.</p>
 			<p class="indent">While wearing this armor, you gain a +1 bonus to Armor Class, you have Advantage on saving throws against the breath weapons of Dragons, and you have Resistance to Cold damage.</p>
@@ -641,7 +641,7 @@
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_COLD" />
 		</rules>
 	</element>
-	<element name="Dragon Scale Mail, White" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_DRAGON_SCALE_MAIL_WHITE">
+	<element name="Dragon Scale Mail, White" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_DRAGON_SCALE_MAIL_WHITE">
 		<description>
 			<p>Dragon Scale Mail is made of the scales of one kind of dragon. Sometimes dragons collect their cast-off scales and gift them. Other times, hunters carefully preserve the hide of a dead dragon. In either case, Dragon Scale Mail is highly valued.</p>
 			<p class="indent">While wearing this armor, you gain a +1 bonus to Armor Class, you have Advantage on saving throws against the breath weapons of Dragons, and you have Resistance to Cold damage.</p>
@@ -664,7 +664,7 @@
 		</rules>
 	</element>
 
-	<element name="Dwarven Half Plate" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_DWARVEN_HALF_PLATE">
+	<element name="Dwarven Half Plate" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_DWARVEN_HALF_PLATE">
 		<description>
 			<p>While wearing this armor, you gain a +2 bonus to Armor Class. In addition, if an effect moves you against your will along the ground, you can take a Reaction to reduce the distance you are moved by up to 10 feet.</p>
 		</description>
@@ -683,7 +683,7 @@
 			<stat name="ac:armored:enhancement" value="2" bonus="enhancement" />
 		</rules>
 	</element>
-	<element name="Dwarven Plate" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_DWARVEN_PLATE">
+	<element name="Dwarven Plate" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_DWARVEN_PLATE">
 		<description>
 			<p>While wearing this armor, you gain a +2 bonus to Armor Class. In addition, if an effect moves you against your will along the ground, you can take a Reaction to reduce the distance you are moved by up to 10 feet.</p>
 		</description>
@@ -702,7 +702,7 @@
 			<stat name="ac:armored:enhancement" value="2" bonus="enhancement" />
 		</rules>
 	</element>
-	<element name="Efreeti Chain Shirt" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_EFREETI_CHAIN_SHIRT">
+	<element name="Efreeti Chain Shirt" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_EFREETI_CHAIN_SHIRT">
 		<description>
 			<p>While wearing this armor, you gain a +3 bonus to Armor Class, you have Immunity to Fire damage, and you know Primordial. In addition, you can stand on and move across molten rock as if it were solid ground.</p>
 		</description>
@@ -724,7 +724,7 @@
 			<grant type="Language" id="ID_WOTC_PHB24_LANGUAGE_PRIMORDIAL" />
 		</rules>
 	</element>
-	<element name="Efreeti Chain Mail" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_EFREETI_CHAIN_MAIL">
+	<element name="Efreeti Chain Mail" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_EFREETI_CHAIN_MAIL">
 		<description>
 			<p>While wearing this armor, you gain a +3 bonus to Armor Class, you have Immunity to Fire damage, and you know Primordial. In addition, you can stand on and move across molten rock as if it were solid ground.</p>
 		</description>
@@ -746,7 +746,7 @@
 			<grant type="Language" id="ID_LANGUAGE_PRIMORDIAL" />
 		</rules>
 	</element>
-	<element name="Elven Chain" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ELVEN_CHAIN">
+	<element name="Elven Chain" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ELVEN_CHAIN">
 		<description>
 			<p>You gain a +1 bonus to Armor Class while you wear this armor. You are considered trained with this armor even if you lack training with Medium or Heavy armor.</p>
 			<h5>Applicable Armor</h5>
@@ -754,7 +754,7 @@
 				<thead>
 					<tr><td class="left">Armor</td><td class="left">Armor Class</td><td class="left">Strength</td><td class="left">Stealth</td></tr>
 				</thead>
-					<tr><td class="left">Elven Chain Shirt</td><td class="left">13 + Dex modifier (max 2)</td><td class="left">—</td><td class="left">—</td></tr>
+					<tr><td class="left">Elven Chain Shirt</td><td class="left">13 + Dex modifier (max 2)</td><td class="left">â€”</td><td class="left">â€”</td></tr>
 					<tr><td class="left">Elven Chain Mail</td><td class="left">16</td><td class="left">Str 13</td><td class="left">Disadvantage</td></tr>
 			</table>
 		</description>
@@ -772,7 +772,7 @@
 			<stat name="ac:armored:enhancement" value="1" bonus="enhancement" />
 		</rules>
 	</element>
-	<element name="Elven Chain Shirt" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ELVEN_CHAIN_SHIRT">
+	<element name="Elven Chain Shirt" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ELVEN_CHAIN_SHIRT">
 		<description>
 			<p>You gain a +1 bonus to Armor Class while you wear this armor. You are considered trained with this armor even if you lack training with Medium armor.</p>
 		</description>
@@ -792,7 +792,7 @@
 			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_CHAIN_SHIRT" />
 		</rules>
 	</element>
-	<element name="Elven Chain Mail" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ELVEN_CHAIN_MAIL">
+	<element name="Elven Chain Mail" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ELVEN_CHAIN_MAIL">
 		<description>
 			<p>You gain a +1 bonus to Armor Class while you wear this armor. You are considered trained with this armor even if you lack training with Heavy armor.</p>
 		</description>
@@ -813,7 +813,7 @@
 		</rules>
 	</element>
 
-	<element name="Enspelled Armor (Cantrip)" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ENSPELLED_ARMOR_CANTRIP">
+	<element name="Enspelled Armor (Cantrip)" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ENSPELLED_ARMOR_CANTRIP">
 		<description>
 			<p>Bound into this armor is a cantrip. The cantrip is determined when the armor is created and must belong to the Abjuration or Illusion school of magic. The armor has 6 charges and regains 1d6 expended charges daily at dawn. While wearing the armor, you can expend 1 charge to cast its spell.</p>
 			<p class="indent">The spell's saving throw DC is 13, and its attack bonus is +5.</p>
@@ -834,7 +834,7 @@
 			<select type="Spell" name="Enspelled Armor (Cantrip)" supports="0,(Abjuration||Illusion)" />
 		</rules>
 	</element>
-	<element name="Enspelled Armor (Level 1)" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ENSPELLED_ARMOR_LEVEL_1">
+	<element name="Enspelled Armor (Level 1)" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ENSPELLED_ARMOR_LEVEL_1">
 		<description>
 			<p>Bound into this armor is a level 1 spell. The spell is determined when the armor is created and must belong to the Abjuration or Illusion school of magic. The armor has 6 charges and regains 1d6 expended charges daily at dawn. While wearing the armor, you can expend 1 charge to cast its spell.</p>
 			<p class="indent">The spell's saving throw DC is 13, and its attack bonus is +5.</p>
@@ -855,7 +855,7 @@
 			<select type="Spell" name="Enspelled Armor (Level 1)" supports="1,(Abjuration||Illusion)" />
 		</rules>
 	</element>
-	<element name="Enspelled Armor (Level 2)" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ENSPELLED_ARMOR_LEVEL_2">
+	<element name="Enspelled Armor (Level 2)" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ENSPELLED_ARMOR_LEVEL_2">
 		<description>
 			<p>Bound into this armor is a level 2 spell. The spell is determined when the armor is created and must belong to the Abjuration or Illusion school of magic. The armor has 6 charges and regains 1d6 expended charges daily at dawn. While wearing the armor, you can expend 1 charge to cast its spell.</p>
 			<p class="indent">The spell's saving throw DC is 13, and its attack bonus is +5.</p>
@@ -876,7 +876,7 @@
 			<select type="Spell" name="Enspelled Armor (Level 2)" supports="2,(Abjuration||Illusion)" />
 		</rules>
 	</element>
-	<element name="Enspelled Armor (Level 3)" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ENSPELLED_ARMOR_LEVEL_3">
+	<element name="Enspelled Armor (Level 3)" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ENSPELLED_ARMOR_LEVEL_3">
 		<description>
 			<p>Bound into this armor is a level 3 spell. The spell is determined when the armor is created and must belong to the Abjuration or Illusion school of magic. The armor has 6 charges and regains 1d6 expended charges daily at dawn. While wearing the armor, you can expend 1 charge to cast its spell.</p>
 			<p class="indent">The spell's saving throw DC is 15, and its attack bonus is +7.</p>
@@ -897,7 +897,7 @@
 			<select type="Spell" name="Enspelled Armor (Level 3)" supports="3,(Abjuration||Illusion)" />
 		</rules>
 	</element>
-	<element name="Enspelled Armor (Level 4)" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ENSPELLED_ARMOR_LEVEL_4">
+	<element name="Enspelled Armor (Level 4)" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ENSPELLED_ARMOR_LEVEL_4">
 		<description>
 			<p>Bound into this armor is a level 4 spell. The spell is determined when the armor is created and must belong to the Abjuration or Illusion school of magic. The armor has 6 charges and regains 1d6 expended charges daily at dawn. While wearing the armor, you can expend 1 charge to cast its spell.</p>
 			<p class="indent">The spell's saving throw DC is 15, and its attack bonus is +7.</p>
@@ -918,7 +918,7 @@
 			<select type="Spell" name="Enspelled Armor (Level 4)" supports="4,(Abjuration||Illusion)" />
 		</rules>
 	</element>
-	<element name="Enspelled Armor (Level 5)" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ENSPELLED_ARMOR_LEVEL_5">
+	<element name="Enspelled Armor (Level 5)" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ENSPELLED_ARMOR_LEVEL_5">
 		<description>
 			<p>Bound into this armor is a level 5 spell. The spell is determined when the armor is created and must belong to the Abjuration or Illusion school of magic. The armor has 6 charges and regains 1d6 expended charges daily at dawn. While wearing the armor, you can expend 1 charge to cast its spell.</p>
 			<p class="indent">The spell's saving throw DC is 17, and its attack bonus is +9.</p>
@@ -939,7 +939,7 @@
 			<select type="Spell" name="Enspelled Armor (Level 5)" supports="5,(Abjuration||Illusion)" />
 		</rules>
 	</element>
-	<element name="Enspelled Armor (Level 6)" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ENSPELLED_ARMOR_LEVEL_6">
+	<element name="Enspelled Armor (Level 6)" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ENSPELLED_ARMOR_LEVEL_6">
 		<description>
 			<p>Bound into this armor is a level 6 spell. The spell is determined when the armor is created and must belong to the Abjuration or Illusion school of magic. The armor has 6 charges and regains 1d6 expended charges daily at dawn. While wearing the armor, you can expend 1 charge to cast its spell.</p>
 			<p class="indent">The spell's saving throw DC is 17, and its attack bonus is +9.</p>
@@ -960,7 +960,7 @@
 			<select type="Spell" name="Enspelled Armor (Level 6)" supports="6,(Abjuration||Illusion)" />
 		</rules>
 	</element>
-	<element name="Enspelled Armor (Level 7)" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ENSPELLED_ARMOR_LEVEL_7">
+	<element name="Enspelled Armor (Level 7)" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ENSPELLED_ARMOR_LEVEL_7">
 		<description>
 			<p>Bound into this armor is a level 7 spell. The spell is determined when the armor is created and must belong to the Abjuration or Illusion school of magic. The armor has 6 charges and regains 1d6 expended charges daily at dawn. While wearing the armor, you can expend 1 charge to cast its spell.</p>
 			<p class="indent">The spell's saving throw DC is 18, and its attack bonus is +10.</p>
@@ -981,7 +981,7 @@
 			<select type="Spell" name="Enspelled Armor (Level 7)" supports="7,(Abjuration||Illusion)" />
 		</rules>
 	</element>
-	<element name="Enspelled Armor (Level 8)" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ENSPELLED_ARMOR_LEVEL_8">
+	<element name="Enspelled Armor (Level 8)" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ENSPELLED_ARMOR_LEVEL_8">
 		<description>
 			<p>Bound into this armor is a level 8 spell. The spell is determined when the armor is created and must belong to the Abjuration or Illusion school of magic. The armor has 6 charges and regains 1d6 expended charges daily at dawn. While wearing the armor, you can expend 1 charge to cast its spell.</p>
 			<p class="indent">The spell's saving throw DC is 18, and its attack bonus is +10.</p>
@@ -1003,9 +1003,9 @@
 		</rules>
 	</element>
 
-	<element name="Glamoured Studded Leather" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_GLAMOURED_STUDDED_LEATHER">
+	<element name="Glamoured Studded Leather" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_GLAMOURED_STUDDED_LEATHER">
 		<description>
-			<p>While wearing this armor, you gain a +1 bonus to Armor Class. You can also take a Bonus Action to cause the armor to assume the appearance of a normal set of clothing or some other kind of armor. You decide what it looks like—including color, style, and accessories—but the armor retains its normal bulk and weight. The illusory appearance lasts until you use this property again or doff the armor.</p>
+			<p>While wearing this armor, you gain a +1 bonus to Armor Class. You can also take a Bonus Action to cause the armor to assume the appearance of a normal set of clothing or some other kind of armor. You decide what it looks likeâ€”including color, style, and accessoriesâ€”but the armor retains its normal bulk and weight. The illusory appearance lasts until you use this property again or doff the armor.</p>
 		</description>
 		<setters>
 			<set name="keywords">studded, leather</set>
@@ -1021,7 +1021,7 @@
 			<stat name="ac:armored:enhancement" value="1" bonus="enhancement" />
 		</rules>
 	</element>
-	<element name="Mariner’s Armor" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_MARINERS_ARMOR">
+	<element name="Marinerâ€™s Armor" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_MARINERS_ARMOR">
 		<description>
 			<p>While wearing this armor, you have a Swim Speed equal to your Speed. In addition, if you start your turn underwater with 0 Hit Points, you immediately regain 1d4 Hit Points. The armor can't heal anyone again until the next dawn.</p>
 			<p class="indent">The armor is decorated with fish and shell motifs.</p>
@@ -1033,13 +1033,13 @@
 			<set name="type" addition="light, medium, or heavy">Armor</set>
 			<set name="rarity">Uncommon</set>
 			<set name="armor">ID_INTERNAL_ARMOR_GROUP_LIGHT|ID_INTERNAL_ARMOR_GROUP_MEDIUM|ID_INTERNAL_ARMOR_GROUP_HEAVY</set>
-			<set name="name-format">Mariner’s {{parent}}</set>
+			<set name="name-format">Marinerâ€™s {{parent}}</set>
 		</setters>
 		<rules>
 			<stat name="speed:swim" value="speed" bonus="base" />
 		</rules>
 	</element>
-	<element name="Mithral Armor" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_MITHRAL_ARMOR">
+	<element name="Mithral Armor" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_MITHRAL_ARMOR">
 		<description>
 			<p>Mithral is a light, flexible metal. A mithral chain shirt or breastplate can be worn under normal clothes.</p>
 			<p class="indent">If the armor normally imposes disadvantage on Dexterity (Stealth) checks or has a Strength requirement, the mithral version of the armor doesn't.</p>
@@ -1059,7 +1059,7 @@
 			<grant type="Grants" id="ID_INTERNAL_GRANT_ARMOR_IGNORE_STRENGTH_REQUIREMENT" />
 		</rules>
 	</element>		
-	<element name="Half Plate Armor of Etherealness" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_HALF_PLATE_ARMOR_OF_ETHEREALNESS">
+	<element name="Half Plate Armor of Etherealness" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_HALF_PLATE_ARMOR_OF_ETHEREALNESS">
 		<description>
 			<p>While you're wearing this armor, you can take a Magic action and use a command word to gain the effect of the <i>Etherealness</i> spell. The spell ends immediately if you remove the armor or take a Magic action to repeat the command word. This property of the armor can't be used again until the next dawn.</p>
 		</description>
@@ -1074,7 +1074,7 @@
 			<set name="armor">Half Plate</set>
 		</setters>
 	</element>
-	<element name="Plate Armor of Etherealness" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_PLATE_ARMOR_OF_ETHEREALNESS">
+	<element name="Plate Armor of Etherealness" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_PLATE_ARMOR_OF_ETHEREALNESS">
 		<description>
 			<p>While you're wearing this armor, you can take a Magic action and use a command word to gain the effect of the <i>Etherealness</i> spell. The spell ends immediately if you remove the armor or take a Magic action to repeat the command word. This property of the armor can't be used again until the next dawn.</p>
 		</description>
@@ -1089,7 +1089,7 @@
 			<set name="armor">Plate</set>
 		</setters>
 	</element>
-	<element name="Smoldering Armor" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_SMOLDERING_ARMOR">
+	<element name="Smoldering Armor" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_SMOLDERING_ARMOR">
 		<description>
 			<p>Wisps of harmless, odorless smoke rise from this armor while it is worn.</p>
 		</description>
@@ -1105,7 +1105,7 @@
 	</element>
 
 	<!-- shields -->
-	<element name="Shield, +1" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_SHIELD_1">
+	<element name="Shield, +1" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_SHIELD_1">
 		<description>
 			<p>While holding this Shield, you have a +1 bonus to Armor Class, in addition to the Shield's normal bonus to AC.</p>
 		</description>
@@ -1123,7 +1123,7 @@
 			<stat name="ac:shield" value="1" bonus="enhancement" />
 		</rules>
 	</element>
-	<element name="Shield, +2" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_SHIELD_2">
+	<element name="Shield, +2" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_SHIELD_2">
 		<description>
 			<p>While holding this Shield, you have a +2 bonus to Armor Class, in addition to the Shield's normal bonus to AC.</p>
 		</description>
@@ -1141,7 +1141,7 @@
 			<stat name="ac:shield" value="2" bonus="enhancement" />
 		</rules>
 	</element>
-	<element name="Shield, +3" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_SHIELD_3">
+	<element name="Shield, +3" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_SHIELD_3">
 		<description>
 			<p>While holding this Shield, you have a +3 bonus to Armor Class, in addition to the Shield's normal bonus to AC.</p>
 		</description>
@@ -1160,7 +1160,7 @@
 		</rules>
 	</element>
 
-	<element name="Animated Shield" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ANIMATED_SHIELD">
+	<element name="Animated Shield" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ANIMATED_SHIELD">
 		<description>
 			<p>While holding this Shield, you can take a Bonus Action to cause it to animate. The Shield leaps into the air and hovers in your space to protect you as if you were wielding it, leaving your hands free. The Shield remains animate for 1 minute, until you take a Bonus Action to end this effect, or until you die or have the Incapacitated condition, at which point the Shield falls to the ground or into your hand if you have one free.</p>
 		</description>
@@ -1174,7 +1174,7 @@
 			<set name="armor">ID_INTERNAL_ARMOR_GROUP_SHIELD</set>
 		</setters>
 	</element>
-	<element name="Arrow-Catching Shield" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ARROW_CATCHING_SHIELD">
+	<element name="Arrow-Catching Shield" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ARROW_CATCHING_SHIELD">
 		<description>
 			<p>You gain a +2 bonus to Armor Class against ranged attack rolls while you wield this Shield. This bonus is in addition to the Shield's normal bonus to AC.</p>
 			<p class="indent">Whenever an attacker makes a ranged attack roll against a target within 5 feet of you, you can take a Reaction to become the target of the attack instead.</p>
@@ -1189,7 +1189,7 @@
 			<set name="armor">ID_INTERNAL_ARMOR_GROUP_SHIELD</set>
 		</setters>
 	</element>
-	<element name="Sentinel Shield" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_SENTINEL_SHIELD">
+	<element name="Sentinel Shield" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_SENTINEL_SHIELD">
 		<description>
 			<p>While holding this Shield, you have Advantage on Initiative rolls and Wisdom (Perception) checks. The Shield is emblazoned with a symbol of an eye.</p>
 		</description>
@@ -1205,7 +1205,7 @@
 			<grant type="Grants" id="ID_INTERNAL_GRANTS_INITIATIVE_ADVANTAGE" />
 		</rules>
 	</element>
-	<element name="Shield of Expression" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_SHIELD_OF_EXPRESSION">
+	<element name="Shield of Expression" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_SHIELD_OF_EXPRESSION">
 		<description>
 			<p>The front of this Shield is shaped in the likeness of a face. While bearing the Shield, you can take a Bonus Action to alter the face's expression.</p>
 		</description>
@@ -1219,7 +1219,7 @@
 			<set name="name-format">{{parent}} of Expression</set>
 		</setters>
 	</element>
-	<element name="Shield of Missile Attraction" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_SHIELD_OF_MISSILE_ATTRACTION">
+	<element name="Shield of Missile Attraction" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_SHIELD_OF_MISSILE_ATTRACTION">
 		<description>
 			<p>While holding this Shield, you have Resistance to damage from attacks made with Ranged weapons.</p>
 			<p class="indent"><b><i>Curse.</i></b> This Shield is cursed. Attuning to it curses you until you are targeted by a <i>Remove Curse</i> spell or similar magic. Removing the Shield fails to end the curse on you. Whenever an attack with a Ranged weapon targets a creature within 10 feet of you, the curse causes you to become the target instead.</p>
@@ -1235,7 +1235,7 @@
 			<set name="armor">ID_INTERNAL_ARMOR_GROUP_SHIELD</set>
 		</setters>
 	</element>
-	<element name="Shield of the Cavalier" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_SHIELD_OF_THE_CAVALIER">
+	<element name="Shield of the Cavalier" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_SHIELD_OF_THE_CAVALIER">
 		<description>
 			<p>While holding this Shield, you have a +2 bonus to Armor Class. This bonus is in addition to the Shield's normal bonus to AC.</p>
 			<p>The Shield has the following additional properties that you can use while holding it.</p>
@@ -1254,7 +1254,7 @@
 			<set name="armor">ID_INTERNAL_ARMOR_GROUP_SHIELD</set>
 		</setters>
 	</element>
-	<element name="Spellguard Shield" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_SPELLGUARD_SHIELD">
+	<element name="Spellguard Shield" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_SPELLGUARD_SHIELD">
 		<description>
 			<p>While holding this Shield, you have Advantage on saving throws against spells and other magical effects, and spell attack rolls have Disadvantage against you.</p>
 		</description>
@@ -1269,3 +1269,4 @@
 		</setters>
 	</element>
 </elements>
+

@@ -1,15 +1,15 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
     <info>
         <name>Kensei</name>
-        <description>The Kensei archetype from Xanathar’s Guide to Everything</description>
-        <author url="http://dnd.wizards.com/products/tabletop-games/rpg-products/xanathars-guide-everything">Xanathar’s Guide to Everything</author>
+        <description>The Kensei archetype from Xanatharâ€™s Guide to Everything</description>
+        <author url="http://dnd.wizards.com/products/tabletop-games/rpg-products/xanathars-guide-everything">Xanatharâ€™s Guide to Everything</author>
         <update version="0.0.5">
-            <file name="monk-kensei.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/xanathars-guide-to-everything/archetypes/monk-kensei.xml" />
+            <file name="monk-kensei.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/xanathars-guide-to-everything/archetypes/monk-kensei.xml" />
         </update>
     </info>
     
-    <element name="Way of the Kensei" type="Archetype" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_WAY_OF_THE_KENSEI">
+    <element name="Way of the Kensei" type="Archetype" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_WAY_OF_THE_KENSEI">
         <supports>Monastic Tradition</supports>
         <description>
             <p>Monks of the Way of the Kensei train relentlessly with their weapons, to the point where the weapon becomes an extension of the body. Founded on a mastery of sword fighting, the tradition has expanded to include many different weapons.</p>
@@ -30,12 +30,12 @@
         </rules>
     </element>
 
-    <element name="Path of the Kensei" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_PATH_OF_THE_KENSEI">
+    <element name="Path of the Kensei" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_PATH_OF_THE_KENSEI">
         <description>
             <p>When you choose this tradition at 3rd level, your special martial arts training leads you to master the use of certain weapons. This path also includes instruction in the deft strokes of calligraphy or painting. You gain the following benefits.</p>
-            <p class="indent"><b><i>Kensei Weapons. </i></b>Choose two types of weapons to be your kensei weapons: one melee weapon and one ranged weapon. Each of these weapons can be any simple or martial weapon that lacks the heavy and special properties. The longbow is also a valid choice. You gain proficiency with these weapons if you don’t already have it. Weapons of the chosen types are monk weapons for you. Many of this tradition’s features work only with your kensei weapons. When you reach 6th, 11th, and 17th level in this class, you can choose another type of weapon—either melee or ranged—to be a kensei weapon for you following the criteria above.</p>
+            <p class="indent"><b><i>Kensei Weapons. </i></b>Choose two types of weapons to be your kensei weapons: one melee weapon and one ranged weapon. Each of these weapons can be any simple or martial weapon that lacks the heavy and special properties. The longbow is also a valid choice. You gain proficiency with these weapons if you donâ€™t already have it. Weapons of the chosen types are monk weapons for you. Many of this traditionâ€™s features work only with your kensei weapons. When you reach 6th, 11th, and 17th level in this class, you can choose another type of weaponâ€”either melee or rangedâ€”to be a kensei weapon for you following the criteria above.</p>
             <p class="indent"><b><i>Agile Parry. </i></b>If you make an unarmed strike as part of the Attack action on your turn and are holding a kensei weapon, you can use it to defend yourself if it is a melee weapon. You gain a +2 bonus to AC until the start of your next turn, while the weapon is in your hand and you aren't incapacitated.</p>
-            <p class="indent"><b><i>Kensei’s Shot. </i></b>You can use a bonus action on your turn to make your ranged attacks with a kensei weapon more deadly. When you do so, any target you hit with a ranged attack using a kensei weapon takes an extra 1d4 damage of the weapons type. You retain this benefit until the end of the current turn.</p>
+            <p class="indent"><b><i>Kenseiâ€™s Shot. </i></b>You can use a bonus action on your turn to make your ranged attacks with a kensei weapon more deadly. When you do so, any target you hit with a ranged attack using a kensei weapon takes an extra 1d4 damage of the weapons type. You retain this benefit until the end of the current turn.</p>
             <p class="indent"><b><i>Way of the Brush. </i></b>You gain proficiency with your choice of calligrapher's supplies or painter's supplies.</p>
         </description>
 		<sheet display="false" />
@@ -50,7 +50,7 @@
 			<grant type="Archetype Feature" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_PATH_OF_THE_KENSEI_KENSEIS_SHOT" />
         </rules>
     </element>
-	<element name="Agile Parry" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_PATH_OF_THE_KENSEI_AGILE_PARRY">
+	<element name="Agile Parry" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_PATH_OF_THE_KENSEI_AGILE_PARRY">
 		<requirements>ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_PATH_OF_THE_KENSEI</requirements>
 		<description>
 			<p>If you make an unarmed strike as part of the Attack action on your turn and are holding a kensei weapon, you can use it to defend yourself if it is a melee weapon. You gain a +2 bonus to AC until the start of your next turn, while the weapon is in your hand and you aren't incapacitated.</p>
@@ -59,7 +59,7 @@
 			<description>When you make an unarmed strike on your turn while wielding a melee kensei weapon and you aren't incapacitated, you gain a +2 bonus to AC until the start of your next turn.</description>
 		</sheet>
 	</element>
-	<element name="Kensei’s Shot" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_PATH_OF_THE_KENSEI_KENSEIS_SHOT">
+	<element name="Kenseiâ€™s Shot" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_PATH_OF_THE_KENSEI_KENSEIS_SHOT">
 		<requirements>ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_PATH_OF_THE_KENSEI</requirements>
 		<description>
 			<p>You can use a bonus action on your turn to make your ranged attacks with a kensei weapon more deadly. When you do so, any target you hit with a ranged attack using a kensei weapon takes an extra 1d4 damage of the weapons type. You retain this benefit until the end of the current turn.</p>
@@ -69,7 +69,7 @@
 		</sheet>
 	</element>
 
-    <element name="One with the Blade" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_ONE_WITH_THE_BLADE">
+    <element name="One with the Blade" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_ONE_WITH_THE_BLADE">
         <description>
             <p>At 6th level, you extend your ki into your kensei weapons, granting you the following benefits.</p>
             <p class="indent"><b><i>Magic Kensei Weapons.</i></b> Your attacks with your kensei weapons count as magical for the purpose of overcoming resistance and immunity to nonmagical attacks and damage.</p>
@@ -83,7 +83,7 @@
 		</rules>
 	</element>
 
-	<element name="Deft Strike" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_ONE_WITH_THE_BLADE_DEFT_STRIKE">
+	<element name="Deft Strike" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_ONE_WITH_THE_BLADE_DEFT_STRIKE">
 		<compendium display="false" />
 		<description>
 			<p>When you hit a target with a kensei weapon, you can spend 1 ki point to cause the weapon to deal extra damage to the target equal to your Martial Arts die. You can use this feature only once on each of your turns.</p>
@@ -93,7 +93,7 @@
 		</sheet>
 	</element>
 
-    <element name="Sharpen the Blade" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_SHARPEN_THE_BLADE">
+    <element name="Sharpen the Blade" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_SHARPEN_THE_BLADE">
         <description>
             <p>At 11th level, you gain the ability to augment your weapons further with your ki. As a bonus action, you can expend up to 3 ki points to grant one kensei weapon you touch a bonus to attack and damage rolls when you attack with it. The bonus equals the number of ki points you spent. This bonus lasts for 1 minute or until you use this feature again. This feature has no effect on a magic weapon that already has a bonus to attack and damage rolls.</p>
         </description>
@@ -102,7 +102,7 @@
         </sheet>
     </element>
 
-    <element name="Unerring Accuracy" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_UNERRING_ACCURACY">
+    <element name="Unerring Accuracy" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_UNERRING_ACCURACY">
         <description>
             <p>At 17th level, your mastery of weapons grants you extraordinary accuracy. If you miss with an attack roll using a monk weapon on your turn, you can reroll it. You can use this feature only once on each of your turns.</p>
         </description>
@@ -112,471 +112,471 @@
     </element>
     
 	<!-- Kensei Weapons -->    
-	<element name="Kensei Weapon (Club)" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_CLUB">
+	<element name="Kensei Weapon (Club)" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_CLUB">
 		<compendium display="false" />
 		<supports>Kensei Weapon, Melee</supports>
         <description>
-			<p>You gain proficiency with this weapon if you don’t already have it, and it is a monk weapon for you.</p>
+			<p>You gain proficiency with this weapon if you donâ€™t already have it, and it is a monk weapon for you.</p>
         </description>
 		<rules>
 			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_CLUB" />
 		</rules>
 	</element>
-	<element name="Kensei Weapon (Dagger)" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_DAGGER">
+	<element name="Kensei Weapon (Dagger)" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_DAGGER">
 		<compendium display="false" />
 		<supports>Kensei Weapon, Melee</supports>
         <description>
-			<p>You gain proficiency with this weapon if you don’t already have it, and it is a monk weapon for you.</p>
+			<p>You gain proficiency with this weapon if you donâ€™t already have it, and it is a monk weapon for you.</p>
         </description>
 		<rules>
 			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_DAGGER" />
 		</rules>
 	</element>
-	<element name="Kensei Weapon (Greatclub)" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_GREATCLUB">
+	<element name="Kensei Weapon (Greatclub)" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_GREATCLUB">
 		<compendium display="false" />
 		<supports>Kensei Weapon, Melee</supports>
         <description>
-			<p>You gain proficiency with this weapon if you don’t already have it, and it is a monk weapon for you.</p>
+			<p>You gain proficiency with this weapon if you donâ€™t already have it, and it is a monk weapon for you.</p>
         </description>
 		<rules>
 			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_GREATCLUB" />
 		</rules>
 	</element>
-	<element name="Kensei Weapon (Handaxe)" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_HANDAXE">
+	<element name="Kensei Weapon (Handaxe)" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_HANDAXE">
 		<compendium display="false" />
 		<supports>Kensei Weapon, Melee</supports>
         <description>
-			<p>You gain proficiency with this weapon if you don’t already have it, and it is a monk weapon for you.</p>
+			<p>You gain proficiency with this weapon if you donâ€™t already have it, and it is a monk weapon for you.</p>
         </description>
 		<rules>
 			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_HANDAXE" />
 		</rules>
 	</element>
-	<element name="Kensei Weapon (Javelin)" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_JAVELIN">
+	<element name="Kensei Weapon (Javelin)" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_JAVELIN">
 		<compendium display="false" />
 		<supports>Kensei Weapon, Melee</supports>
         <description>
-			<p>You gain proficiency with this weapon if you don’t already have it, and it is a monk weapon for you.</p>
+			<p>You gain proficiency with this weapon if you donâ€™t already have it, and it is a monk weapon for you.</p>
         </description>
 		<rules>
 			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_JAVELIN" />
 		</rules>
 	</element>
-	<element name="Kensei Weapon (Light Hammer)" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_LIGHTHAMMER">
+	<element name="Kensei Weapon (Light Hammer)" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_LIGHTHAMMER">
 		<compendium display="false" />
 		<supports>Kensei Weapon, Melee</supports>
         <description>
-			<p>You gain proficiency with this weapon if you don’t already have it, and it is a monk weapon for you.</p>
+			<p>You gain proficiency with this weapon if you donâ€™t already have it, and it is a monk weapon for you.</p>
         </description>
 		<rules>
 			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_LIGHT_HAMMER" />
 		</rules>
 	</element>
-	<element name="Kensei Weapon (Mace)" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_MACE">
+	<element name="Kensei Weapon (Mace)" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_MACE">
 		<compendium display="false" />
 		<supports>Kensei Weapon, Melee</supports>
         <description>
-			<p>You gain proficiency with this weapon if you don’t already have it, and it is a monk weapon for you.</p>
+			<p>You gain proficiency with this weapon if you donâ€™t already have it, and it is a monk weapon for you.</p>
         </description>
 		<rules>
 			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_MACE" />
 		</rules>
 	</element>
-	<element name="Kensei Weapon (Quarterstaff)" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_QUARTERSTAFF">
+	<element name="Kensei Weapon (Quarterstaff)" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_QUARTERSTAFF">
 		<compendium display="false" />
 		<supports>Kensei Weapon, Melee</supports>
         <description>
-			<p>You gain proficiency with this weapon if you don’t already have it, and it is a monk weapon for you.</p>
+			<p>You gain proficiency with this weapon if you donâ€™t already have it, and it is a monk weapon for you.</p>
         </description>
 		<rules>
 			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_QUARTERSTAFF" />
 		</rules>
 	</element>
-	<element name="Kensei Weapon (Sickle)" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_SICKLE">
+	<element name="Kensei Weapon (Sickle)" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_SICKLE">
 		<compendium display="false" />
 		<supports>Kensei Weapon, Melee</supports>
         <description>
-			<p>You gain proficiency with this weapon if you don’t already have it, and it is a monk weapon for you.</p>
+			<p>You gain proficiency with this weapon if you donâ€™t already have it, and it is a monk weapon for you.</p>
         </description>
 		<rules>
 			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_SICKLE" />
 		</rules>
 	</element>
-	<element name="Kensei Weapon (Spear)" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_SPEAR">
+	<element name="Kensei Weapon (Spear)" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_SPEAR">
 		<compendium display="false" />
 		<supports>Kensei Weapon, Melee</supports>
         <description>
-			<p>You gain proficiency with this weapon if you don’t already have it, and it is a monk weapon for you.</p>
+			<p>You gain proficiency with this weapon if you donâ€™t already have it, and it is a monk weapon for you.</p>
         </description>
 		<rules>
 			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_SPEAR" />
 		</rules>
 	</element>
-	<element name="Kensei Weapon (Light Crossbow)" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_CROSSBOW_LIGHT">
+	<element name="Kensei Weapon (Light Crossbow)" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_CROSSBOW_LIGHT">
 		<compendium display="false" />
 		<supports>Kensei Weapon, Ranged</supports>
         <description>
-			<p>You gain proficiency with this weapon if you don’t already have it, and it is a monk weapon for you.</p>
+			<p>You gain proficiency with this weapon if you donâ€™t already have it, and it is a monk weapon for you.</p>
         </description>
 		<rules>
 			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_CROSSBOW_LIGHT" />
 		</rules>
 	</element>
-	<element name="Kensei Weapon (Dart)" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_DART">
+	<element name="Kensei Weapon (Dart)" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_DART">
 		<compendium display="false" />
 		<supports>Kensei Weapon, Ranged</supports>
         <description>
-			<p>You gain proficiency with this weapon if you don’t already have it, and it is a monk weapon for you.</p>
+			<p>You gain proficiency with this weapon if you donâ€™t already have it, and it is a monk weapon for you.</p>
         </description>
 		<rules>
 			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_DART" />
 		</rules>
 	</element>
-	<element name="Kensei Weapon (Shortbow)" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_SHORTBOW">
+	<element name="Kensei Weapon (Shortbow)" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_SHORTBOW">
 		<compendium display="false" />
 		<supports>Kensei Weapon, Ranged</supports>
         <description>
-			<p>You gain proficiency with this weapon if you don’t already have it, and it is a monk weapon for you.</p>
+			<p>You gain proficiency with this weapon if you donâ€™t already have it, and it is a monk weapon for you.</p>
         </description>
 		<rules>
 			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_SHORTBOW" />
 		</rules>
 	</element>
-	<element name="Kensei Weapon (Sling)" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_SLING">
+	<element name="Kensei Weapon (Sling)" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_SLING">
 		<compendium display="false" />
 		<supports>Kensei Weapon, Ranged</supports>
         <description>
-			<p>You gain proficiency with this weapon if you don’t already have it, and it is a monk weapon for you.</p>
+			<p>You gain proficiency with this weapon if you donâ€™t already have it, and it is a monk weapon for you.</p>
         </description>
 		<rules>
 			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_SLING" />
 		</rules>
 	</element>
-	<element name="Kensei Weapon (Battleaxe)" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_BATTLEAXE">
+	<element name="Kensei Weapon (Battleaxe)" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_BATTLEAXE">
 		<compendium display="false" />
 		<supports>Kensei Weapon, Melee</supports>
         <description>
-			<p>You gain proficiency with this weapon if you don’t already have it, and it is a monk weapon for you.</p>
+			<p>You gain proficiency with this weapon if you donâ€™t already have it, and it is a monk weapon for you.</p>
         </description>
 		<rules>
 			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_BATTLEAXE" />
 		</rules>
 	</element>
-	<element name="Kensei Weapon (Flail)" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_FLAIL">
+	<element name="Kensei Weapon (Flail)" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_FLAIL">
 		<compendium display="false" />
 		<supports>Kensei Weapon, Melee</supports>
         <description>
-			<p>You gain proficiency with this weapon if you don’t already have it, and it is a monk weapon for you.</p>
+			<p>You gain proficiency with this weapon if you donâ€™t already have it, and it is a monk weapon for you.</p>
         </description>
 		<rules>
 			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_FLAIL" />
 		</rules>
 	</element>
-	<!-- <element name="Kensei Weapon (Glaive)" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_GLAIVE">
+	<!-- <element name="Kensei Weapon (Glaive)" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_GLAIVE">
 		<compendium display="false" />
 		<supports>Kensei Weapon, Melee, Heavy</supports>
         <description>
-			<p>You gain proficiency with this weapon if you don’t already have it, and it is a monk weapon for you.</p>
+			<p>You gain proficiency with this weapon if you donâ€™t already have it, and it is a monk weapon for you.</p>
         </description>
 		<rules>
 			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_GLAIVE" />
 		</rules>
 	</element> -->
-	<!-- <element name="Kensei Weapon (Greataxe)" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_GREATAXE">
+	<!-- <element name="Kensei Weapon (Greataxe)" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_GREATAXE">
 		<compendium display="false" />
 		<supports>Kensei Weapon, Melee, Heavy</supports>
         <description>
-			<p>You gain proficiency with this weapon if you don’t already have it, and it is a monk weapon for you.</p>
+			<p>You gain proficiency with this weapon if you donâ€™t already have it, and it is a monk weapon for you.</p>
         </description>
 		<rules>
 			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_GREATAXE" />
 		</rules>
 	</element> -->
-	<!-- <element name="Kensei Weapon (Greatsword)" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_GREATSWORD">
+	<!-- <element name="Kensei Weapon (Greatsword)" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_GREATSWORD">
 		<compendium display="false" />
 		<supports>Kensei Weapon, Melee, Heavy</supports>
         <description>
-			<p>You gain proficiency with this weapon if you don’t already have it, and it is a monk weapon for you.</p>
+			<p>You gain proficiency with this weapon if you donâ€™t already have it, and it is a monk weapon for you.</p>
         </description>
 		<rules>
 			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_GREATSWORD" />
 		</rules>
 	</element> -->
-	<!-- <element name="Kensei Weapon (Halberd)" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_HALBERD">
+	<!-- <element name="Kensei Weapon (Halberd)" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_HALBERD">
 		<compendium display="false" />
 		<supports>Kensei Weapon, Melee, Heavy</supports>
         <description>
-			<p>You gain proficiency with this weapon if you don’t already have it, and it is a monk weapon for you.</p>
+			<p>You gain proficiency with this weapon if you donâ€™t already have it, and it is a monk weapon for you.</p>
         </description>
 		<rules>
 			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_HALBERD" />
 		</rules>
 	</element> -->
-	<!-- <element name="Kensei Weapon (Lance)" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_LANCE">
+	<!-- <element name="Kensei Weapon (Lance)" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_LANCE">
 		<compendium display="false" />
 		<supports>Kensei Weapon, Melee, Special</supports>
         <description>
-			<p>You gain proficiency with this weapon if you don’t already have it, and it is a monk weapon for you.</p>
+			<p>You gain proficiency with this weapon if you donâ€™t already have it, and it is a monk weapon for you.</p>
         </description>
 		<rules>
 			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_LANCE" />
 		</rules>
 	</element> -->
-	<element name="Kensei Weapon (Longsword)" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_LONGSWORD">
+	<element name="Kensei Weapon (Longsword)" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_LONGSWORD">
 		<compendium display="false" />
 		<supports>Kensei Weapon, Melee</supports>
         <description>
-			<p>You gain proficiency with this weapon if you don’t already have it, and it is a monk weapon for you.</p>
+			<p>You gain proficiency with this weapon if you donâ€™t already have it, and it is a monk weapon for you.</p>
         </description>
 		<rules>
 			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_LONGSWORD" />
 		</rules>
 	</element>
-	<!-- <element name="Kensei Weapon (Maul)" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_MAUL">
+	<!-- <element name="Kensei Weapon (Maul)" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_MAUL">
 		<compendium display="false" />
 		<supports>Kensei Weapon, Melee, Heavy</supports>
         <description>
-			<p>You gain proficiency with this weapon if you don’t already have it, and it is a monk weapon for you.</p>
+			<p>You gain proficiency with this weapon if you donâ€™t already have it, and it is a monk weapon for you.</p>
         </description>
 		<rules>
 			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_MAUL" />
 		</rules>
 	</element> -->
-	<element name="Kensei Weapon (Morningstar)" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_MORNINGSTAR">
+	<element name="Kensei Weapon (Morningstar)" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_MORNINGSTAR">
 		<compendium display="false" />
 		<supports>Kensei Weapon, Melee</supports>
         <description>
-			<p>You gain proficiency with this weapon if you don’t already have it, and it is a monk weapon for you.</p>
+			<p>You gain proficiency with this weapon if you donâ€™t already have it, and it is a monk weapon for you.</p>
         </description>
 		<rules>
 			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_MORNINGSTAR" />
 		</rules>
 	</element>
-	<!-- <element name="Kensei Weapon (Pike)" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_PIKE">
+	<!-- <element name="Kensei Weapon (Pike)" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_PIKE">
 		<compendium display="false" />
 		<supports>Kensei Weapon, Melee, Heavy</supports>
         <description>
-			<p>You gain proficiency with this weapon if you don’t already have it, and it is a monk weapon for you.</p>
+			<p>You gain proficiency with this weapon if you donâ€™t already have it, and it is a monk weapon for you.</p>
         </description>
 		<rules>
 			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_PIKE" />
 		</rules>
 	</element> -->
-	<element name="Kensei Weapon (Rapier)" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_RAPIER">
+	<element name="Kensei Weapon (Rapier)" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_RAPIER">
 		<compendium display="false" />
 		<supports>Kensei Weapon, Melee</supports>
         <description>
-			<p>You gain proficiency with this weapon if you don’t already have it, and it is a monk weapon for you.</p>
+			<p>You gain proficiency with this weapon if you donâ€™t already have it, and it is a monk weapon for you.</p>
         </description>
 		<rules>
 			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_RAPIER" />
 		</rules>
 	</element>
-	<element name="Kensei Weapon (Scimitar)" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_SCIMITAR">
+	<element name="Kensei Weapon (Scimitar)" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_SCIMITAR">
 		<compendium display="false" />
 		<supports>Kensei Weapon, Melee</supports>
         <description>
-			<p>You gain proficiency with this weapon if you don’t already have it, and it is a monk weapon for you.</p>
+			<p>You gain proficiency with this weapon if you donâ€™t already have it, and it is a monk weapon for you.</p>
         </description>
 		<rules>
 			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_SCIMITAR" />
 		</rules>
 	</element>
-	<element name="Kensei Weapon (Shortsword)" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_SHORTSWORD">
+	<element name="Kensei Weapon (Shortsword)" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_SHORTSWORD">
 		<compendium display="false" />
 		<supports>Kensei Weapon, Melee</supports>
         <description>
-			<p>You gain proficiency with this weapon if you don’t already have it, and it is a monk weapon for you.</p>
+			<p>You gain proficiency with this weapon if you donâ€™t already have it, and it is a monk weapon for you.</p>
         </description>
 		<rules>
 			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_SHORTSWORD" />
 		</rules>
 	</element>
-	<element name="Kensei Weapon (Trident)" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_TRIDENT">
+	<element name="Kensei Weapon (Trident)" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_TRIDENT">
 		<compendium display="false" />
 		<supports>Kensei Weapon, Melee</supports>
         <description>
-			<p>You gain proficiency with this weapon if you don’t already have it, and it is a monk weapon for you.</p>
+			<p>You gain proficiency with this weapon if you donâ€™t already have it, and it is a monk weapon for you.</p>
         </description>
 		<rules>
 			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_TRIDENT" />
 		</rules>
 	</element>
-	<element name="Kensei Weapon (War Pick)" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_WAR_PICK">
+	<element name="Kensei Weapon (War Pick)" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_WAR_PICK">
 		<compendium display="false" />
 		<supports>Kensei Weapon, Melee</supports>
         <description>
-			<p>You gain proficiency with this weapon if you don’t already have it, and it is a monk weapon for you.</p>
+			<p>You gain proficiency with this weapon if you donâ€™t already have it, and it is a monk weapon for you.</p>
         </description>
 		<rules>
 			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_WAR_PICK" />
 		</rules>
 	</element>
-	<element name="Kensei Weapon (Warhammer)" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_WARHAMMER">
+	<element name="Kensei Weapon (Warhammer)" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_WARHAMMER">
 		<compendium display="false" />
 		<supports>Kensei Weapon, Melee</supports>
         <description>
-			<p>You gain proficiency with this weapon if you don’t already have it, and it is a monk weapon for you.</p>
+			<p>You gain proficiency with this weapon if you donâ€™t already have it, and it is a monk weapon for you.</p>
         </description>
 		<rules>
 			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_WARHAMMER" />
 		</rules>
 	</element>
-	<element name="Kensei Weapon (Whip)" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_WHIP">
+	<element name="Kensei Weapon (Whip)" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_WHIP">
 		<compendium display="false" />
 		<supports>Kensei Weapon, Melee</supports>
         <description>
-			<p>You gain proficiency with this weapon if you don’t already have it, and it is a monk weapon for you.</p>
+			<p>You gain proficiency with this weapon if you donâ€™t already have it, and it is a monk weapon for you.</p>
         </description>
 		<rules>
 			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_WHIP" />
 		</rules>
 	</element>
-	<element name="Kensei Weapon (Blowgun)" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_BLOWGUN">
+	<element name="Kensei Weapon (Blowgun)" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_BLOWGUN">
 		<compendium display="false" />
 		<supports>Kensei Weapon, Ranged</supports>
         <description>
-			<p>You gain proficiency with this weapon if you don’t already have it, and it is a monk weapon for you.</p>
+			<p>You gain proficiency with this weapon if you donâ€™t already have it, and it is a monk weapon for you.</p>
         </description>
 		<rules>
 			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_BLOWGUN" />
 		</rules>
 	</element>
-	<element name="Kensei Weapon (Hand Crossbow)" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_CROSSBOW_HAND">
+	<element name="Kensei Weapon (Hand Crossbow)" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_CROSSBOW_HAND">
 		<compendium display="false" />
 		<supports>Kensei Weapon, Ranged</supports>
         <description>
-			<p>You gain proficiency with this weapon if you don’t already have it, and it is a monk weapon for you.</p>
+			<p>You gain proficiency with this weapon if you donâ€™t already have it, and it is a monk weapon for you.</p>
         </description>
 		<rules>
 			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_CROSSBOW_HAND" />
 		</rules>
 	</element>
-	<!-- <element name="Kensei Weapon (Heavy Crossbow)" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_CROSSBOW_HEAVY">
+	<!-- <element name="Kensei Weapon (Heavy Crossbow)" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_CROSSBOW_HEAVY">
 		<compendium display="false" />
 		<supports>Kensei Weapon, Ranged, Heavy</supports>
         <description>
-			<p>You gain proficiency with this weapon if you don’t already have it, and it is a monk weapon for you.</p>
+			<p>You gain proficiency with this weapon if you donâ€™t already have it, and it is a monk weapon for you.</p>
         </description>
 		<rules>
 			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_CROSSBOW_HEAVY" />
 		</rules>
 	</element> -->
-	<element name="Kensei Weapon (Longbow)" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_LONGBOW">
+	<element name="Kensei Weapon (Longbow)" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_LONGBOW">
 		<compendium display="false" />
 		<supports>Kensei Weapon, Ranged, Heavy</supports>
         <description>
-			<p>You gain proficiency with this weapon if you don’t already have it, and it is a monk weapon for you.</p>
+			<p>You gain proficiency with this weapon if you donâ€™t already have it, and it is a monk weapon for you.</p>
         </description>
 		<rules>
 			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_LONGBOW" />
 		</rules>
 	</element>
-	<element name="Kensei Weapon (Pistol)" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_PISTOL">
+	<element name="Kensei Weapon (Pistol)" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_PISTOL">
 		<compendium display="false" />
 		<requirements>ID_WOTC_DMG_OPTION_FIREARMS</requirements>
 		<supports>Kensei Weapon, Ranged</supports>
         <description>
-			<p>You gain proficiency with this weapon if you don’t already have it, and it is a monk weapon for you.</p>
+			<p>You gain proficiency with this weapon if you donâ€™t already have it, and it is a monk weapon for you.</p>
         </description>
 		<rules>
 			<grant type="Proficiency" id="ID_WOTC_DMG_PROFICIENCY_WEAPON_RENAISSANCE_FIREARMS_PISTOL" />
 		</rules>
 	</element>
-	<element name="Kensei Weapon (Musket)" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_MUSKET">
+	<element name="Kensei Weapon (Musket)" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_MUSKET">
 		<compendium display="false" />
 		<requirements>ID_WOTC_DMG_OPTION_FIREARMS</requirements>
 		<supports>Kensei Weapon, Ranged</supports>
         <description>
-			<p>You gain proficiency with this weapon if you don’t already have it, and it is a monk weapon for you.</p>
+			<p>You gain proficiency with this weapon if you donâ€™t already have it, and it is a monk weapon for you.</p>
         </description>
 		<rules>
 			<grant type="Proficiency" id="ID_WOTC_DMG_PROFICIENCY_WEAPON_RENAISSANCE_FIREARMS_MUSKET" />
 		</rules>
 	</element>
-	<element name="Kensei Weapon (Pistol, Automatic)" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_PISTOL_AUTOMATIC">
+	<element name="Kensei Weapon (Pistol, Automatic)" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_PISTOL_AUTOMATIC">
 		<compendium display="false" />
 		<requirements>ID_WOTC_DMG_OPTION_FIREARMS</requirements>
 		<supports>Kensei Weapon, Ranged</supports>
         <description>
-			<p>You gain proficiency with this weapon if you don’t already have it, and it is a monk weapon for you.</p>
+			<p>You gain proficiency with this weapon if you donâ€™t already have it, and it is a monk weapon for you.</p>
         </description>
 		<rules>
 			<grant type="Proficiency" id="ID_WOTC_DMG_PROFICIENCY_WEAPON_MODERN_FIREARMS_PISTOL_AUTOMATIC" />
 		</rules>
 	</element>
-	<element name="Kensei Weapon (Revolver)" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_REVOLVER">
+	<element name="Kensei Weapon (Revolver)" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_REVOLVER">
 		<compendium display="false" />
 		<requirements>ID_WOTC_DMG_OPTION_FIREARMS</requirements>
 		<supports>Kensei Weapon, Ranged</supports>
         <description>
-			<p>You gain proficiency with this weapon if you don’t already have it, and it is a monk weapon for you.</p>
+			<p>You gain proficiency with this weapon if you donâ€™t already have it, and it is a monk weapon for you.</p>
         </description>
 		<rules>
 			<grant type="Proficiency" id="ID_WOTC_DMG_PROFICIENCY_WEAPON_MODERN_FIREARMS_REVOLVER" />
 		</rules>
 	</element>
-	<element name="Kensei Weapon (Rifle, Automatic)" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_RIFLE_AUTOMATIC">
+	<element name="Kensei Weapon (Rifle, Automatic)" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_RIFLE_AUTOMATIC">
 		<compendium display="false" />
 		<requirements>ID_WOTC_DMG_OPTION_FIREARMS</requirements>
 		<supports>Kensei Weapon, Ranged</supports>
         <description>
-			<p>You gain proficiency with this weapon if you don’t already have it, and it is a monk weapon for you.</p>
+			<p>You gain proficiency with this weapon if you donâ€™t already have it, and it is a monk weapon for you.</p>
         </description>
 		<rules>
 			<grant type="Proficiency" id="ID_WOTC_DMG_PROFICIENCY_WEAPON_MODERN_FIREARMS_RIFLE_AUTOMATIC" />
 		</rules>
 	</element>
-	<element name="Kensei Weapon (Rifle, Hunting)" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_RIFLE_HUNTING">
+	<element name="Kensei Weapon (Rifle, Hunting)" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_RIFLE_HUNTING">
 		<compendium display="false" />
 		<requirements>ID_WOTC_DMG_OPTION_FIREARMS</requirements>
 		<supports>Kensei Weapon, Ranged</supports>
         <description>
-			<p>You gain proficiency with this weapon if you don’t already have it, and it is a monk weapon for you.</p>
+			<p>You gain proficiency with this weapon if you donâ€™t already have it, and it is a monk weapon for you.</p>
         </description>
 		<rules>
 			<grant type="Proficiency" id="ID_WOTC_DMG_PROFICIENCY_WEAPON_MODERN_FIREARMS_RIFLE_HUNTING" />
 		</rules>
 	</element>
-	<element name="Kensei Weapon (Shotgun)" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_SHOTGUN">
+	<element name="Kensei Weapon (Shotgun)" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_SHOTGUN">
 		<compendium display="false" />
 		<requirements>ID_WOTC_DMG_OPTION_FIREARMS</requirements>
 		<supports>Kensei Weapon, Ranged</supports>
         <description>
-			<p>You gain proficiency with this weapon if you don’t already have it, and it is a monk weapon for you.</p>
+			<p>You gain proficiency with this weapon if you donâ€™t already have it, and it is a monk weapon for you.</p>
         </description>
 		<rules>
 			<grant type="Proficiency" id="ID_WOTC_DMG_PROFICIENCY_WEAPON_MODERN_FIREARMS_SHOTGUN" />
 		</rules>
 	</element>
-	<element name="Kensei Weapon (Laser Pistol)" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_LASER_PISTOL">
+	<element name="Kensei Weapon (Laser Pistol)" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_LASER_PISTOL">
 		<compendium display="false" />
 		<requirements>ID_WOTC_DMG_OPTION_FIREARMS</requirements>
 		<supports>Kensei Weapon, Ranged</supports>
         <description>
-			<p>You gain proficiency with this weapon if you don’t already have it, and it is a monk weapon for you.</p>
+			<p>You gain proficiency with this weapon if you donâ€™t already have it, and it is a monk weapon for you.</p>
         </description>
 		<rules>
 			<grant type="Proficiency" id="ID_WOTC_DMG_PROFICIENCY_WEAPON_FUTURISTIC_FIREARMS_LASTER_PISTOL" />
 		</rules>
 	</element>
-	<element name="Kensei Weapon (Antimatter Rifle)" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_ANTIMATTER_RIFLE">
+	<element name="Kensei Weapon (Antimatter Rifle)" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_ANTIMATTER_RIFLE">
 		<compendium display="false" />
 		<requirements>ID_WOTC_DMG_OPTION_FIREARMS</requirements>
 		<supports>Kensei Weapon, Ranged</supports>
         <description>
-			<p>You gain proficiency with this weapon if you don’t already have it, and it is a monk weapon for you.</p>
+			<p>You gain proficiency with this weapon if you donâ€™t already have it, and it is a monk weapon for you.</p>
         </description>
 		<rules>
 			<grant type="Proficiency" id="ID_WOTC_DMG_PROFICIENCY_WEAPON_FUTURISTIC_FIREARMS_ANTIMATTER_RIFLE" />
 		</rules>
 	</element>
-	<element name="Kensei Weapon (Laser Rifle)" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_LASER_RIFLE">
+	<element name="Kensei Weapon (Laser Rifle)" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_KENSEI_WEAPON_LASER_RIFLE">
 		<compendium display="false" />
 		<requirements>ID_WOTC_DMG_OPTION_FIREARMS</requirements>
 		<supports>Kensei Weapon, Ranged</supports>
         <description>
-			<p>You gain proficiency with this weapon if you don’t already have it, and it is a monk weapon for you.</p>
+			<p>You gain proficiency with this weapon if you donâ€™t already have it, and it is a monk weapon for you.</p>
         </description>
 		<rules>
 			<grant type="Proficiency" id="ID_WOTC_DMG_PROFICIENCY_WEAPON_FUTURISTIC_FIREARMS_LASER_RIFLE" />
@@ -584,3 +584,4 @@
 	</element>
 
 </elements>
+

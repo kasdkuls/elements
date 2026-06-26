@@ -1,15 +1,15 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Satyr from Monsters of the Multiverse</name>
 		<update version="0.0.2">
-			<file name="race-satyr.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/monsters-of-the-multiverse/race-satyr.xml" />
+			<file name="race-satyr.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/monsters-of-the-multiverse/race-satyr.xml" />
 		</update>
 	</info>
 
 	<element name="Satyr" type="Race" source="Monsters of the Multiverse" id="ID_WOTC_MOTM_RACE_SATYR">
 		<description>
-			<p>Originating in the Feywild—a realm of pure emotion—satyrs thrive on the energy of merriment. They resemble elves but have goatlike legs, cloven hooves, and ram or goat horns. The magic of the fey realm has given them an innate ability to perform, to delight, and to resist magical intrusion. While they're usually found in the Feywild, satyrs do wander to other planes of existence, most often to the Material Plane. There they seek to bring a bit of their home plane's splendor to other worlds. </p>
+			<p>Originating in the Feywildâ€”a realm of pure emotionâ€”satyrs thrive on the energy of merriment. They resemble elves but have goatlike legs, cloven hooves, and ram or goat horns. The magic of the fey realm has given them an innate ability to perform, to delight, and to resist magical intrusion. While they're usually found in the Feywild, satyrs do wander to other planes of existence, most often to the Material Plane. There they seek to bring a bit of their home plane's splendor to other worlds. </p>
 			<h4>SATYR TRAITS</h4>
 			<p>As a satyr, you have the following racial traits.</p>
 			<p class="indent"><strong><em>Creature Type.</em></strong> You are a Fey.</p>
@@ -81,3 +81,4 @@
 		</rules>
 	</element>
 </elements>
+

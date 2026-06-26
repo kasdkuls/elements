@@ -1,9 +1,9 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Supernatural Gifts, Blessings and Charms from The Book of Many Things</name>
 		<update version="0.0.3">
-			<file name="items-gifts.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/the-book-of-many-things/items-gifts.xml" />
+			<file name="items-gifts.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/the-book-of-many-things/items-gifts.xml" />
 		</update>
 	</info>
 
@@ -347,3 +347,4 @@
 		</setters>
 	</element>
 </elements>
+

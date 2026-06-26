@@ -1,18 +1,18 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Armorer</name>
 		<description>The Armorer subclass from Eberron: Forge of the Artificer.</description>
 		<author url="https://marketplace.dndbeyond.com/category/5147000?pid=D5147000">Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="artificer-armorer.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/eberron-forge-of-the-artificer/archetypes/artificer-armorer.xml" />
+			<file name="artificer-armorer.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/eberron-forge-of-the-artificer/archetypes/artificer-armorer.xml" />
 		</update>
 	</info>
 	<element name="Armorer" type="Archetype" source="Eberron: Forge of the Artificer" id="ID_WOTC_EFOTA_ARCHETYPE_ARTIFICER_ARMORER">
 		<supports>Artificer Subclass</supports>
 		<description>
 			<p class="flavor">Craft Magic Armor to Enhance Your Abilities</p>
-			<p>An Armorer modifies armor to function almost like a second skin. The armor is enhanced to hone the Armorer’s magic, unleash potent attacks, and generate a formidable defense.</p>
+			<p>An Armorer modifies armor to function almost like a second skin. The armor is enhanced to hone the Armorerâ€™s magic, unleash potent attacks, and generate a formidable defense.</p>
 			<div element="ID_WOTC_EFOTA_ARCHETYPE_FEATURE_ARTIFICER_ARMORER_TOOLS_OF_THE_TRADE" />
 			<div element="ID_WOTC_EFOTA_ARCHETYPE_FEATURE_ARTIFICER_ARMORER_ARMORER_SPELLS" />
 			<div element="ID_WOTC_EFOTA_ARCHETYPE_FEATURE_ARTIFICER_ARMORER_ARCANE_ARMOR" />
@@ -38,7 +38,7 @@
 		<description>
 			<p>You gain the following benefits.</p>
 			<p class="indent"><b><i>Armor Training.</i></b> You gain training with Heavy armor.</p>
-			<p class="indent"><b><i>Tool Proficiency.</i></b> You gain proficiency with Smith’s Tools. If you already have this tool proficiency, you gain proficiency with one other type of Artisan’s Tools of your choice.</p>
+			<p class="indent"><b><i>Tool Proficiency.</i></b> You gain proficiency with Smithâ€™s Tools. If you already have this tool proficiency, you gain proficiency with one other type of Artisanâ€™s Tools of your choice.</p>
 			<p class="indent"><b><i>Armor Crafting.</i></b> When you craft nonmagical or magic armor, the amount of time required to craft it is halved.</p>
 		</description>
 		<sheet alt="Tools of the Trade">
@@ -82,14 +82,14 @@
 	<element name="Level 3: Arcane Armor" type="Archetype Feature" source="Eberron: Forge of the Artificer" id="ID_WOTC_EFOTA_ARCHETYPE_FEATURE_ARTIFICER_ARMORER_ARCANE_ARMOR">
 		<requirements>!ID_INTERNAL_EFOTA_FEATURE_REPLACEMENT_ARTIFICER_ARMORER_ARCANE_ARMOR</requirements>
 		<description>
-			<p>As a Magic action while you have Smith’s Tools in hand, you can turn a suit of armor you are wearing into Arcane Armor. The armor continues to be Arcane Armor until you don another suit of armor or you die.</p>
+			<p>As a Magic action while you have Smithâ€™s Tools in hand, you can turn a suit of armor you are wearing into Arcane Armor. The armor continues to be Arcane Armor until you don another suit of armor or you die.</p>
 			<p class="indent">You gain the following benefits while wearing your Arcane Armor.</p>
 			<p class="indent"><b><i>No Strength Requirement.</i></b> If the armor normally has a Strength requirement, the Arcane Armor lacks this requirement for you.</p>
-			<p class="indent"><b><i>Quick Don and Doff.</i></b> You can don or doff the armor as a Utilize action. The armor can’t be removed against your will.</p>
+			<p class="indent"><b><i>Quick Don and Doff.</i></b> You can don or doff the armor as a Utilize action. The armor canâ€™t be removed against your will.</p>
 			<p class="indent"><b><i>Spellcasting Focus.</i></b> You can use the Arcane Armor as a Spellcasting Focus for your Artificer spells.</p>
 		</description>
 		<sheet alt="Arcane Armor" action="Action">
-			<description>while you have Smith’s Tools in hand, you can turn a suit of armor you are wearing into Arcane Armor. The armor continues to be Arcane Armor until you don another suit of armor or you die, and it cannot be removed against your will. While wearing this armor, you ignore any Strength requirement it has, can don or doff it as a Utilize action, and can use it as a Spellcasting Focus for your Artificer spells.</description>
+			<description>while you have Smithâ€™s Tools in hand, you can turn a suit of armor you are wearing into Arcane Armor. The armor continues to be Arcane Armor until you don another suit of armor or you die, and it cannot be removed against your will. While wearing this armor, you ignore any Strength requirement it has, can don or doff it as a Utilize action, and can use it as a Spellcasting Focus for your Artificer spells.</description>
 		</sheet>
 		<rules>
 			<stat name="speed" value="0" bonus="armor" />
@@ -100,10 +100,10 @@
 		<description>
 			<p>You can customize your Arcane Armor. When you do so, choose one of the following armor models: Dreadnaught, Guardian, or Infiltrator. The model you choose gives you special benefits while you wear it.</p>
 			<p class="indent">Each model includes a special weapon. When you attack with that weapon, you can add your Intelligence modifier, instead of your Strength or Dexterity modifier, to the attack and damage rolls.</p>
-			<p class="indent">You can change the armor’s model whenever you finish a Short or Long Rest if you have Smith’s Tools in hand.</p>
+			<p class="indent">You can change the armorâ€™s model whenever you finish a Short or Long Rest if you have Smithâ€™s Tools in hand.</p>
 			<p><b><i>Dreadnaught.</i></b> You design your armor to become a towering juggernaut in battle. It has the following features:</p>
 			<p style="text-indent: -1em; margin-left: 1em"><b>Force Demolisher.</b> An arcane wrecking ball or sledgehammer projects from your armor. The demolisher counts as a Simple Melee weapon with the Reach property, and it deals 1d10 Force damage on a hit. If you hit a creature that is at least one size smaller than you with the demolisher, you can push the creature up to 10 feet straight away from yourself or pull the creature up to 10 feet toward yourself.</p>
-			<p style="text-indent: -1em; margin-left: 1em; margin-bottom: 20px"><b>Giant Stature.</b> As a Bonus Action, you transform and enlarge your armor for 1 minute. For the duration, your reach increases by 5 feet, and if you are smaller than Large, you become Large, along with anything you are wearing. If there isn’t enough room for you to increase your size, your size doesn’t change. You can use this Bonus Action a number of times equal to your Intelligence modifier (minimum of once). You regain all expended uses when you finish a Long Rest.</p>
+			<p style="text-indent: -1em; margin-left: 1em; margin-bottom: 20px"><b>Giant Stature.</b> As a Bonus Action, you transform and enlarge your armor for 1 minute. For the duration, your reach increases by 5 feet, and if you are smaller than Large, you become Large, along with anything you are wearing. If there isnâ€™t enough room for you to increase your size, your size doesnâ€™t change. You can use this Bonus Action a number of times equal to your Intelligence modifier (minimum of once). You regain all expended uses when you finish a Long Rest.</p>
 			<p><b><i>Guardian.</i></b> You design your armor to be in the front line of conflict. It has the following features:</p>
 			<p style="text-indent: -1em; margin-left: 1em"><b>Thunder Pulse.</b> You can discharge concussive blasts with strikes from your armor. The pulse counts as a Simple Melee weapon and deals 1d8 Thunder damage on a hit. A creature hit by the pulse has Disadvantage on attack rolls against targets other than you until the start of your next turn.</p>
 			<p style="text-indent: -1em; margin-left: 1em; margin-bottom: 20px"><b>Defensive Field.</b> While Bloodied, you can take a Bonus Action to gain Temporary Hit Points equal to your Artificer level. You lose these Temporary Hit Points if you doff the armor.</p>
@@ -114,7 +114,7 @@
 		</description>
 		<sheet alt="Armor Model">
 			<description>You can customize your Arcane Armor. Each model includes a special weapon. When you attack with that weapon, you can add your Intelligence modifier, instead of Strength or Dexterity, to the attack and damage rolls. 
-			You can change the armor’s model whenever you finish a Short or Long Rest, provided you have Smith’s Tools in hand.</description>
+			You can change the armorâ€™s model whenever you finish a Short or Long Rest, provided you have Smithâ€™s Tools in hand.</description>
 		</sheet>
 		<rules>
 			<select type="Archetype Feature" name="Armor Model (Armorer)" supports="Armor Model EFOTA Version" optional="true" />
@@ -127,7 +127,7 @@
 		<description>
 			<p>You design your armor to become a towering juggernaut in battle. It has the following features:</p>
 			<p style="text-indent: -1em; margin-left: 1em"><b>Force Demolisher.</b> An arcane wrecking ball or sledgehammer projects from your armor. The demolisher counts as a Simple Melee weapon with the Reach property, and it deals 1d10 Force damage on a hit. If you hit a creature that is at least one size smaller than you with the demolisher, you can push the creature up to 10 feet straight away from yourself or pull the creature up to 10 feet toward yourself.</p>
-			<p style="text-indent: -1em; margin-left: 1em"><b>Giant Stature.</b> As a Bonus Action, you transform and enlarge your armor for 1 minute. For the duration, your reach increases by 5 feet, and if you are smaller than Large, you become Large, along with anything you are wearing. If there isn’t enough room for you to increase your size, your size doesn’t change. You can use this Bonus Action a number of times equal to your Intelligence modifier (minimum of once). You regain all expended uses when you finish a Long Rest.</p>
+			<p style="text-indent: -1em; margin-left: 1em"><b>Giant Stature.</b> As a Bonus Action, you transform and enlarge your armor for 1 minute. For the duration, your reach increases by 5 feet, and if you are smaller than Large, you become Large, along with anything you are wearing. If there isnâ€™t enough room for you to increase your size, your size doesnâ€™t change. You can use this Bonus Action a number of times equal to your Intelligence modifier (minimum of once). You regain all expended uses when you finish a Long Rest.</p>
 		</description>
 		<sheet>
 			<description>You design your armor to become a towering juggernaut in battle.</description>
@@ -150,11 +150,11 @@
 	<element name="Giant Stature" type="Archetype Feature" source="Eberron: Forge of the Artificer" id="ID_WOTC_EFOTA_ARCHETYPE_FEATURE_ARTIFICER_ARMORER_ARMOR_MODEL_DREADNAUGHT_GIANT_STATURE">
 		<compendium display="false" />
 		<description>
-			<p>As a Bonus Action, you transform and enlarge your armor for 1 minute. For the duration, your reach increases by 5 feet, and if you are smaller than Large, you become Large, along with anything you are wearing. If there isn’t enough room for you to increase your size, your size doesn’t change. You can use this Bonus Action a number of times equal to your Intelligence modifier (minimum of once). You regain all expended uses when you finish a Long Rest.</p>
+			<p>As a Bonus Action, you transform and enlarge your armor for 1 minute. For the duration, your reach increases by 5 feet, and if you are smaller than Large, you become Large, along with anything you are wearing. If there isnâ€™t enough room for you to increase your size, your size doesnâ€™t change. You can use this Bonus Action a number of times equal to your Intelligence modifier (minimum of once). You regain all expended uses when you finish a Long Rest.</p>
 		</description>
 		<sheet action="Bonus Action" usage="{{giant stature:uses}}/Long Rest">
-			<description>You enlarge your armor for 1 minute, during which your reach increases by 5 feet, and if you are smaller than Large, you become Large, along with anything you are wearing. If there isn’t enough room for you to increase your size, your size doesn’t change.</description>
-			<description level="15">You enlarge your armor for 1 minute, during which your reach increases by 10 feet, and if you are smaller than Huge, you become Large or Huge (your choice), along with anything you are wearing. If there isn’t enough room for you to increase your size, your size doesn’t change. You have Advantage on Strength checks and Strength saving throws for the duration.</description>
+			<description>You enlarge your armor for 1 minute, during which your reach increases by 5 feet, and if you are smaller than Large, you become Large, along with anything you are wearing. If there isnâ€™t enough room for you to increase your size, your size doesnâ€™t change.</description>
+			<description level="15">You enlarge your armor for 1 minute, during which your reach increases by 10 feet, and if you are smaller than Huge, you become Large or Huge (your choice), along with anything you are wearing. If there isnâ€™t enough room for you to increase your size, your size doesnâ€™t change. You have Advantage on Strength checks and Strength saving throws for the duration.</description>
 		</sheet>
 		<rules>
 			<stat name="giant stature:uses" value="1" bonus="base" />
@@ -333,10 +333,10 @@
 			<ul>
 				<li>If the armor normally has a Strength requirement, the arcane armor lacks this requirement for you.</li>
 				<li>You can use the arcane armor as a spellcasting focus for your artificer spells.</li>
-				<li>You can don or doff the armor as a Utilize action. The armor can’t be removed against your will.</li>
+				<li>You can don or doff the armor as a Utilize action. The armor canâ€™t be removed against your will.</li>
 			</ul>
 			<p class="indent"><b><i>Force Demolisher.</i></b> An arcane wrecking ball or sledgehammer projects from your armor. The demolisher counts as a Simple Melee weapon with the Reach property, and it deals 1d10 Force damage on a hit. If you hit a creature that is at least one size smaller than you with the demolisher, you can push the creature up to 10 feet straight away from yourself or pull the creature up to 10 feet toward yourself.</p>
-			<p class="indent"><b><i>Giant Stature.</i></b> As a Bonus Action, you transform and enlarge your armor for 1 minute. For the duration, your reach increases by 5 feet, and if you are smaller than Large, you become Large, along with anything you are wearing. If there isn’t enough room for you to increase your size, your size doesn’t change. You can use this Bonus Action a number of times equal to your Intelligence modifier (minimum of once). You regain all expended uses when you finish a Long Rest.</p>
+			<p class="indent"><b><i>Giant Stature.</i></b> As a Bonus Action, you transform and enlarge your armor for 1 minute. For the duration, your reach increases by 5 feet, and if you are smaller than Large, you become Large, along with anything you are wearing. If there isnâ€™t enough room for you to increase your size, your size doesnâ€™t change. You can use this Bonus Action a number of times equal to your Intelligence modifier (minimum of once). You regain all expended uses when you finish a Long Rest.</p>
 		</description>
 		<setters>
 			<set name="keywords">artificer, armorer</set>
@@ -358,7 +358,7 @@
 			<ul>
 				<li>If the armor normally has a Strength requirement, the arcane armor lacks this requirement for you.</li>
 				<li>You can use the arcane armor as a spellcasting focus for your artificer spells.</li>
-				<li>You can don or doff the armor as a Utilize action. The armor can’t be removed against your will.</li>
+				<li>You can don or doff the armor as a Utilize action. The armor canâ€™t be removed against your will.</li>
 			</ul>
 			<p class="indent"><b><i>Thunder Pulse.</i></b> You can discharge concussive blasts with strikes from your armor. The pulse counts as a Simple Melee weapon and deals 1d8 Thunder damage on a hit. A creature hit by the pulse has Disadvantage on attack rolls against targets other than you until the start of your next turn.</p>
 			<p class="indent"><b><i>Defensive Field.</i></b> While Bloodied, you can take a Bonus Action to gain Temporary Hit Points equal to your Artificer level. You lose these Temporary Hit Points if you doff the armor.</p>
@@ -383,7 +383,7 @@
 			<ul>
 				<li>If the armor normally has a Strength requirement, the arcane armor lacks this requirement for you.</li>
 				<li>You can use the arcane armor as a spellcasting focus for your artificer spells.</li>
-				<li>You can don or doff the armor as a Utilize action. The armor can’t be removed against your will.</li>
+				<li>You can don or doff the armor as a Utilize action. The armor canâ€™t be removed against your will.</li>
 			</ul>
 			<p class="indent"><b><i>Lightning Launcher.</i></b> A gemlike node appears on your armor, from which you can shoot bolts of lightning. The launcher counts as a Simple Ranged weapon with a normal range of 90 feet and a long range of 300 feet, and it deals 1d6 Lightning damage on a hit. Once on each of your turns when you hit a creature with the launcher, you can deal an extra 1d6 Lightning damage to that target.</p>
 			<p class="indent"><b><i>Powered Steps.</i></b> Your Speed increases by 5 feet.</p>
@@ -393,7 +393,7 @@
 			<set name="keywords">artificer, armorer</set>
 			<set name="category">Magic Armor</set>
 			<set name="cost" currency="gp">0</set>
-			<set name="weight" lb="0">—</set>
+			<set name="weight" lb="0">â€”</set>
 			<set name="slot">body</set>
 			<set name="type">Armor</set>
 			<set name="armor">ID_INTERNAL_ARMOR_GROUP_LIGHT|ID_INTERNAL_ARMOR_GROUP_MEDIUM|ID_INTERNAL_ARMOR_GROUP_HEAVY</set>
@@ -412,10 +412,10 @@
 			<ul>
 				<li>If the armor normally has a Strength requirement, the arcane armor lacks this requirement for you.</li>
 				<li>You can use the arcane armor as a spellcasting focus for your artificer spells.</li>
-				<li>You can don or doff the armor as a Utilize action. The armor can’t be removed against your will.</li>
+				<li>You can don or doff the armor as a Utilize action. The armor canâ€™t be removed against your will.</li>
 			</ul>
 			<p class="indent"><b><i>Force Demolisher.</i></b> An arcane wrecking ball or sledgehammer projects from your armor. The demolisher counts as a Simple Melee weapon with the Reach property, and it deals 2d6 Force damage on a hit. If you hit a creature that is at least one size smaller than you with the demolisher, you can push the creature up to 10 feet straight away from yourself or pull the creature up to 10 feet toward yourself.</p>
-			<p class="indent"><b><i>Giant Stature.</i></b> As a Bonus Action, you transform and enlarge your armor for 1 minute. For the duration, your reach increases by 10 feet, and if you are smaller than Huge, you become Large or Huge (your choice), along with anything you are wearing. If there isn’t enough room for you to increase your size, your size doesn’t change. You can use this Bonus Action a number of times equal to your Intelligence modifier (minimum of once). You regain all expended uses when you finish a Long Rest.</p>
+			<p class="indent"><b><i>Giant Stature.</i></b> As a Bonus Action, you transform and enlarge your armor for 1 minute. For the duration, your reach increases by 10 feet, and if you are smaller than Huge, you become Large or Huge (your choice), along with anything you are wearing. If there isnâ€™t enough room for you to increase your size, your size doesnâ€™t change. You can use this Bonus Action a number of times equal to your Intelligence modifier (minimum of once). You regain all expended uses when you finish a Long Rest.</p>
 		</description>
 		<setters>
 			<set name="keywords">artificer, armorer</set>
@@ -437,7 +437,7 @@
 			<ul>
 				<li>If the armor normally has a Strength requirement, the arcane armor lacks this requirement for you.</li>
 				<li>You can use the arcane armor as a spellcasting focus for your artificer spells.</li>
-				<li>You can don or doff the armor as a Utilize action. The armor can’t be removed against your will.</li>
+				<li>You can don or doff the armor as a Utilize action. The armor canâ€™t be removed against your will.</li>
 			</ul>
 			<p class="indent"><b><i>Thunder Pulse.</i></b> You can discharge concussive blasts with strikes from your armor. The pulse counts as a Simple Melee weapon and deals 1d10 Thunder damage on a hit. A creature hit by the pulse has Disadvantage on attack rolls against targets other than you until the start of your next turn.</p>
 			<p class="indent">When a Huge or smaller creature you can see ends its turn within 30 feet of you, you can take a Reaction to magically force that creature to make a Strength saving throw against your spell save DC. On a failed save, you pull the creature up to 25 feet directly toward you to an unoccupied space. If you pull the target to a space within 5 feet of yourself, you can make a melee weapon attack against it as part of this Reaction.</p>
@@ -464,7 +464,7 @@
 			<ul>
 				<li>If the armor normally has a Strength requirement, the arcane armor lacks this requirement for you.</li>
 				<li>You can use the arcane armor as a spellcasting focus for your artificer spells.</li>
-				<li>You can don or doff the armor as a Utilize action. The armor can’t be removed against your will.</li>
+				<li>You can don or doff the armor as a Utilize action. The armor canâ€™t be removed against your will.</li>
 			</ul>
 			<p class="indent"><b><i>Lightning Launcher.</i></b> A gemlike node appears on your armor, from which you can shoot bolts of lightning. The launcher counts as a Simple Ranged weapon with a normal range of 90 feet and a long range of 300 feet, and it deals 2d6 Lightning damage on a hit. Any creature that takes Lightning damage from your Lightning Launcher glimmers with magical light until the start of your next turn. The glimmering creature sheds Dim Light in a 5-foot radius, and it has Disadvantage on attack rolls against you, as the light jolts it if it attacks you. Once on each of your turns when you hit a creature with the launcher, you can deal an extra 1d6 Lightning damage to that target.</p>
 			<p class="indent"><b><i>Powered Steps.</i></b> Your Speed increases by 5 feet. Additionally, as a Bonus Action, you can gain a Fly Speed equal to twice your Speed until the end of the current turn. You can take this Bonus Action a number of times equal to your Intelligence modifier (minimum of once), and you regain all expended uses when you finish a Long Rest.</p>
@@ -474,7 +474,7 @@
 			<set name="keywords">artificer, armorer</set>
 			<set name="category">Magic Armor</set>
 			<set name="cost" currency="gp">0</set>
-			<set name="weight" lb="0">—</set>
+			<set name="weight" lb="0">â€”</set>
 			<set name="slot">body</set>
 			<set name="type">Armor</set>
 			<set name="armor">ID_INTERNAL_ARMOR_GROUP_LIGHT|ID_INTERNAL_ARMOR_GROUP_MEDIUM|ID_INTERNAL_ARMOR_GROUP_HEAVY</set>
@@ -488,3 +488,4 @@
 	</element>
 
 </elements>
+

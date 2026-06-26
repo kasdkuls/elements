@@ -1,11 +1,11 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Wondrous Items</name>
 		<description>Wondrous Items from the Monster Manual (2025)</description>
 		<author>Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="items-wondrous.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/core/monster-manual-2025/items-wondrous.xml" />
+			<file name="items-wondrous.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/core/monster-manual-2025/items-wondrous.xml" />
 		</update>
 	</info>
 
@@ -19,7 +19,7 @@
 		</description>
 		<setters>
 			<set name="category">Wondrous Items</set>
-			<set name="cost" currency="gp">—</set>
+			<set name="cost" currency="gp">â€”</set>
 			<set name="weight" lb="1">1 lb.</set>
 			<set name="type">Wondrous Item</set>
 			<set name="rarity">Unknown</set>
@@ -27,3 +27,4 @@
 	</element>
 
 </elements>
+

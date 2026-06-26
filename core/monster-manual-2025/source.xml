@@ -1,8 +1,8 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<update version="0.0.1">
-			<file name="source.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/core/monster-manual-2025/source.xml" />
+			<file name="source.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/core/monster-manual-2025/source.xml" />
 		</update>
 	</info>
 	<element name="Monster Manual (2025)" type="Source" source="Core" id="ID_WOTC_SOURCE_MONSTER_MANUAL_2025">
@@ -12,7 +12,7 @@
 		<setters>
 			<set name="abbreviation">MM25</set>
 			<set name="url">https://marketplace.dndbeyond.com/core-rules/3711000?pid=DB3711000</set>
-			<set name="image">https://raw.githubusercontent.com/AuroraLegacy/elements/master/core/monster-manual-2025/MM25.png</set>
+			<set name="image">https://raw.githubusercontent.com/kasdkuls/elements/2024e/core/monster-manual-2025/MM25.png</set>
 			<set name="author" abbreviation="WOTC" url="http://dnd.wizards.com">Wizards of the Coast</set>
 			<set name="information">D&amp;D 5.5e</set>
 			<set name="official">true</set>
@@ -21,3 +21,4 @@
 		</setters>
 	</element>
 </elements>
+

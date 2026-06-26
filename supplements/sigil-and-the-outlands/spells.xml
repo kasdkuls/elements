@@ -1,9 +1,9 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Spells from Sigil and the Outlands</name>
 		<update version="0.0.2">
-			<file name="spells.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/sigil-and-the-outlands/spells.xml" />
+			<file name="spells.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/sigil-and-the-outlands/spells.xml" />
 		</update>
 	</info>
 
@@ -49,3 +49,4 @@
 		</setters>
 	</element>
 </elements>
+

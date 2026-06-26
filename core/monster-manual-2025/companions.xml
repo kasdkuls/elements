@@ -1,11 +1,11 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Companions</name>
 		<description>Companions from the Monster Manual 2025.</description>
 		<author>Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="companions.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/core/monster-manual-2025/companions.xml" />
+			<file name="companions.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/core/monster-manual-2025/companions.xml" />
 		</update>
 	</info>
 
@@ -174,10 +174,10 @@
 	<element name="Jumper" type="Companion Trait" source="Monster Manual (2025)" id="ID_WOTC_MM25_COMPANION_TRAIT_CAT_JUMPER">
 		<compendium display="false" />
 		<description>
-			<p>The cat’s jump distance is determined using its Dexterity rather than its Strength.</p>
+			<p>The catâ€™s jump distance is determined using its Dexterity rather than its Strength.</p>
 		</description>
 		<sheet>
-			<description>The cat’s jump distance is determined using its Dexterity rather than its Strength.</description>
+			<description>The catâ€™s jump distance is determined using its Dexterity rather than its Strength.</description>
 		</sheet>
 	</element>
 	<element name="Scratch" type="Companion Action" source="Monster Manual (2025)" id="ID_WOTC_MM25_COMPANION_ACTION_CAT_SCRATCH">
@@ -374,10 +374,10 @@
 	<element name="Standing Leap" type="Companion Trait" source="Monster Manual (2025)" id="ID_WOTC_MM25_COMPANION_TRAIT_FROG_STANDING_LEAP">
 		<compendium display="false" />
 		<description>
-			<p>The frog’s Long Jump is up to 10 feet and its High Jump is up to 5 feet with or without a running start.</p>
+			<p>The frogâ€™s Long Jump is up to 10 feet and its High Jump is up to 5 feet with or without a running start.</p>
 		</description>
 		<sheet>
-			<description>The frog’s Long Jump is up to 10 feet and its High Jump is up to 5 feet with or without a running start.</description>
+			<description>The frogâ€™s Long Jump is up to 10 feet and its High Jump is up to 5 feet with or without a running start.</description>
 		</sheet>
 	</element>
 	<element name="Bite" type="Companion Action" source="Monster Manual (2025)" id="ID_WOTC_MM25_COMPANION_ACTION_FROG_BITE">
@@ -767,10 +767,10 @@
 	<element name="Flyby" type="Companion Trait" source="Monster Manual (2025)" id="ID_WOTC_MM25_COMPANION_TRAIT_OWL_FLYBY">
 		<compendium display="false" />
 		<description>
-			<p>The owl doesn’t provoke Opportunity Attacks when it flies out of an enemy’s reach.</p>
+			<p>The owl doesnâ€™t provoke Opportunity Attacks when it flies out of an enemyâ€™s reach.</p>
 		</description>
 		<sheet>
-			<description>The owl doesn’t provoke Opportunity Attacks when it flies out of an enemy’s reach.</description>
+			<description>The owl doesnâ€™t provoke Opportunity Attacks when it flies out of an enemyâ€™s reach.</description>
 		</sheet>
 	</element>
 	<element name="Talons" type="Companion Action" source="Monster Manual (2025)" id="ID_WOTC_MM25_COMPANION_ACTION_OWL_TALONS">
@@ -865,10 +865,10 @@
 	<element name="Agile" type="Companion Trait" source="Monster Manual (2025)" id="ID_WOTC_MM25_COMPANION_TRAIT_RAT_AGILE">
 		<compendium display="false" />
 		<description>
-			<p>The rat doesn’t provoke Opportunity Attacks when it moves out of an enemy’s reach.</p>
+			<p>The rat doesnâ€™t provoke Opportunity Attacks when it moves out of an enemyâ€™s reach.</p>
 		</description>
 		<sheet>
-			<description>The rat doesn’t provoke Opportunity Attacks when it moves out of an enemy’s reach.</description>
+			<description>The rat doesnâ€™t provoke Opportunity Attacks when it moves out of an enemyâ€™s reach.</description>
 		</sheet>
 	</element>
 	<element name="Bite" type="Companion Action" source="Monster Manual (2025)" id="ID_WOTC_MM25_COMPANION_ACTION_RAT_BITE">
@@ -1240,10 +1240,10 @@
 	<element name="Shape-Shift" type="Companion Action" source="Monster Manual (2025)" id="ID_WOTC_MM25_COMPANION_ACTION_SHAPESHIFT">
 		<compendium display="false" />
 		<description>
-			<p>The imp shape-shifts to resemble a rat (Speed 20 ft.), a raven (20 ft., Fly 60 ft.), or a spider (20 ft., Climb 20 ft.), or it returns to its true form. Its statistics are the same in each form, except for its Speed. Any equipment it’s wearing or carrying isn’t transformed.</p>
+			<p>The imp shape-shifts to resemble a rat (Speed 20 ft.), a raven (20 ft., Fly 60 ft.), or a spider (20 ft., Climb 20 ft.), or it returns to its true form. Its statistics are the same in each form, except for its Speed. Any equipment itâ€™s wearing or carrying isnâ€™t transformed.</p>
 		</description>
 		<sheet>
-			<description>The imp shape-shifts to resemble a rat (Speed 20 ft.), a raven (20 ft., Fly 60 ft.), or a spider (20 ft., Climb 20 ft.), or it returns to its true form. Its statistics are the same in each form, except for its Speed. Any equipment it’s wearing or carrying isn’t transformed.</description>
+			<description>The imp shape-shifts to resemble a rat (Speed 20 ft.), a raven (20 ft., Fly 60 ft.), or a spider (20 ft., Climb 20 ft.), or it returns to its true form. Its statistics are the same in each form, except for its Speed. Any equipment itâ€™s wearing or carrying isnâ€™t transformed.</description>
 		</sheet>
 	</element>
 
@@ -1264,7 +1264,7 @@
 			<set name="charisma">10</set>
 			<set name="skills">Perception +5, Stealth +4</set>
 			<set name="senses">Blindsight 10 ft., Darkvision 60 ft.; Passive Perception 15</set>
-			<set name="languages">Understands Common and Draconic but can’t speak</set>
+			<set name="languages">Understands Common and Draconic but canâ€™t speak</set>
 			<set name="challenge">1/4</set>
 			<set name="proficiency">2</set>
 			<set name="traits">ID_WOTC_MM25_COMPANION_TRAIT_PSEUDODRAGON_MAGIC_RESISTANCE</set>
@@ -1362,10 +1362,10 @@
 	<element name="Rend" type="Companion Action" source="Monster Manual (2025)" id="ID_WOTC_MM25_COMPANION_ACTION_QUASIT_REND">
 		<compendium display="false" />
 		<description>
-			<p><i>Melee Attack Roll:</i> +5, reach 5 ft. <i>Hit:</i> 5 (1d4 + 3) Slashing damage, and the target has the Poisoned condition until the start of the quasit’s next turn.</p>
+			<p><i>Melee Attack Roll:</i> +5, reach 5 ft. <i>Hit:</i> 5 (1d4 + 3) Slashing damage, and the target has the Poisoned condition until the start of the quasitâ€™s next turn.</p>
 		</description>
 		<sheet>
-			<description>Melee Attack Roll: +5, reach 5 ft. Hit: 5 (1d4 + 3) Slashing damage, and the target has the Poisoned condition until the start of the quasit’s next turn.</description>
+			<description>Melee Attack Roll: +5, reach 5 ft. Hit: 5 (1d4 + 3) Slashing damage, and the target has the Poisoned condition until the start of the quasitâ€™s next turn.</description>
 		</sheet>
 	</element>
 	<element name="Invisibility" type="Companion Action" source="Monster Manual (2025)" id="ID_WOTC_MM25_COMPANION_ACTION_QUASIT_INVISIBILITY">
@@ -1392,10 +1392,10 @@
 	<element name="Shape-Shift" type="Companion Trait" source="Monster Manual (2025)" id="ID_WOTC_MM25_COMPANION_ACTION_QUASIT_SHAPESHIFT">
 		<compendium display="false" />
 		<description>
-			<p>The quasit shape-shifts to resemble a bat (Speed 10 ft., Fly 40 ft.), a centipede (40 ft., Climb 40 ft.), or a toad (40 ft., Swim 40 ft.), or it returns to its true form. Its statistics are the same in each form, except for its Speed. Any equipment it is wearing or carrying isn’t transformed.</p>
+			<p>The quasit shape-shifts to resemble a bat (Speed 10 ft., Fly 40 ft.), a centipede (40 ft., Climb 40 ft.), or a toad (40 ft., Swim 40 ft.), or it returns to its true form. Its statistics are the same in each form, except for its Speed. Any equipment it is wearing or carrying isnâ€™t transformed.</p>
 		</description>
 		<sheet>
-			<description>The quasit changes into a form that resembles a bat (Speed 10 ft., Fly 40 ft.), a centipede (40 ft., Climb 40 ft.), or a toad (40 ft., Swim 40 ft.), or it returns to its true form. Its statistics are the same in each form, except for its Speed. Any equipment it is wearing or carrying isn’t transformed.</description>
+			<description>The quasit changes into a form that resembles a bat (Speed 10 ft., Fly 40 ft.), a centipede (40 ft., Climb 40 ft.), or a toad (40 ft., Swim 40 ft.), or it returns to its true form. Its statistics are the same in each form, except for its Speed. Any equipment it is wearing or carrying isnâ€™t transformed.</description>
 		</sheet>
 	</element>
 
@@ -1418,7 +1418,7 @@
 			<set name="immunities">Poison</set>
 			<set name="conditionImmunities">Exhaustion, Poisoned</set>
 			<set name="senses">Darkvision 60 ft.; Passive Perception 9</set>
-			<set name="languages">Understands Common plus one other language but can’t speak</set>
+			<set name="languages">Understands Common plus one other language but canâ€™t speak</set>
 			<set name="challenge">1/4</set>
 			<set name="actions">ID_WOTC_MM25_COMPANION_ACTION_SKELETON_SHORTSWORD,ID_WOTC_MM25_COMPANION_ACTION_SKELETON_SHORTBOW</set>
 		</setters>
@@ -1465,7 +1465,7 @@
 			<set name="skills">Stealth +4</set>
 			<set name="resistances">Acid, Cold, Fire, Lightning, Thunder</set>
 			<set name="senses">Darkvision 60 ft.; Passive Perception 7</set>
-			<set name="languages">Understands Slaad but can’t speak</set>
+			<set name="languages">Understands Slaad but canâ€™t speak</set>
 			<set name="challenge">1/8</set>
 			<set name="proficiency">2</set>
 			<set name="traits">ID_WOTC_MM25_COMPANION_TRAIT_SLAAD_TADPOLE_MAGIC_RESISTANCE</set>
@@ -1605,19 +1605,19 @@
 	<element name="Enchanting Bow" type="Companion Action" source="Monster Manual (2025)" id="ID_WOTC_MM25_COMPANION_ACTION_SPRITE_ENCHANTING_BOW">
 		<compendium display="false" />
 		<description>
-			<p><i>Ranged Attack Roll:</i> +6, range 40/160 ft. <i>Hit:</i> 1 Piercing damage, and the target has the Charmed condition until the start of the sprite’s next turn.</p>
+			<p><i>Ranged Attack Roll:</i> +6, range 40/160 ft. <i>Hit:</i> 1 Piercing damage, and the target has the Charmed condition until the start of the spriteâ€™s next turn.</p>
 		</description>
 		<sheet>
-			<description>Ranged Attack Roll: +6, range 40/160 ft. Hit: 1 Piercing damage, and the target has the Charmed condition until the start of the sprite’s next turn.</description>
+			<description>Ranged Attack Roll: +6, range 40/160 ft. Hit: 1 Piercing damage, and the target has the Charmed condition until the start of the spriteâ€™s next turn.</description>
 		</sheet>
 	</element>
 	<element name="Heart Sight" type="Companion Action" source="Monster Manual (2025)" id="ID_WOTC_MM25_COMPANION_ACTION_SPRITE_HEART_SIGHT">
 		<compendium display="false" />
 		<description>
-			<p><i>Charisma Saving Throw:</i> DC 10, one creature within 5 feet the sprite can see. Celestials, Fiends, and Undead automatically fail the save. <i>Failure:</i> The sprite knows the target’s emotions and alignment.</p>
+			<p><i>Charisma Saving Throw:</i> DC 10, one creature within 5 feet the sprite can see. Celestials, Fiends, and Undead automatically fail the save. <i>Failure:</i> The sprite knows the targetâ€™s emotions and alignment.</p>
 		</description>
 		<sheet>
-			<description>Charisma Saving Throw: DC 10, one creature within 5 feet the sprite can see. Celestials, Fiends, and Undead automatically fail the save. Failure: The sprite knows the target’s emotions and alignment.</description>
+			<description>Charisma Saving Throw: DC 10, one creature within 5 feet the sprite can see. Celestials, Fiends, and Undead automatically fail the save. Failure: The sprite knows the targetâ€™s emotions and alignment.</description>
 		</sheet>
 	</element>
 	<element name="Invisibility" type="Companion Action" source="Monster Manual (2025)" id="ID_WOTC_MM25_COMPANION_ACTION_SPRITE_INVISIBILITY">
@@ -1672,3 +1672,4 @@
 	</element>
 
 </elements>
+

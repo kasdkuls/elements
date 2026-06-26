@@ -1,15 +1,15 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Epic Boon Category Feats</name>
-		<description>The Epic Boon Category Feats from the Player’s Handbook 2024.</description>
+		<description>The Epic Boon Category Feats from the Playerâ€™s Handbook 2024.</description>
 		<author url="https://dndstore.wizards.com/us/en/product/1001494/2024-player-s-handbook-digital-plus-physical-bundle">Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="feats-epic-boons.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/core/players-handbook-2024/feats/feats-epic-boons.xml" />
+			<file name="feats-epic-boons.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/core/players-handbook-2024/feats/feats-epic-boons.xml" />
 		</update>
 	</info>
 
-	<element name="Boon of Combat Prowess" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_BOON_OF_COMBAT_PROWESS">
+	<element name="Boon of Combat Prowess" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_BOON_OF_COMBAT_PROWESS">
 		<supports>Epic Boon</supports>
 		<requirements>[character:19]||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 19+</prerequisite>
@@ -27,7 +27,7 @@
 		</rules>
 	</element>
 
-	<element name="Boon of Dimensional Travel" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_BOON_OF_DIMENSIONAL_TRAVEL">
+	<element name="Boon of Dimensional Travel" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_BOON_OF_DIMENSIONAL_TRAVEL">
 		<supports>Epic Boon</supports>
 		<requirements>[character:19]||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 19+</prerequisite>
@@ -45,7 +45,7 @@
 		</rules>
 	</element>
 
-	<element name="Boon of Energy Resistance" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_BOON_OF_ENERGY_RESISTANCE">
+	<element name="Boon of Energy Resistance" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_BOON_OF_ENERGY_RESISTANCE">
 		<supports>Epic Boon</supports>
 		<requirements>[character:19]||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 19+</prerequisite>
@@ -67,7 +67,7 @@
 			<stat name="energy resistance:dc" value="constitution:modifier" bonus="ability" />
 		</rules>
 	</element>
-	<element name="Acid" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_BOON_OF_ENERGY_RESISTANCE_ACID">
+	<element name="Acid" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_BOON_OF_ENERGY_RESISTANCE_ACID">
 		<supports>PHB24 Boon of Energy Resistance</supports>
 		<compendium display="false" />
 		<description>
@@ -78,7 +78,7 @@
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_ACID" />
 		</rules>
 	</element>
-	<element name="Cold" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_BOON_OF_ENERGY_RESISTANCE_COLD">
+	<element name="Cold" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_BOON_OF_ENERGY_RESISTANCE_COLD">
 		<supports>PHB24 Boon of Energy Resistance</supports>
 		<compendium display="false" />
 		<description>
@@ -89,7 +89,7 @@
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_COLD" />
 		</rules>
 	</element>
-	<element name="Fire" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_BOON_OF_ENERGY_RESISTANCE_FIRE">
+	<element name="Fire" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_BOON_OF_ENERGY_RESISTANCE_FIRE">
 		<supports>PHB24 Boon of Energy Resistance</supports>
 		<compendium display="false" />
 		<description>
@@ -100,7 +100,7 @@
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FIRE" />
 		</rules>
 	</element>
-	<element name="Lightning" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_BOON_OF_ENERGY_RESISTANCE_LIGHTNING">
+	<element name="Lightning" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_BOON_OF_ENERGY_RESISTANCE_LIGHTNING">
 		<supports>PHB24 Boon of Energy Resistance</supports>
 		<compendium display="false" />
 		<description>
@@ -111,7 +111,7 @@
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_LIGHTNING" />
 		</rules>
 	</element>
-	<element name="Necrotic" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_BOON_OF_ENERGY_RESISTANCE_NECROTIC">
+	<element name="Necrotic" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_BOON_OF_ENERGY_RESISTANCE_NECROTIC">
 		<supports>PHB24 Boon of Energy Resistance</supports>
 		<compendium display="false" />
 		<description>
@@ -122,7 +122,7 @@
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_NECROTIC" />
 		</rules>
 	</element>
-	<element name="Poison" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_BOON_OF_ENERGY_RESISTANCE_POISON">
+	<element name="Poison" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_BOON_OF_ENERGY_RESISTANCE_POISON">
 		<supports>PHB24 Boon of Energy Resistance</supports>
 		<compendium display="false" />
 		<description>
@@ -133,7 +133,7 @@
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_POISON" />
 		</rules>
 	</element>
-	<element name="Psychic" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_BOON_OF_ENERGY_RESISTANCE_PSYCHIC">
+	<element name="Psychic" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_BOON_OF_ENERGY_RESISTANCE_PSYCHIC">
 		<supports>PHB24 Boon of Energy Resistance</supports>
 		<compendium display="false" />
 		<description>
@@ -144,7 +144,7 @@
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_PSYCHIC" />
 		</rules>
 	</element>
-	<element name="Radiant" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_BOON_OF_ENERGY_RESISTANCE_RADIANT">
+	<element name="Radiant" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_BOON_OF_ENERGY_RESISTANCE_RADIANT">
 		<supports>PHB24 Boon of Energy Resistance</supports>
 		<compendium display="false" />
 		<description>
@@ -155,7 +155,7 @@
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_RADIANT" />
 		</rules>
 	</element>
-	<element name="Thunder" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_BOON_OF_ENERGY_RESISTANCE_THUNDER">
+	<element name="Thunder" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_BOON_OF_ENERGY_RESISTANCE_THUNDER">
 		<supports>PHB24 Boon of Energy Resistance</supports>
 		<compendium display="false" />
 		<description>
@@ -167,7 +167,7 @@
 		</rules>
 	</element>
 
-	<element name="Boon of Fate" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_BOON_OF_FATE">
+	<element name="Boon of Fate" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_BOON_OF_FATE">
 		<supports>Epic Boon</supports>
 		<requirements>[character:19]||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 19+</prerequisite>
@@ -185,7 +185,7 @@
 		</rules>
 	</element>
 
-	<element name="Boon of Fortitude" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_BOON_OF_FORTITUDE">
+	<element name="Boon of Fortitude" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_BOON_OF_FORTITUDE">
 		<supports>Epic Boon</supports>
 		<requirements>([character:19],!ID_WOTC_DMG_MAGIC_ITEM_BOON_OF_FORTITUDE)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 19+</prerequisite>
@@ -204,7 +204,7 @@
 		</rules>
 	</element>
 
-	<element name="Boon of Irresistible Offense" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_BOON_OF_IRRESISTIBLE_OFFENSE">
+	<element name="Boon of Irresistible Offense" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_BOON_OF_IRRESISTIBLE_OFFENSE">
 		<supports>Epic Boon</supports>
 		<requirements>[character:19]||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 19+</prerequisite>
@@ -220,7 +220,7 @@
 			<select type="Feat Feature" name="Ability Score Increase (Boon of Irresistible Offense)" supports="ID_WOTC_PHB24_FEAT_BOON_OF_IRRESISTIBLE_OFFENSE_STRENGTH|ID_WOTC_PHB24_FEAT_BOON_OF_IRRESISTIBLE_OFFENSE_DEXTERITY" />
 		</rules>
 	</element>
-	<element name="Strength" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_BOON_OF_IRRESISTIBLE_OFFENSE_STRENGTH">
+	<element name="Strength" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_BOON_OF_IRRESISTIBLE_OFFENSE_STRENGTH">
 		<compendium display="false" />
 		<description>
 			<p>Increase your Strength by 1, to a maximum of 30. Additionally, when you roll a 20 on the attack roll, you deal extra damage equal to your Strength score.</p>
@@ -235,7 +235,7 @@
 			<stat name="strength:max:extra" value="10" bonus="base" />
 		</rules>
 	</element>
-	<element name="Dexterity" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_BOON_OF_IRRESISTIBLE_OFFENSE_DEXTERITY">
+	<element name="Dexterity" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_BOON_OF_IRRESISTIBLE_OFFENSE_DEXTERITY">
 		<compendium display="false" />
 		<description>
 			<p>Increase your Dexterity by 1, to a maximum of 30. Additionally, when you roll a 20 on the attack roll, you deal extra damage equal to your Dexterity score.</p>
@@ -251,7 +251,7 @@
 		</rules>
 	</element>
 
-	<element name="Boon of Recovery" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_BOON_OF_RECOVERY">
+	<element name="Boon of Recovery" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_BOON_OF_RECOVERY">
 		<supports>Epic Boon</supports>
 		<requirements>[character:19]||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 19+</prerequisite>
@@ -271,7 +271,7 @@
 		</rules>
 	</element>
 
-	<element name="Boon of Skill" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_BOON_OF_SKILL">
+	<element name="Boon of Skill" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_BOON_OF_SKILL">
 		<supports>Epic Boon</supports>
 		<requirements>([character:19],!ID_WOTC_DMG_MAGIC_ITEM_BOON_OF_SKILL_PROFICIENCY)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 19+</prerequisite>
@@ -307,7 +307,7 @@
 		</rules>
 	</element>
 
-	<element name="Boon of Speed" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_BOON_OF_SPEED">
+	<element name="Boon of Speed" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_BOON_OF_SPEED">
 		<supports>Epic Boon</supports>
 		<requirements>([character:19],!ID_WOTC_DMG_MAGIC_ITEM_BOON_OF_SPEED)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 19+</prerequisite>
@@ -327,7 +327,7 @@
 		</rules>
 	</element>
 
-	<element name="Boon of Spell Recall" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_BOON_OF_SPELL_RECALL">
+	<element name="Boon of Spell Recall" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_BOON_OF_SPELL_RECALL">
 		<supports>Epic Boon</supports>
 		<requirements>([character:19],ID_INTERNAL_GRANTS_SPELLCASTING_FEATURE)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 19+, Spellcasting Feature</prerequisite>
@@ -345,7 +345,7 @@
 		</rules>
 	</element>
 
-	<element name="Boon of the Night Spirit" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_BOON_OFTHE_NIGHT_SPIRIT">
+	<element name="Boon of the Night Spirit" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_BOON_OFTHE_NIGHT_SPIRIT">
 		<supports>Epic Boon</supports>
 		<requirements>[character:19]||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 19+</prerequisite>
@@ -365,7 +365,7 @@
 		</rules>
 	</element>
 
-	<element name="Boon of Truesight" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_BOON_OF_TRUESIGHT">
+	<element name="Boon of Truesight" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_BOON_OF_TRUESIGHT">
 		<supports>Epic Boon</supports>
 		<requirements>([character:19],!ID_WOTC_DMG_MAGIC_ITEM_BOON_OF_TRUESIGHT)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 19+</prerequisite>
@@ -384,3 +384,4 @@
 	</element>
 
 </elements>
+

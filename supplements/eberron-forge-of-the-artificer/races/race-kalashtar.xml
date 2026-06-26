@@ -1,29 +1,29 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Kalashtar</name>
 		<description>The Kalashtar species from Eberron: Forge of the Artificer.</description>
 		<author url="https://marketplace.dndbeyond.com/category/5147000?pid=D5147000">Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="race-kalashtar.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/eberron-forge-of-the-artificer/races/race-kalashtar.xml" />
+			<file name="race-kalashtar.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/eberron-forge-of-the-artificer/races/race-kalashtar.xml" />
 		</update>
 	</info>
 	
 	<element name="Kalashtar" type="Race" source="Eberron: Forge of the Artificer" id="ID_WOTC_EFOTA_RACE_KALASHTAR">
 		<description>
 			<p>Kalashtar (pronounced kal-ASH-tar) are created from the union of humanity and renegade spirits called quori from the plane of dreams. Kalashtar appear human, but their spiritual connection affects them in a variety of ways. They have symmetrical, slightly angular features, and their eyes often glow when they are concentrating or expressing strong emotions.</p>
-			<p class="indent">Kalashtar can’t communicate directly with their quori spirits. Rather, kalashtar might experience them as a source of instinct and inspiration, drawing on the spirits’ memories when the kalashtar sleep. This connection grants kalashtar minor psionic abilities, as well as protection from psionic attacks.</p>
+			<p class="indent">Kalashtar canâ€™t communicate directly with their quori spirits. Rather, kalashtar might experience them as a source of instinct and inspiration, drawing on the spiritsâ€™ memories when the kalashtar sleep. This connection grants kalashtar minor psionic abilities, as well as protection from psionic attacks.</p>
 			
 			<h4>Kalashtar Traits</h4>
 			<p style="margin-top:15px"><strong><em>Creature Type:</em></strong> Aberration</p>
-			<p><strong><em>Size:</em></strong> Medium (about 6–7 feet tall)</p>
+			<p><strong><em>Size:</em></strong> Medium (about 6â€“7 feet tall)</p>
 			<p><strong><em>Speed:</em></strong> 30 feet</p>
 			
 			<p>As a Kalashtar, you have these special traits.</p>
 			<p class="indent"><strong><em>Dual Mind.</em></strong> You have Advantage on Wisdom and Charisma saving throws.</p>
 			<p class="indent"><strong><em>Mental Discipline.</em></strong> You have Resistance to Psychic damage.</p> 
-			<p class="indent"><strong><em>Mind Link.</em></strong> You have telepathy with a range in feet equal to 10 times your level. When you’re using this trait to speak telepathically to a creature, you can take a Magic action to give that creature the ability to speak telepathically with you for 1 hour or until you take another Magic action to end this effect.</p>
-			<p class="indent"><strong><em>Severed from Dreams.</em></strong> You can’t be the target of the <i>Dream</i> spell. In addition, when you finish a Long Rest, you gain proficiency in one skill of your choice. This proficiency lasts until you finish another Long Rest.</p>
+			<p class="indent"><strong><em>Mind Link.</em></strong> You have telepathy with a range in feet equal to 10 times your level. When youâ€™re using this trait to speak telepathically to a creature, you can take a Magic action to give that creature the ability to speak telepathically with you for 1 hour or until you take another Magic action to end this effect.</p>
+			<p class="indent"><strong><em>Severed from Dreams.</em></strong> You canâ€™t be the target of the <i>Dream</i> spell. In addition, when you finish a Long Rest, you gain proficiency in one skill of your choice. This proficiency lasts until you finish another Long Rest.</p>
 		</description>
 		<sheet display="false" />
 		<rules>
@@ -54,10 +54,10 @@
 	</element>
 	<element name="Mind Link" type="Racial Trait" source="Eberron: Forge of the Artificer" id="ID_WOTC_EFOTA_RACIAL_TRAIT_KALASHTAR_MIND_LINK">
 		<description>
-			<p>You have telepathy with a range in feet equal to 10 times your level. When you’re using this trait to speak telepathically to a creature, you can take a Magic action to give that creature the ability to speak telepathically with you for 1 hour or until you take another Magic action to end this effect.</p> 
+			<p>You have telepathy with a range in feet equal to 10 times your level. When youâ€™re using this trait to speak telepathically to a creature, you can take a Magic action to give that creature the ability to speak telepathically with you for 1 hour or until you take another Magic action to end this effect.</p> 
 		</description>
 		<sheet>
-			<description>You have telepathy of {{mind link:distance}} feet. When you’re using this trait to speak telepathically to a creature, you can take a Magic action to give that creature the ability to speak telepathically with you for 1 hour or until you take another Magic action to end this effect.</description>
+			<description>You have telepathy of {{mind link:distance}} feet. When youâ€™re using this trait to speak telepathically to a creature, you can take a Magic action to give that creature the ability to speak telepathically with you for 1 hour or until you take another Magic action to end this effect.</description>
 		</sheet>
 		<rules>
 			<stat name="mind link:distance" value="level" />
@@ -74,10 +74,10 @@
 	</element>
 	<element name="Severed From Dreams" type="Racial Trait" source="Eberron: Forge of the Artificer" id="ID_WOTC_EFOTA_RACIAL_TRAIT_KALASHTAR_SEVERED_FROM_DREAMS">
 		<description>
-			<p>You can’t be the target of the Dream spell. In addition, when you finish a Long Rest, you gain proficiency in one skill of your choice. This proficiency lasts until you finish another Long Rest.</p>
+			<p>You canâ€™t be the target of the Dream spell. In addition, when you finish a Long Rest, you gain proficiency in one skill of your choice. This proficiency lasts until you finish another Long Rest.</p>
 		</description>
 		<sheet>
-			<description>You can’t be the target of the Dream spell. In addition, when you finish a Long Rest, you gain proficiency in one skill of your choice. This proficiency lasts until you finish another Long Rest.</description>
+			<description>You canâ€™t be the target of the Dream spell. In addition, when you finish a Long Rest, you gain proficiency in one skill of your choice. This proficiency lasts until you finish another Long Rest.</description>
 		</sheet>
 		<rules>
 			<select type="Proficiency" name="Skill Proficiency (Kalashtar)" supports="Skill" />
@@ -90,3 +90,4 @@
 	<element name="Severed from Dreams Replacement" type="Grants" source="Internal" id="ID_WOTC_EFOTA_RACIAL_TRAIT_REPLACEMENT_KALASHTAR_SEVERED_FROM_DREAMS" />
 
 </elements>
+

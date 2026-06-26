@@ -1,15 +1,15 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Wondrous Items</name>
-		<description>Wondrous Items from Forgotten Realms: Adventures in Faerûn.</description>
+		<description>Wondrous Items from Forgotten Realms: Adventures in FaerÃ»n.</description>
 		<author url="https://dndstore.wizards.com/us/en/product/1246491/adventures-in-faerun">Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="items-wondrous.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/forgotten-realms-adventures-in-faerun/items/items-wondrous.xml" />
+			<file name="items-wondrous.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/forgotten-realms-adventures-in-faerun/items/items-wondrous.xml" />
 		</update>
 	</info>
 
-	<element name="Calimemnon Crystal" type="Magic Item" source="Forgotten Realms: Adventures in Faerûn" id="ID_WOTC_FRAIF_MAGIC_ITEM_CALIMEMNON_CRYSTAL">
+	<element name="Calimemnon Crystal" type="Magic Item" source="Forgotten Realms: Adventures in FaerÃ»n" id="ID_WOTC_FRAIF_MAGIC_ITEM_CALIMEMNON_CRYSTAL">
 		<description>
 			<p>This immaculately cut sixty-sided diamond fits in one hand, yet it contains an entire genie empire. The <i>Calimemnon Crystal</i> was made by high elf magic to imprison the notorious genie lords Calim and Memnon, who once ruled and warred over what is now Calimshan.</p>
 			<p class="indent">When viewed by a creature with <i>Truesight</i>, the normally beautiful diamond is a grotesque sight: trapped within the gemstone are more than a hundred genies, including the physical forms of Calim and Memnon. The genies scream and strain in agonized fury, pressing their belligerent faces against the walls of their crystal line prison.</p>
@@ -53,7 +53,7 @@
 			</description>
 		<setters>
 			<set name="category">Wondrous Items</set>
-			<set name="cost" currency="gp">—</set>
+			<set name="cost" currency="gp">â€”</set>
 			<set name="type">Wondrous Item</set>
 			<set name="slot" />
 			<set name="rarity">Artifact</set>
@@ -63,7 +63,7 @@
 			<stat name="speed:fly" value="30" bonus="base" />
 		</rules>
 	</element>
-	<element name="Crown of Horns" type="Magic Item" source="Forgotten Realms: Adventures in Faerûn" id="ID_WOTC_FRAIF_MAGIC_ITEM_CROWN_OF_HORNS">
+	<element name="Crown of Horns" type="Magic Item" source="Forgotten Realms: Adventures in FaerÃ»n" id="ID_WOTC_FRAIF_MAGIC_ITEM_CROWN_OF_HORNS">
 		<description>
 			<p>The Crown of Horns contains the essence and intelligence of Myrkul, one of the Dead Three. This ghastly crown is a pale silver circlet with four curved bones set around its rim. On the crown's brow is set a black diamond whose depths swirl with weird, malignant energy.</p>
 			<p class="indent">Myrkul created the <i>Crown of Horns</i> at the height of his power. When Myrkul was slain by Mystra, he imbued the crown with his dying essence. Myrkul has since returned to become one of the Dead Three, and the <i>Crown of Horns</i> continues to further his gruesome will by seeking out mortal agents and gradually transforming them into powerful Undead scions. Should a wearer prove unworthy of this honor, the crown teleports away to find a new mortal to corrupt for its master.</p>
@@ -109,7 +109,7 @@
 			</description>
 		<setters>
 			<set name="category">Wondrous Items</set>
-			<set name="cost" currency="gp">—</set>
+			<set name="cost" currency="gp">â€”</set>
 			<set name="type">Wondrous Item</set>
 			<set name="slot">head</set>
 			<set name="rarity">Artifact</set>
@@ -120,7 +120,7 @@
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_IMMUNITY_NECROTIC" />
 		</rules>
 	</element>
-	<element name="Harper Pin" type="Magic Item" source="Forgotten Realms: Adventures in Faerûn" id="ID_WOTC_FRAIF_MAGIC_ITEM_HARPER_PIN">
+	<element name="Harper Pin" type="Magic Item" source="Forgotten Realms: Adventures in FaerÃ»n" id="ID_WOTC_FRAIF_MAGIC_ITEM_HARPER_PIN">
 		<description>
 			<p>When you attune to this pin, choose a Harper persona, including an alignment and a creature type. While wearing this pin, you register as that persona when targeted by magic to determine your creature type, alignment, or location. The type of pin determines its rarity and effects.</p>
 			<p class="indent"><b><i>Silver Harper Pin.</i></b> When you attune to this pin, you can devise a general line of thought of 25 words or fewer. While you wear this pin, a creature that reads your thoughts detects your preprogrammed line of thought instead. A creature that takes the Study action while reading your thoughts makes a DC 13 Intelligence (Investigation) check. On a successful check, it becomes aware that the detected thoughts are preprogrammed.</p>
@@ -139,11 +139,11 @@
 		</setters>
 	</element>
 
-	<element name="Mechanical Wonder" type="Magic Item" source="Forgotten Realms: Adventures in Faerûn" id="ID_WOTC_FRAIF_MAGIC_ITEM_MECHANICAL_WONDER">
+	<element name="Mechanical Wonder" type="Magic Item" source="Forgotten Realms: Adventures in FaerÃ»n" id="ID_WOTC_FRAIF_MAGIC_ITEM_MECHANICAL_WONDER">
 		<description>
 			<p>A <i>Mechanical Wonder</i> is a semi-autonomous object imbued with magical power. <i>Mechanical Wonders</i> vary greatly in size and form depending on their function.</p>
 			<p class="indent">A <i>Mechanical Wonder</i> is a dormant object until activated. To activate a <i>Mechanical Wonder</i>, you must wind the wonder with a handheld key unique to that wonder. It takes 1 minute to wind a <i>Mechanical Wonder</i>. While you wind it, you must take the Utilize action each turn.</p>
-			<p class="indent">Once wound, a <i>Mechanical Wonder</i> remains activated for the duration specified in the wonder’s description.</p>
+			<p class="indent">Once wound, a <i>Mechanical Wonder</i> remains activated for the duration specified in the wonderâ€™s description.</p>
 			<h5>MECHANICAL WONDER OPTIONS</h5>
 			<table class="indent">
 				<thead>
@@ -165,13 +165,13 @@
 			<set name="rarity" />
 		</setters>
 	</element> 
-	<element name="Mechanical Wonder (Flying)" type="Magic Item" source="Forgotten Realms: Adventures in Faerûn" id="ID_WOTC_FRAIF_MAGIC_ITEM_FLYING_WONDER">
+	<element name="Mechanical Wonder (Flying)" type="Magic Item" source="Forgotten Realms: Adventures in FaerÃ»n" id="ID_WOTC_FRAIF_MAGIC_ITEM_FLYING_WONDER">
 		<description>
 			<p>A <i>Mechanical Wonder</i> is a semi-autonomous object imbued with magical power. <i>Mechanical Wonders</i> vary greatly in size and form depending on their function.</p>
 			<p class="indent">A <i>Mechanical Wonder</i> is a dormant object until activated. To activate a <i>Mechanical Wonder</i>, you must wind the wonder with a handheld key unique to that wonder. It takes 1 minute to wind a <i>Mechanical Wonder</i>. While you wind it, you must take the Utilize action each turn.</p>
-			<p class="indent">Once wound, a <i>Mechanical Wonder</i> remains activated for the duration specified in the wonder’s description.</p>
+			<p class="indent">Once wound, a <i>Mechanical Wonder</i> remains activated for the duration specified in the wonderâ€™s description.</p>
 			<h5>FLYING WONDER</h5>
-			<p>An activated flying wonder uses the <i>Flying Wonder</i> stat block. The wonder is an ally to you and your allies. In combat, the wonder shares your Initiative count, but it takes its turn immediately after yours. It obeys your verbal commands (no action required by you). If you don’t issue any, it takes the Dodge action and uses its movement to avoid danger. The flying wonder is destroyed if it drops to 0 Hit Points.</p>
+			<p>An activated flying wonder uses the <i>Flying Wonder</i> stat block. The wonder is an ally to you and your allies. In combat, the wonder shares your Initiative count, but it takes its turn immediately after yours. It obeys your verbal commands (no action required by you). If you donâ€™t issue any, it takes the Dodge action and uses its movement to avoid danger. The flying wonder is destroyed if it drops to 0 Hit Points.</p>
 			<div class="reference">
 				<div element="ID_WOTC_FRAIF_INFORMATION_FLYING_WONDER_STATBLOCK" />
 			</div>
@@ -179,30 +179,30 @@
 		<setters>
 			<set name="category">Wondrous Items</set>
 			<set name="cost" currency="gp">100</set>
-			<set name="weight" lb="0">—</set>
+			<set name="weight" lb="0">â€”</set>
 			<set name="type">Wondrous Item</set>
 			<set name="rarity">Common</set>
 		</setters>
 	</element> 
-	<element name="Mechanical Wonder (Mobility)" type="Magic Item" source="Forgotten Realms: Adventures in Faerûn" id="ID_WOTC_FRAIF_MAGIC_ITEM_MOBILITY_WONDER">
+	<element name="Mechanical Wonder (Mobility)" type="Magic Item" source="Forgotten Realms: Adventures in FaerÃ»n" id="ID_WOTC_FRAIF_MAGIC_ITEM_MOBILITY_WONDER">
 		<description>
 			<p>A <i>Mechanical Wonder</i> is a semi-autonomous object imbued with magical power. <i>Mechanical Wonders</i> vary greatly in size and form depending on their function.</p>
 			<p class="indent">A <i>Mechanical Wonder</i> is a dormant object until activated. To activate a <i>Mechanical Wonder</i>, you must wind the wonder with a handheld key unique to that wonder. It takes 1 minute to wind a <i>Mechanical Wonder</i>. While you wind it, you must take the Utilize action each turn.</p>
-			<p class="indent">Once wound, a <i>Mechanical Wonder</i> remains activated for the duration specified in the wonder’s description.</p>
+			<p class="indent">Once wound, a <i>Mechanical Wonder</i> remains activated for the duration specified in the wonderâ€™s description.</p>
 			<h5>MOBILITY WONDER</h5>
-			<p>While inactive, the mobility wonder resembles a metal turtle shell with straps. It is designed to be worn on your back or flank, depending on your anatomy. Once wound, the mobility wonder transforms into a personal transport device and remains active for 24 hours. While active, the mobility wonder increases your Speed to 30 feet. Other creatures can’t remove your mobility wonder from you unless you allow it.</p>
+			<p>While inactive, the mobility wonder resembles a metal turtle shell with straps. It is designed to be worn on your back or flank, depending on your anatomy. Once wound, the mobility wonder transforms into a personal transport device and remains active for 24 hours. While active, the mobility wonder increases your Speed to 30 feet. Other creatures canâ€™t remove your mobility wonder from you unless you allow it.</p>
 		</description>
 		<setters>
 			<set name="category">Wondrous Items</set>
 			<set name="cost" currency="gp">100</set>
-			<set name="weight" lb="0">—</set>
+			<set name="weight" lb="0">â€”</set>
 			<set name="slot">back</set>
 			<set name="type">Wondrous Item</set>
 			<set name="rarity">Common</set>
 		</setters>
 	</element> 
 
-	<element name="Orb of Damara" type="Magic Item" source="Forgotten Realms: Adventures in Faerûn" id="ID_WOTC_FRAIF_MAGIC_ITEM_ORB_OF_DAMARA">
+	<element name="Orb of Damara" type="Magic Item" source="Forgotten Realms: Adventures in FaerÃ»n" id="ID_WOTC_FRAIF_MAGIC_ITEM_ORB_OF_DAMARA">
 		<description>
 			<p>A wizard named Damara created this orb while devising a way to become a dragon. Aided by a mysterious magician (actually an aspect of Tiamat in disguise), Damara eventually created an Artifact that would enable him to achieve his dream. Yet the potential power of his creation terrified Damara so much that he dared not use the orb. Instead, the wizard entombed himself with the Artifact to seal it away.</p>
 			<p class="indent">The <i>Orb of Damara</i> is about 6 inches in diameter and is made of a glassy, iridescent material that's like obsidian but incredibly hard. If held to one's own lips with the intention of consuming it, the orb shrinks to the size of a grape.</p>
@@ -256,7 +256,7 @@
 		</description>
 		<setters>
 			<set name="category">Wondrous Items</set>
-			<set name="cost" currency="gp">—</set>
+			<set name="cost" currency="gp">â€”</set>
 			<set name="type">Wondrous Item</set>
 			<set name="slot" />
 			<set name="rarity">Artifact</set>
@@ -267,7 +267,7 @@
 			<stat name="speed:fly" value="60" bonus="base" />
 		</rules>
 	</element>
-	<element name="Tome of the Dragon" type="Magic Item" source="Forgotten Realms: Adventures in Faerûn" id="ID_WOTC_FRAIF_MAGIC_ITEM_TOMB_OF_THE_DRAGON">
+	<element name="Tome of the Dragon" type="Magic Item" source="Forgotten Realms: Adventures in FaerÃ»n" id="ID_WOTC_FRAIF_MAGIC_ITEM_TOMB_OF_THE_DRAGON">
 		<description>
 			<p>This heavy tome is bound in dragonhide and reinforced with thick bands of cold iron. The original copies were made by wyrmspeakers of the Cult of the Dragon and bear that cult's symbol on their cover. The <i>Tome of the Dragon</i> contains the secret ritual to transform a dragon or a dead dragon's body into a dracolich.</p>
 			<p class="indent">To decipher and use the <i>Tome of the Dragon</i>, you must be either a spellcaster with at least two level 5 spell slots or a Dragon. A single assistant (or more, at the DM's discretion) can help you conduct the ritual, so long as that assistant also meets the requirements to use the tome.</p>
@@ -285,7 +285,7 @@
 	</element>
 
 <!-- Flying Wonder Information Statblock -->
-	<element name="Flying Wonder" type="Information" source="Forgotten Realms: Adventures in Faerûn" id="ID_WOTC_FRAIF_INFORMATION_FLYING_WONDER_STATBLOCK">
+	<element name="Flying Wonder" type="Information" source="Forgotten Realms: Adventures in FaerÃ»n" id="ID_WOTC_FRAIF_INFORMATION_FLYING_WONDER_STATBLOCK">
 		<compendium display="false" />
 		<description>
 			<p><i>Tiny Construct, Unaligned</i></p>
@@ -302,7 +302,7 @@
 			<ul class="unstyled mb">
 				<li><b>Immunities</b> Poison, Exhaustion, Poisoned</li>
 				<li><b>Senses</b> Blindsight 60 ft., Passive Perception 10</li>
-				<li><b>Languages</b> Understands Common but can’t speak</li>
+				<li><b>Languages</b> Understands Common but canâ€™t speak</li>
 				<li><b>CR</b> 0 (XP 10; PB +2)</li>
 			</ul>
 			<h4 class="caption">TRAITS</h4>
@@ -315,11 +315,11 @@
 	</element>
 
 <!-- Flying Wonder Companion -->
-	<element name="Flying Wonder" type="Companion" source="Forgotten Realms: Adventures in Faerûn" id="ID_WOTC_FRAIF_COMPANION_DOMESTIC_WONDER">
+	<element name="Flying Wonder" type="Companion" source="Forgotten Realms: Adventures in FaerÃ»n" id="ID_WOTC_FRAIF_COMPANION_DOMESTIC_WONDER">
 		<description>
 			<p>A <i>Mechanical Wonder</i> is a semi-autonomous object imbued with magical power. <i>Mechanical Wonders</i> vary greatly in size and form depending on their function.</p>
 			<p class="indent">A <i>Mechanical Wonder</i> is a dormant object until activated. To activate a <i>Mechanical Wonder</i>, you must wind the wonder with a handheld key unique to that wonder. It takes 1 minute to wind a <i>Mechanical Wonder</i>. While you wind it, you must take the Utilize action each turn.</p>
-			<p class="indent">Once wound, a <i>Mechanical Wonder</i> remains activated for the duration specified in the wonder’s description.</p>
+			<p class="indent">Once wound, a <i>Mechanical Wonder</i> remains activated for the duration specified in the wonderâ€™s description.</p>
 			<h5>FLYING WONDER</h5>
 			<p>An activated flying wonder uses the Flying Wonder stat block. The wonder is an ally to you and your allies. In combat, the wonder shares your Initiative count, but it takes its turn immediately after yours. It obeys your verbal commands (no action required by you). If you don't issue any, it takes the Dodge action and uses its movement to avoid danger. The flying wonder is destroyed if it drops to 0 Hit Points.</p>
 		</description>
@@ -336,7 +336,7 @@
 			<set name="skills" />
 			<set name="immunities">Poison, Exhaustion, Poisoned</set>
 			<set name="senses">Blindsight 60 ft., Passive Perception 10</set>
-			<set name="languages">Understands Common but can’t speak</set>
+			<set name="languages">Understands Common but canâ€™t speak</set>
 			<set name="type">Construct</set>
 			<set name="size">Tiny</set>
 			<set name="alignment">unaligned</set>
@@ -352,7 +352,7 @@
 			<stat name="companion:speed:fly" value="30" bonus="base" />
 		</rules>
 	</element>
-	<element name="Increased Carrying Capacity" type="Companion Trait" source="Forgotten Realms: Adventures in Faerûn" id="ID_WOTC_FRAIF_COMPANION_TRAIT_FLYING_WONDER_INCREASED_CARRYING_CAPACITY">
+	<element name="Increased Carrying Capacity" type="Companion Trait" source="Forgotten Realms: Adventures in FaerÃ»n" id="ID_WOTC_FRAIF_COMPANION_TRAIT_FLYING_WONDER_INCREASED_CARRYING_CAPACITY">
 		<compendium display="false" />
 		<description>
 			<p>The wonder can carry up to 100 pounds.</p>
@@ -361,7 +361,7 @@
 			<description>The wonder can carry up to 100 pounds.</description>
 		</sheet>
 	</element>
-	<element name="Wind-Up Operation" type="Companion Trait" source="Forgotten Realms: Adventures in Faerûn" id="ID_WOTC_FRAIF_COMPANION_TRAIT_FLYING_WONDER_WINDUP_OPERATION">
+	<element name="Wind-Up Operation" type="Companion Trait" source="Forgotten Realms: Adventures in FaerÃ»n" id="ID_WOTC_FRAIF_COMPANION_TRAIT_FLYING_WONDER_WINDUP_OPERATION">
 		<compendium display="false" />
 		<description>
 			<p>The wonder has the Unconscious condition until another creature winds it with the wonder's unique key for 1 minute. Once wound, the wonder operates for 24 hours or until a creature touches the wonder with its key as a Utilize action to deactivate it, after which the wonder has the Unconscious condition until it is wound again.</p>
@@ -370,7 +370,7 @@
 			<description>The wonder has the Unconscious condition until another creature winds it with the wonder's unique key for 1 minute. Once wound, the wonder operates for 24 hours or until a creature touches the wonder with its key as a Utilize action to deactivate it, after which the wonder has the Unconscious condition until it is wound again.</description>
 		</sheet>
 	</element>
-	<element name="Chime" type="Companion Bonus Action" source="Forgotten Realms: Adventures in Faerûn" id="ID_WOTC_FRAIF_COMPANION_BONUS_ACTION_FLYING_WONDER_CHIME">
+	<element name="Chime" type="Companion Bonus Action" source="Forgotten Realms: Adventures in FaerÃ»n" id="ID_WOTC_FRAIF_COMPANION_BONUS_ACTION_FLYING_WONDER_CHIME">
 		<compendium display="false" />
 		<description>
 			<p>The wonder chirps a merry, metronomic tune. The wonder chooses one ally that it can see within 60 feet. Until the start of the wonder's next turn, the target has Advantage on the next ability check it makes with a Musical Instrument or Tinker's Tools.</p>
@@ -379,7 +379,7 @@
 			<description>The wonder chirps a merry, metronomic tune. The wonder chooses one ally that it can see within 60 feet. Until the start of the wonder's next turn, the target has Advantage on the next ability check it makes with a Musical Instrument or Tinker's Tools.</description>
 		</sheet>
 	</element>
-	<element name="Sprint" type="Companion Bonus Action" source="Forgotten Realms: Adventures in Faerûn" id="ID_WOTC_FRAIF_COMPANION_BONUS_ACTION_FLYING_WONDER_SPRINT">
+	<element name="Sprint" type="Companion Bonus Action" source="Forgotten Realms: Adventures in FaerÃ»n" id="ID_WOTC_FRAIF_COMPANION_BONUS_ACTION_FLYING_WONDER_SPRINT">
 		<compendium display="false" />
 		<description>
 			<p>The wonder takes the Dash action.</p>
@@ -390,3 +390,4 @@
 	</element>
 
 </elements>
+

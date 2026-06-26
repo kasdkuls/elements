@@ -1,15 +1,15 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>General Category Feats</name>
-		<description>General Feats from Astarion’s Book of Hungers.</description>
+		<description>General Feats from Astarionâ€™s Book of Hungers.</description>
 		<author url="https://marketplace.dndbeyond.com/adventures/DBRWE7DB3">Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="feats-general.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/astarions-book-of-hungers/feats/feats-general.xml" />
+			<file name="feats-general.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/astarions-book-of-hungers/feats/feats-general.xml" />
 		</update>
 	</info>
 
-	<element name="Bloodlust" type="Feat" source="Astarion’s Book of Hungers" id="ID_WOTC_ABH_FEAT_BLOODLUST">
+	<element name="Bloodlust" type="Feat" source="Astarionâ€™s Book of Hungers" id="ID_WOTC_ABH_FEAT_BLOODLUST">
 		<requirements>[level:4]</requirements>
 		<supports>General</supports>
 		<prerequisite>Level 4+</prerequisite>
@@ -29,7 +29,7 @@
 			<select type="Feat Feature" name="Sanguine Feast" supports="Sanguine Feast" default="ID_WOTC_ABH_FEAT_FEATURE_BLOODLUST_SANGUINE_FEAST" />
 		</rules>
 	</element>
-	<element name="Sanguine Feast" type="Feat Feature" source="Astarion’s Book of Hungers" id="ID_WOTC_ABH_FEAT_FEATURE_BLOODLUST_SANGUINE_FEAST">
+	<element name="Sanguine Feast" type="Feat Feature" source="Astarionâ€™s Book of Hungers" id="ID_WOTC_ABH_FEAT_FEATURE_BLOODLUST_SANGUINE_FEAST">
 		<compendium display="false" />
 		<supports>Sanguine Feast</supports>
 		<description>
@@ -41,7 +41,7 @@
 		</sheet>
 	</element>
 
-	<element name="Bomber" type="Feat" source="Astarion’s Book of Hungers" id="ID_WOTC_ABH_FEAT_BOMBER">
+	<element name="Bomber" type="Feat" source="Astarionâ€™s Book of Hungers" id="ID_WOTC_ABH_FEAT_BOMBER">
 		<requirements>[level:4]</requirements>
 		<supports>General</supports>
 		<prerequisite>Level 4+</prerequisite>
@@ -60,7 +60,7 @@
 		</rules>
 	</element>
 
-	<element name="Cloying Mists" type="Feat" source="Astarion’s Book of Hungers" id="ID_WOTC_ABH_FEAT_CLOYING_MISTS">
+	<element name="Cloying Mists" type="Feat" source="Astarionâ€™s Book of Hungers" id="ID_WOTC_ABH_FEAT_CLOYING_MISTS">
 		<requirements>[level:4]</requirements>
 		<supports>General</supports>
 		<prerequisite>Level 4+</prerequisite>
@@ -80,7 +80,7 @@
 			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FOG_CLOUD" alt="Cloying Mists"/>
 		</rules>
 	</element>
-	<element name="Intelligence" type="Feat Feature" source="Astarion’s Book of Hungers" id="ID_WOTC_ABH_FEAT_FEATURE_CLOYING_MISTS_INTELLIGENCE">
+	<element name="Intelligence" type="Feat Feature" source="Astarionâ€™s Book of Hungers" id="ID_WOTC_ABH_FEAT_FEATURE_CLOYING_MISTS_INTELLIGENCE">
 		<compendium display="false" />
 		<supports>Cloying Mists</supports>
 		<description>
@@ -94,7 +94,7 @@
 			<stat name="intelligence" value="1" alt="Cloying Mists" />
 		</rules>
 	</element>
-	<element name="Wisdom" type="Feat Feature" source="Astarion’s Book of Hungers" id="ID_WOTC_ABH_FEAT_FEATURE_CLOYING_MISTS_WISDOM">
+	<element name="Wisdom" type="Feat Feature" source="Astarionâ€™s Book of Hungers" id="ID_WOTC_ABH_FEAT_FEATURE_CLOYING_MISTS_WISDOM">
 		<compendium display="false" />
 		<supports>Cloying Mists</supports>
 		<description>
@@ -108,7 +108,7 @@
 			<stat name="wisdom" value="1" alt="Cloying Mists" />
 		</rules>
 	</element>
-	<element name="Charisma" type="Feat Feature" source="Astarion’s Book of Hungers" id="ID_WOTC_ABH_FEAT_FEATURE_CLOYING_MISTS_CHARISMA">
+	<element name="Charisma" type="Feat Feature" source="Astarionâ€™s Book of Hungers" id="ID_WOTC_ABH_FEAT_FEATURE_CLOYING_MISTS_CHARISMA">
 		<compendium display="false" />
 		<supports>Cloying Mists</supports>
 		<description>
@@ -123,7 +123,7 @@
 		</rules>
 	</element>
 
-	<element name="Delicious Pain" type="Feat" source="Astarion’s Book of Hungers" id="ID_WOTC_ABH_FEAT_DELICIOUS_PAIN">
+	<element name="Delicious Pain" type="Feat" source="Astarionâ€™s Book of Hungers" id="ID_WOTC_ABH_FEAT_DELICIOUS_PAIN">
 		<requirements>[level:4]</requirements>
 		<supports>General</supports>
 		<prerequisite>Level 4+</prerequisite>
@@ -141,7 +141,7 @@
 		</rules>
 	</element>
 
-	<element name="Light Bringer" type="Feat" source="Astarion’s Book of Hungers" id="ID_WOTC_ABH_FEAT_LIGHT_BRINGER">
+	<element name="Light Bringer" type="Feat" source="Astarionâ€™s Book of Hungers" id="ID_WOTC_ABH_FEAT_LIGHT_BRINGER">
 		<requirements>[level:4]</requirements>
 		<supports>General</supports>
 		<prerequisite>Level 4+</prerequisite>
@@ -165,7 +165,7 @@
 			<select type="Spell" name="Cantrip (Light Bringer)" supports="0,Cleric" default="ID_WOTC_PHB24_SPELL_LIGHT" />
 		</rules>
 	</element>
-	<element name="Intelligence" type="Feat Feature" source="Astarion’s Book of Hungers" id="ID_WOTC_ABH_FEAT_FEATURE_LIGHT_BRINGER_INTELLIGENCE">
+	<element name="Intelligence" type="Feat Feature" source="Astarionâ€™s Book of Hungers" id="ID_WOTC_ABH_FEAT_FEATURE_LIGHT_BRINGER_INTELLIGENCE">
 		<compendium display="false" />
 		<supports>Light Bringer</supports>
 		<description>
@@ -178,7 +178,7 @@
 			<stat name="intelligence" value="1" alt="Light Bringer" />
 		</rules>
 	</element>
-	<element name="Wisdom" type="Feat Feature" source="Astarion’s Book of Hungers" id="ID_WOTC_ABH_FEAT_FEATURE_LIGHT_BRINGER_WISDOM">
+	<element name="Wisdom" type="Feat Feature" source="Astarionâ€™s Book of Hungers" id="ID_WOTC_ABH_FEAT_FEATURE_LIGHT_BRINGER_WISDOM">
 		<compendium display="false" />
 		<supports>Light Bringer</supports>
 		<description>
@@ -191,7 +191,7 @@
 			<stat name="wisdom" value="1" alt="Light Bringer" />
 		</rules>
 	</element>
-	<element name="Charisma" type="Feat Feature" source="Astarion’s Book of Hungers" id="ID_WOTC_ABH_FEAT_FEATURE_LIGHT_BRINGER_CHARISMA">
+	<element name="Charisma" type="Feat Feature" source="Astarionâ€™s Book of Hungers" id="ID_WOTC_ABH_FEAT_FEATURE_LIGHT_BRINGER_CHARISMA">
 		<compendium display="false" />
 		<supports>Light Bringer</supports>
 		<description>
@@ -204,7 +204,7 @@
 			<stat name="charisma" value="1" alt="Light Bringer" />
 		</rules>
 	</element>
-	<element name="Sun’s Healing" type="Feat Feature" source="Astarion’s Book of Hungers" id="ID_WOTC_ABH_FEAT_FEATURE_LIGHT_BRINGER_SUNS_HEALING">
+	<element name="Sunâ€™s Healing" type="Feat Feature" source="Astarionâ€™s Book of Hungers" id="ID_WOTC_ABH_FEAT_FEATURE_LIGHT_BRINGER_SUNS_HEALING">
 		<compendium display="false" />
 		<supports>Suns Healing</supports>
 		<description>
@@ -215,7 +215,7 @@
 		</sheet>
 	</element>
 
-	<element name="Love Bites" type="Feat" source="Astarion’s Book of Hungers" id="ID_WOTC_ABH_FEAT_LOVE_BITES">
+	<element name="Love Bites" type="Feat" source="Astarionâ€™s Book of Hungers" id="ID_WOTC_ABH_FEAT_LOVE_BITES">
 		<requirements>[level:4]</requirements>
 		<supports>General</supports>
 		<prerequisite>Level 4+</prerequisite>
@@ -233,7 +233,7 @@
 		</rules>
 	</element>
 
-	<element name="Putrefy" type="Feat" source="Astarion’s Book of Hungers" id="ID_WOTC_ABH_FEAT_PUTREFY">
+	<element name="Putrefy" type="Feat" source="Astarionâ€™s Book of Hungers" id="ID_WOTC_ABH_FEAT_PUTREFY">
 		<requirements>[level:4]</requirements>
 		<supports>General</supports>
 		<prerequisite>Level 4+</prerequisite>
@@ -251,7 +251,7 @@
 		</rules>
 	</element>
 
-	<element name="Rebuke" type="Feat" source="Astarion’s Book of Hungers" id="ID_WOTC_ABH_FEAT_REBUKE">
+	<element name="Rebuke" type="Feat" source="Astarionâ€™s Book of Hungers" id="ID_WOTC_ABH_FEAT_REBUKE">
 		<requirements>[level:4]</requirements>
 		<supports>General</supports>
 		<prerequisite>Level 4+</prerequisite>
@@ -269,7 +269,7 @@
 		</rules>
 	</element>
 
-	<element name="Treacherous Allure" type="Feat" source="Astarion’s Book of Hungers" id="ID_WOTC_ABH_FEAT_TREACHEROUS_ALLURE">
+	<element name="Treacherous Allure" type="Feat" source="Astarionâ€™s Book of Hungers" id="ID_WOTC_ABH_FEAT_TREACHEROUS_ALLURE">
 		<requirements>[level:4]</requirements>
 		<supports>General</supports>
 		<prerequisite>Level 4+</prerequisite>
@@ -291,7 +291,7 @@
 			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CHARM_PERSON" alt="Treacherous Allure"/>
 		</rules>
 	</element>
-	<element name="Intelligence" type="Feat Feature" source="Astarion’s Book of Hungers" id="ID_WOTC_ABH_FEAT_FEATURE_TREACHEROUS_ALLURE_INTELLIGENCE">
+	<element name="Intelligence" type="Feat Feature" source="Astarionâ€™s Book of Hungers" id="ID_WOTC_ABH_FEAT_FEATURE_TREACHEROUS_ALLURE_INTELLIGENCE">
 		<compendium display="false" />
 		<supports>Treacherous Allure</supports>
 		<description>
@@ -304,7 +304,7 @@
 			<stat name="intelligence" value="1" alt="Treacherous Allure" />
 		</rules>
 	</element>
-	<element name="Wisdom" type="Feat Feature" source="Astarion’s Book of Hungers" id="ID_WOTC_ABH_FEAT_FEATURE_TREACHEROUS_ALLURE_WISDOM">
+	<element name="Wisdom" type="Feat Feature" source="Astarionâ€™s Book of Hungers" id="ID_WOTC_ABH_FEAT_FEATURE_TREACHEROUS_ALLURE_WISDOM">
 		<compendium display="false" />
 		<supports>Treacherous Allure</supports>
 		<description>
@@ -317,7 +317,7 @@
 			<stat name="wisdom" value="1" alt="Treacherous Allure" />
 		</rules>
 	</element>
-	<element name="Charisma" type="Feat Feature" source="Astarion’s Book of Hungers" id="ID_WOTC_ABH_FEAT_FEATURE_TREACHEROUS_ALLURE_CHARISMA">
+	<element name="Charisma" type="Feat Feature" source="Astarionâ€™s Book of Hungers" id="ID_WOTC_ABH_FEAT_FEATURE_TREACHEROUS_ALLURE_CHARISMA">
 		<compendium display="false" />
 		<supports>Treacherous Allure</supports>
 		<description>
@@ -331,7 +331,7 @@
 		</rules>
 	</element>
 
-	<element name="Vampire Touched" type="Feat" source="Astarion’s Book of Hungers" id="ID_WOTC_ABH_FEAT_VAMPIRETOUCHED">
+	<element name="Vampire Touched" type="Feat" source="Astarionâ€™s Book of Hungers" id="ID_WOTC_ABH_FEAT_VAMPIRETOUCHED">
 		<requirements>[level:4]</requirements>
 		<supports>General</supports>
 		<prerequisite>Level 4+</prerequisite>
@@ -351,7 +351,7 @@
 			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SPIDER_CLIMB" />
 		</rules>
 	</element>
-	<element name="Intelligence" type="Feat Feature" source="Astarion’s Book of Hungers" id="ID_WOTC_ABH_FEAT_FEATURE_VAMPIRETOUCHED_INTELLIGENCE">
+	<element name="Intelligence" type="Feat Feature" source="Astarionâ€™s Book of Hungers" id="ID_WOTC_ABH_FEAT_FEATURE_VAMPIRETOUCHED_INTELLIGENCE">
 		<compendium display="false" />
 		<supports>Vampire Touched</supports>
 		<description>
@@ -364,7 +364,7 @@
 			<stat name="intelligence" value="1" alt="Vampire Touched" />
 		</rules>
 	</element>
-	<element name="Wisdom" type="Feat Feature" source="Astarion’s Book of Hungers" id="ID_WOTC_ABH_FEAT_FEATURE_VAMPIRETOUCHED_WISDOM">
+	<element name="Wisdom" type="Feat Feature" source="Astarionâ€™s Book of Hungers" id="ID_WOTC_ABH_FEAT_FEATURE_VAMPIRETOUCHED_WISDOM">
 		<compendium display="false" />
 		<supports>Vampire Touched</supports>
 		<description>
@@ -377,7 +377,7 @@
 			<stat name="wisdom" value="1" alt="Vampire Touched" />
 		</rules>
 	</element>
-	<element name="Charisma" type="Feat Feature" source="Astarion’s Book of Hungers" id="ID_WOTC_ABH_FEAT_FEATURE_VAMPIRETOUCHED_CHARISMA">
+	<element name="Charisma" type="Feat Feature" source="Astarionâ€™s Book of Hungers" id="ID_WOTC_ABH_FEAT_FEATURE_VAMPIRETOUCHED_CHARISMA">
 		<compendium display="false" />
 		<supports>Vampire Touched</supports>
 		<description>
@@ -392,3 +392,4 @@
 	</element>
 
 </elements>
+

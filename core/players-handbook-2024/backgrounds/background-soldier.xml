@@ -1,22 +1,22 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Soldier</name>
-		<description>Soldier background from the Player’s Handbook 2024.</description>
+		<description>Soldier background from the Playerâ€™s Handbook 2024.</description>
 		<author url="https://dndstore.wizards.com/us/en/product/1001494/2024-player-s-handbook-digital-plus-physical-bundle">Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="background-soldier.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/core/players-handbook-2024/backgrounds/background-soldier.xml" />
+			<file name="background-soldier.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/core/players-handbook-2024/backgrounds/background-soldier.xml" />
 		</update>
 	</info>
 
-	<element name="Soldier" type="Background" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_BACKGROUND_SOLDIER">
+	<element name="Soldier" type="Background" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_BACKGROUND_SOLDIER">
 		<description>
 			<ul class="unstyled" style="text-indent:-1em; margin-left:1em; margin-bottom:5px">
 				<li><strong>Ability Scores:</strong> Strength, Dexterity, Constitution</li>
 				<li><strong>Feat:</strong> Savage Attacker</li>
 				<li><strong>Skill Proficiencies:</strong> Athletics and Intimidation</li>
 				<li><strong>Tool Proficiency:</strong><i> Choose one kind of Gaming Set</i></li>
-				<li><strong>Equipment:</strong><i> Choose A or B:</i> (A) Spear, Shortbow, 20 Arrows, Gaming Set (same as above), Healer's Kit, Quiver, Traveler’s Clothes, 14 GP; or (B) 50 GP</li>
+				<li><strong>Equipment:</strong><i> Choose A or B:</i> (A) Spear, Shortbow, 20 Arrows, Gaming Set (same as above), Healer's Kit, Quiver, Travelerâ€™s Clothes, 14 GP; or (B) 50 GP</li>
 			</ul>
 			<p>You began training for war as soon as you reached adulthood and carry precious few memories of life before you took up arms. Battle is in your blood. Sometimes you catch yourself reflexively performing the basic fighting exercises you learned first. Eventually, you put that training to use on the battlefield, protecting the realm by waging war</p>
 			<div class="reference">
@@ -36,3 +36,4 @@
 		</rules>
 	</element>
 </elements>
+

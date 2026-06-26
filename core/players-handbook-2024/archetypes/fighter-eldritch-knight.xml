@@ -1,15 +1,15 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Eldritch Knight</name>
-		<description>The Eldritch Knight subclass from the Player’s Handbook 2024.</description>
+		<description>The Eldritch Knight subclass from the Playerâ€™s Handbook 2024.</description>
 		<author url="https://dndstore.wizards.com/us/en/product/1001494/2024-player-s-handbook-digital-plus-physical-bundle">Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="fighter-eldritch-knight.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/core/players-handbook-2024/archetypes/fighter-eldritch-knight.xml" />
+			<file name="fighter-eldritch-knight.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/core/players-handbook-2024/archetypes/fighter-eldritch-knight.xml" />
 		</update>
 	</info>
 
-	<element name="Eldritch Knight" type="Archetype" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FIGHTER_ELDRITCH_KNIGHT">
+	<element name="Eldritch Knight" type="Archetype" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FIGHTER_ELDRITCH_KNIGHT">
 		<supports>Fighter Subclass</supports>
 		<description>
 			<p class="flavor">Support Combat Skills with Arcane Magic</p>
@@ -23,22 +23,22 @@
 					<td colspan="4" style="vertical-align:bottom; border-bottom: 0px">Spell Slots per Spell Level</td>
 				</tr>
 				<tr style="font-weight: bold"><td>1</td><td>2</td><td>3</td><td>4</td></tr>
-				<tr><td> 3</td><td> 3</td><td>2</td><td>—</td><td>—</td><td>—</td></tr>
-				<tr><td> 4</td><td> 4</td><td>3</td><td>—</td><td>—</td><td>—</td></tr>
-				<tr><td> 5</td><td> 4</td><td>3</td><td>—</td><td>—</td><td>—</td></tr>
-				<tr><td> 6</td><td> 4</td><td>3</td><td>—</td><td>—</td><td>—</td></tr>
-				<tr><td> 7</td><td> 5</td><td>4</td><td>2</td><td>—</td><td>—</td></tr>
-				<tr><td> 8</td><td> 6</td><td>4</td><td>2</td><td>—</td><td>—</td></tr>
-				<tr><td> 9</td><td> 6</td><td>4</td><td>2</td><td>—</td><td>—</td></tr>
-				<tr><td>10</td><td> 7</td><td>4</td><td>3</td><td>—</td><td>—</td></tr>
-				<tr><td>11</td><td> 8</td><td>4</td><td>3</td><td>—</td><td>—</td></tr>
-				<tr><td>12</td><td> 8</td><td>4</td><td>3</td><td>—</td><td>—</td></tr>
-				<tr><td>13</td><td> 9</td><td>4</td><td>3</td><td>2</td><td>—</td></tr>
-				<tr><td>14</td><td>10</td><td>4</td><td>3</td><td>2</td><td>—</td></tr>
-				<tr><td>15</td><td>10</td><td>4</td><td>3</td><td>2</td><td>—</td></tr>
-				<tr><td>16</td><td>11</td><td>4</td><td>3</td><td>3</td><td>—</td></tr>
-				<tr><td>17</td><td>11</td><td>4</td><td>3</td><td>3</td><td>—</td></tr>
-				<tr><td>18</td><td>11</td><td>4</td><td>3</td><td>3</td><td>—</td></tr>
+				<tr><td> 3</td><td> 3</td><td>2</td><td>â€”</td><td>â€”</td><td>â€”</td></tr>
+				<tr><td> 4</td><td> 4</td><td>3</td><td>â€”</td><td>â€”</td><td>â€”</td></tr>
+				<tr><td> 5</td><td> 4</td><td>3</td><td>â€”</td><td>â€”</td><td>â€”</td></tr>
+				<tr><td> 6</td><td> 4</td><td>3</td><td>â€”</td><td>â€”</td><td>â€”</td></tr>
+				<tr><td> 7</td><td> 5</td><td>4</td><td>2</td><td>â€”</td><td>â€”</td></tr>
+				<tr><td> 8</td><td> 6</td><td>4</td><td>2</td><td>â€”</td><td>â€”</td></tr>
+				<tr><td> 9</td><td> 6</td><td>4</td><td>2</td><td>â€”</td><td>â€”</td></tr>
+				<tr><td>10</td><td> 7</td><td>4</td><td>3</td><td>â€”</td><td>â€”</td></tr>
+				<tr><td>11</td><td> 8</td><td>4</td><td>3</td><td>â€”</td><td>â€”</td></tr>
+				<tr><td>12</td><td> 8</td><td>4</td><td>3</td><td>â€”</td><td>â€”</td></tr>
+				<tr><td>13</td><td> 9</td><td>4</td><td>3</td><td>2</td><td>â€”</td></tr>
+				<tr><td>14</td><td>10</td><td>4</td><td>3</td><td>2</td><td>â€”</td></tr>
+				<tr><td>15</td><td>10</td><td>4</td><td>3</td><td>2</td><td>â€”</td></tr>
+				<tr><td>16</td><td>11</td><td>4</td><td>3</td><td>3</td><td>â€”</td></tr>
+				<tr><td>17</td><td>11</td><td>4</td><td>3</td><td>3</td><td>â€”</td></tr>
+				<tr><td>18</td><td>11</td><td>4</td><td>3</td><td>3</td><td>â€”</td></tr>
 				<tr><td>19</td><td>12</td><td>4</td><td>3</td><td>3</td><td>1</td></tr>
 				<tr><td>20</td><td>13</td><td>4</td><td>3</td><td>3</td><td>1</td></tr>
 			</table>
@@ -59,7 +59,7 @@
 		</rules>
 	</element>
 
-	<element name="Level 3: Spellcasting" type="Archetype Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_FIGHTER_ELDRITCH_KNIGHT_SPELLCASTING">
+	<element name="Level 3: Spellcasting" type="Archetype Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_FIGHTER_ELDRITCH_KNIGHT_SPELLCASTING">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_FIGHTER_ELDRITCH_KNIGHT_SPELLCASTING</requirements>
 		<description>
 			<p>You have learned to cast spells.</p>
@@ -111,7 +111,7 @@
 		</rules>
 	</element>
 
-	<element name="Level 3: War Bond" type="Archetype Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_FIGHTER_ELDRITCH_KNIGHT_WAR_BOND">
+	<element name="Level 3: War Bond" type="Archetype Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_FIGHTER_ELDRITCH_KNIGHT_WAR_BOND">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_FIGHTER_ELDRITCH_KNIGHT_WAR_BOND</requirements>
 		<description>
 			<p>You learn a ritual that creates a magical bond between yourself and one weapon. You perform the ritual over the course of 1 hour, which can be done during a Short Rest. The weapon must be within your reach throughout the ritual, at the conclusion of which you touch the weapon and forge the bond. The bond fails if another Fighter is bonded to the weapon or if the weapon is a magic item to which someone else is attuned.</p>
@@ -124,7 +124,7 @@
 		</sheet>
 	</element>
 
-	<element name="Level 7: War Magic" type="Archetype Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_FIGHTER_ELDRITCH_KNIGHT_WAR_MAGIC">
+	<element name="Level 7: War Magic" type="Archetype Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_FIGHTER_ELDRITCH_KNIGHT_WAR_MAGIC">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_FIGHTER_ELDRITCH_KNIGHT_WAR_MAGIC</requirements>
 		<description>
 			<p>When you take the Attack action on your turn, you can replace one of the attacks with a casting of one of your Wizard cantrips that has a casting time of an action.</p>
@@ -134,7 +134,7 @@
 		</sheet>
 	</element>
 
-	<element name="Level 10: Eldritch Strike" type="Archetype Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_FIGHTER_ELDRITCH_KNIGHT_ELDRITCH_STRIKE">
+	<element name="Level 10: Eldritch Strike" type="Archetype Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_FIGHTER_ELDRITCH_KNIGHT_ELDRITCH_STRIKE">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_FIGHTER_ELDRITCH_KNIGHT_ELDRITCH_STRIKE</requirements>
 		<description>
 			<p>You learn how to make your weapon strikes undercut a creature's ability to withstand your spells. When you hit a creature with an attack using a weapon, that creature has Disadvantage on the next saving throw it makes against a spell you cast before the end of your next turn.</p>
@@ -144,7 +144,7 @@
 		</sheet>
 	</element>
 
-	<element name="Level 15: Arcane Charge" type="Archetype Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_FIGHTER_ELDRITCH_KNIGHT_ARCANE_CHARGE">
+	<element name="Level 15: Arcane Charge" type="Archetype Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_FIGHTER_ELDRITCH_KNIGHT_ARCANE_CHARGE">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_FIGHTER_ELDRITCH_KNIGHT_ARCANE_CHARGE</requirements>
 		<description>
 			<p>When you use your Action Surge, you can teleport up to 30 feet to an unoccupied space you can see. You can teleport before or after the additional action.</p>
@@ -154,7 +154,7 @@
 		</sheet>
 	</element>
 
-	<element name="Level 18: Improved War Magic" type="Archetype Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_FIGHTER_ELDRITCH_KNIGHT_IMPROVED_WAR_MAGIC">
+	<element name="Level 18: Improved War Magic" type="Archetype Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_FIGHTER_ELDRITCH_KNIGHT_IMPROVED_WAR_MAGIC">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_FIGHTER_ELDRITCH_KNIGHT_IMPROVED_WAR_MAGIC</requirements>
 		<description>
 			<p>When you take the Attack action on your turn, you can replace two of the attacks with a casting of one of your level 1 or level 2 Wizard spells that has a casting time of an action.</p>
@@ -172,3 +172,4 @@
 	<element name="Arcane Charge Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_FIGHTER_ELDRITCH_KNIGHT_ARCANE_CHARGE" />
 	<element name="Improved War Magic Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_FIGHTER_ELDRITCH_KNIGHT_IMPROVED_WAR_MAGIC" />
 </elements>
+

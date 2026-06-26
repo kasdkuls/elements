@@ -1,22 +1,22 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Shifter</name>
 		<description>The Shifter species from Eberron: Forge of the Artificer.</description>
 		<author url="https://marketplace.dndbeyond.com/category/5147000?pid=D5147000">Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="race-shifter.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/eberron-forge-of-the-artificer/races/race-shifter.xml" />
+			<file name="race-shifter.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/eberron-forge-of-the-artificer/races/race-shifter.xml" />
 		</update>
 	</info>
 	
 	<element name="Shifter" type="Race" source="Eberron: Forge of the Artificer" id="ID_WOTC_EFOTA_RACE_SHIFTER">
 		<description>
-			<p>Shifters—sometimes called “weretouched”—descend from people who contracted full or partial lycanthropy. Humanoids with a bestial aspect, shifters can’t change shape fully, but they can enhance their animalistic features temporarily in a process they call “shifting.”</p>
-			<p class="indent">Shifters resemble humans in height and build but are typically more lithe and flexible. Their facial features have a bestial cast, often with large eyes and pointed ears; most shifters also possess prominent canine teeth. They grow fur-like hair on nearly every part of their bodies. While a shifter’s appearance might remind an onlooker of an animal, the shifter remains clearly identifiable as a Humanoid even when at their most feral.</p>
+			<p>Shiftersâ€”sometimes called â€œweretouchedâ€â€”descend from people who contracted full or partial lycanthropy. Humanoids with a bestial aspect, shifters canâ€™t change shape fully, but they can enhance their animalistic features temporarily in a process they call â€œshifting.â€</p>
+			<p class="indent">Shifters resemble humans in height and build but are typically more lithe and flexible. Their facial features have a bestial cast, often with large eyes and pointed ears; most shifters also possess prominent canine teeth. They grow fur-like hair on nearly every part of their bodies. While a shifterâ€™s appearance might remind an onlooker of an animal, the shifter remains clearly identifiable as a Humanoid even when at their most feral.</p>
 			
 			<h4>Shifter Traits</h4>
 			<p style="margin-top:15px"><strong><em>Creature Type:</em></strong> Humanoid</p>
-			<p><strong><em>Size:</em></strong> Medium (about 4–7 feet tall) or Small (about 2–4 feet tall), chosen when you select this species</p>
+			<p><strong><em>Size:</em></strong> Medium (about 4â€“7 feet tall) or Small (about 2â€“4 feet tall), chosen when you select this species</p>
 			<p><strong><em>Speed:</em></strong> 30 feet</p>
 			
 			<p>As a Shifter, you have these special traits.</p>
@@ -27,7 +27,7 @@
 			<ul class="unstyled">
 				<li style="margin-left:1em;text-indent:-1em;"><strong><em>Beasthide.</em></strong> You gain 1d6 additional Temporary Hit Points. While shifted, you have a +1 bonus to your Armor Class.</li>
 				<li style="margin-left:1em;text-indent:-1em;"><strong><em>Longtooth.</em></strong> When you shift and as a Bonus Action on your other turns while shifted, you can use your elongated fangs to make an Unarmed Strike. If you hit with this Unarmed Strike and deal damage, you can deal Piercing damage equal to 1d6 plus your Strength modifier, instead of the normal damage of an Unarmed Strike.</li>
-				<li style="margin-left:1em;text-indent:-1em;"><strong><em>Swiftstride.</em></strong> While you are shifted, your Speed increases by 10 feet. Additionally, you can move up to 10 feet as a Reaction when a creature ends its turn within 5 feet of you. This reactive movement doesn’t provoke Opportunity Attack action.</li>
+				<li style="margin-left:1em;text-indent:-1em;"><strong><em>Swiftstride.</em></strong> While you are shifted, your Speed increases by 10 feet. Additionally, you can move up to 10 feet as a Reaction when a creature ends its turn within 5 feet of you. This reactive movement doesnâ€™t provoke Opportunity Attack action.</li>
 				<li style="margin-left:1em;text-indent:-1em;"><strong><em>Wildhunt.</em></strong> While shifted, you have Advantage on Wisdom checks. Additionally, no creature within 30 feet of you can have Advantage on an attack roll against you unless you have the Incapacitated condition.</li>
 			</ul>
 		</description>
@@ -56,7 +56,7 @@
 			<ul class="unstyled">
 				<li style="margin-left:1em;text-indent:-1em;"><strong><em>Beasthide.</em></strong> You gain 1d6 additional Temporary Hit Points. While shifted, you have a +1 bonus to your Armor Class.</li>
 				<li style="margin-left:1em;text-indent:-1em;"><strong><em>Longtooth.</em></strong> When you shift and as a Bonus Action on your other turns while shifted, you can use your elongated fangs to make an Unarmed Strike. If you hit with this Unarmed Strike and deal damage, you can deal Piercing damage equal to 1d6 plus your Strength modifier, instead of the normal damage of an Unarmed Strike.</li>
-				<li style="margin-left:1em;text-indent:-1em;"><strong><em>Swiftstride.</em></strong> While you are shifted, your Speed increases by 10 feet. Additionally, you can move up to 10 feet as a Reaction when a creature ends its turn within 5 feet of you. This reactive movement doesn’t provoke Opportunity Attack action.</li>
+				<li style="margin-left:1em;text-indent:-1em;"><strong><em>Swiftstride.</em></strong> While you are shifted, your Speed increases by 10 feet. Additionally, you can move up to 10 feet as a Reaction when a creature ends its turn within 5 feet of you. This reactive movement doesnâ€™t provoke Opportunity Attack action.</li>
 				<li style="margin-left:1em;text-indent:-1em;"><strong><em>Wildhunt.</em></strong> While shifted, you have Advantage on Wisdom checks. Additionally, no creature within 30 feet of you can have Advantage on an attack roll against you unless you have the Incapacitated condition.</li>
 			</ul>
 		</description>
@@ -91,10 +91,10 @@
 	<element name="Swiftstride" type="Racial Trait" source="Eberron: Forge of the Artificer" id="ID_WOTC_EFOTA_RACIAL_TRAIT_SHIFTER_SHIFTING_SWIFTSTRIDE">
 		<supports>Shifting Form</supports>
 		<description>
-			<p>While you are shifted, your Speed increases by 10 feet. Additionally, you can move up to 10 feet as a Reaction when a creature ends its turn within 5 feet of you. This reactive movement doesn’t provoke Opportunity Attack action.</p> 
+			<p>While you are shifted, your Speed increases by 10 feet. Additionally, you can move up to 10 feet as a Reaction when a creature ends its turn within 5 feet of you. This reactive movement doesnâ€™t provoke Opportunity Attack action.</p> 
 		</description>
 		<sheet>
-			<description>While you are shifted, your Speed increases by 10 feet. Additionally, you can move up to 10 feet as a Reaction when a creature ends its turn within 5 feet of you. This reactive movement doesn’t provoke Opportunity Attacks.</description>
+			<description>While you are shifted, your Speed increases by 10 feet. Additionally, you can move up to 10 feet as a Reaction when a creature ends its turn within 5 feet of you. This reactive movement doesnâ€™t provoke Opportunity Attacks.</description>
 		</sheet>
 	</element>
 	<element name="Wildhunt" type="Racial Trait" source="Eberron: Forge of the Artificer" id="ID_WOTC_EFOTA_RACIAL_TRAIT_SHIFTER_SHIFTING_WILDHUNT">
@@ -113,3 +113,4 @@
 	<element name="Shifting Replacement" type="Grants" source="Internal" id="ID_INTERNAL_EFOTA_RACIAL_TRAIT_REPLACEMENT_SHIFTER_SHIFTING" />
 
 </elements>
+

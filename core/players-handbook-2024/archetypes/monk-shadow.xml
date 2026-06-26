@@ -1,15 +1,15 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Warrior of Shadow</name>
-		<description>The Warrior of Shadow subclass from the Player’s Handbook 2024.</description>
+		<description>The Warrior of Shadow subclass from the Playerâ€™s Handbook 2024.</description>
 		<author url="https://dndstore.wizards.com/us/en/product/1001494/2024-player-s-handbook-digital-plus-physical-bundle">Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="monk-shadow.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/core/players-handbook-2024/archetypes/monk-shadow.xml" />
+			<file name="monk-shadow.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/core/players-handbook-2024/archetypes/monk-shadow.xml" />
 		</update>
 	</info>
 
-	<element name="Warrior of Shadow" type="Archetype" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_MONK_WARRIOR_OF_SHADOW">
+	<element name="Warrior of Shadow" type="Archetype" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_MONK_WARRIOR_OF_SHADOW">
 		<supports>Monk Subclass</supports>
 		<description>
 			<p class="flavor">Harness Shadow Power for Stealth and Subterfuge</p>
@@ -28,7 +28,7 @@
 		</rules>
 	</element>
 
-	<element name="Level 3: Shadow Arts" type="Archetype Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_MONK_SHADOW_SHADOW_ARTS">
+	<element name="Level 3: Shadow Arts" type="Archetype Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_MONK_SHADOW_SHADOW_ARTS">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_MONK_SHADOW_SHADOW_ARTS</requirements>
 		<description>
 			<p>You have learned to draw on the power of the Shadowfell, gaining the following benefits.</p>
@@ -47,7 +47,7 @@
 		</rules>
 	</element>
 
-	<element name="Level 6: Shadow Step" type="Archetype Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_MONK_SHADOW_SHADOW_STEP">
+	<element name="Level 6: Shadow Step" type="Archetype Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_MONK_SHADOW_SHADOW_STEP">
 		<requirements>!(ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_MONK_SHADOW_SHADOW_STEP||ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_MONK_SHADOW_IMPROVED_SHADOW_STEP)</requirements>
 		<description>
 			<p>While entirely within Dim Light or Darkness, you can use a Bonus Action to teleport up to 60 feet to an unoccupied space you can see that is also in Dim Light or Darkness. You then have Advantage on the next melee attack you make before the end of the current turn.</p>
@@ -55,13 +55,13 @@
 		<sheet alt="Shadow Step" action="Bonus Action">
 			<description>While in Dim Light or Darkness, you can teleport up to 60 feet to an unoccupied space you can see that is also in Dim Light or Darkness. You then have Advantage on the next melee attack you make before the end of the current turn.</description>
 			<description level="11">You have two ways of using this feature: &#13;
-			• While in Dim Light or Darkness, you can teleport up to 60 feet to an unoccupied space you can see that is also in Dim Light or Darkness. &#13;
-			• You can spend 1 Focus Point to remove light requirements for this use of the feature, and you can make an Unarmed Strike immediately after you teleport. &#13;
+			â€¢ While in Dim Light or Darkness, you can teleport up to 60 feet to an unoccupied space you can see that is also in Dim Light or Darkness. &#13;
+			â€¢ You can spend 1 Focus Point to remove light requirements for this use of the feature, and you can make an Unarmed Strike immediately after you teleport. &#13;
 			Regardless of your choice, after you teleport you gain Advantage on the next melee attack you make before the end of the current turn.</description>
 		</sheet>
 	</element>
 
-	<element name="Level 11: Improved Shadow Step" type="Archetype Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_MONK_SHADOW_IMPROVED_SHADOW_STEP">
+	<element name="Level 11: Improved Shadow Step" type="Archetype Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_MONK_SHADOW_IMPROVED_SHADOW_STEP">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_MONK_SHADOW_IMPROVED_SHADOW_STEP</requirements>
 		<description>
 			<p>You can draw on your Shadowfell connection to empower your teleportation. When you use your Shadow Step, you can expend 1 Focus Point to remove the requirement that you must start and end in Dim Light or Darkness for that use of the feature. As part of this Bonus Action, you can make an Unarmed Strike immediately after you teleport.</p>
@@ -69,7 +69,7 @@
 		<sheet display="false"/>
 	</element>
 
-	<element name="Level 17: Cloak of Shadows" type="Archetype Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_MONK_SHADOW_CLOAK_OF_SHADOWS">
+	<element name="Level 17: Cloak of Shadows" type="Archetype Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_MONK_SHADOW_CLOAK_OF_SHADOWS">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_MONK_SHADOW_CLOAK_OF_SHADOWS</requirements>
 		<description>
 			<p>As a Magic action while entirely within Dim Light or Darkness, you can expend 3 Focus Points to shroud yourself with shadows for 1 minute, until you have the Incapacitated condition, or until you end your turn in Bright Light. While shrouded by these shadows, you gain the following benefits.</p>
@@ -88,3 +88,4 @@
 	<element name="Improved Shadow Step Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_MONK_SHADOW_IMPROVED_SHADOW_STEP" />
 	<element name="Cloak of Shadows Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_MONK_SHADOW_CLOAK_OF_SHADOWS" />
 </elements>
+

@@ -1,15 +1,15 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Spellfire Sorcery</name>
-		<description>The Spellfire Sorcery subclass from Forgotten Realms: Heroes of Faerûn.</description>
+		<description>The Spellfire Sorcery subclass from Forgotten Realms: Heroes of FaerÃ»n.</description>
 		<author url="https://dndstore.wizards.com/us/en/product/1246485/heroes-of-faerun">Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="sorcerer-spellfire.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/forgotten-realms-heroes-of-faerun/archetypes/sorcerer-spellfire.xml" />
+			<file name="sorcerer-spellfire.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/forgotten-realms-heroes-of-faerun/archetypes/sorcerer-spellfire.xml" />
 		</update>
 	</info>
 
-	<element name="Spellfire Sorcery" type="Archetype" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_ARCHETYPE_SORCERER_SPELLFIRE_SORCERY">
+	<element name="Spellfire Sorcery" type="Archetype" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_ARCHETYPE_SORCERER_SPELLFIRE_SORCERY">
 		<supports>Sorcerous Origin</supports>
 		<description>
 			<p class="flavor">Wield Raw Magic</p>
@@ -31,7 +31,7 @@
 		</rules>
 	</element>
 
-	<element name="Level 3: Spellfire Burst" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_ARCHETYPE_FEATURE_SORCERER_SPELLFIRE_SPELLFIRE_BURST">
+	<element name="Level 3: Spellfire Burst" type="Archetype Feature" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_ARCHETYPE_FEATURE_SORCERER_SPELLFIRE_SPELLFIRE_BURST">
 		<requirements>!ID_INTERNAL_FRHOF_FEATURE_REPLACEMENT_SORCERER_SPELLFIRE_SPELLFIRE_BURST</requirements>
 		<description>
 			<p>When you spend at least 1 Sorcery Point as part of a Magic action or a Bonus Action on your turn, you can unleash one of the following magical effects of your choice. You can do so only once per turn.</p>
@@ -46,7 +46,7 @@
 			<select type="Archetype Feature" name="Radiant Fire" supports="Spellfire Radiant Fire" default="ID_WOTC_FRHOF_ARCHETYPE_FEATURE_SORCERER_SPELLFIRE_SPELLFIRE_BURST_RADIANT_FIRE" />
 		</rules>
 	</element>
-	<element name="Bolstering Flames" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_ARCHETYPE_FEATURE_SORCERER_SPELLFIRE_SPELLFIRE_BURST_BOLSTERING_FLAMES">
+	<element name="Bolstering Flames" type="Archetype Feature" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_ARCHETYPE_FEATURE_SORCERER_SPELLFIRE_SPELLFIRE_BURST_BOLSTERING_FLAMES">
 		<compendium display="false" />
 		<supports>Spellfire Bolstering Flames</supports>
 		<description>
@@ -60,7 +60,7 @@
 			<stat name="bolstering flames:thp" value="level:sorcerer" requirements="ID_WOTC_FRHOF_ARCHETYPE_FEATURE_SORCERER_SPELLFIRE_HONED_SPELLFIRE" />
 		</rules>
 	</element>
-	<element name="Radiant Fire" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_ARCHETYPE_FEATURE_SORCERER_SPELLFIRE_SPELLFIRE_BURST_RADIANT_FIRE">
+	<element name="Radiant Fire" type="Archetype Feature" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_ARCHETYPE_FEATURE_SORCERER_SPELLFIRE_SPELLFIRE_BURST_RADIANT_FIRE">
 		<compendium display="false" />
 		<supports>Spellfire Radiant Fire</supports>
 		<description>
@@ -72,7 +72,7 @@
 		</sheet>
 	</element>
 
-	<element name="Level 3: Spellfire Spells" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_ARCHETYPE_FEATURE_SORCERER_SPELLFIRE_SPELLFIRE_SPELLS">
+	<element name="Level 3: Spellfire Spells" type="Archetype Feature" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_ARCHETYPE_FEATURE_SORCERER_SPELLFIRE_SPELLFIRE_SPELLS">
 		<requirements>!ID_INTERNAL_FRHOF_FEATURE_REPLACEMENT_SORCERER_SPELLFIRE_SPELLFIRE_SPELLS</requirements>
 		<description>
 			<p>When you reach a Sorcerer level specified in the Spellfire Spells table, you thereafter always have the listed spells prepared.</p>
@@ -102,7 +102,7 @@
 		</rules>
 	</element>
 
-	<element name="Level 6: Absorb Spells" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_ARCHETYPE_FEATURE_SORCERER_SPELLFIRE_ABSORB_SPELLS">
+	<element name="Level 6: Absorb Spells" type="Archetype Feature" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_ARCHETYPE_FEATURE_SORCERER_SPELLFIRE_ABSORB_SPELLS">
 		<requirements>!ID_INTERNAL_FRHOF_FEATURE_REPLACEMENT_SORCERER_SPELLFIRE_ABSORB_SPELLS</requirements>
 		<description>
 			<p>You always have the <i>Counterspell</i> spell prepared.</p>
@@ -116,7 +116,7 @@
 		</rules>
 	</element>
 
-	<element name="Level 14: Honed Spellfire" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_ARCHETYPE_FEATURE_SORCERER_SPELLFIRE_HONED_SPELLFIRE">
+	<element name="Level 14: Honed Spellfire" type="Archetype Feature" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_ARCHETYPE_FEATURE_SORCERER_SPELLFIRE_HONED_SPELLFIRE">
 		<requirements>!ID_INTERNAL_FRHOF_FEATURE_REPLACEMENT_SORCERER_SPELLFIRE_HONED_SPELLFIRE</requirements>
 		<description>
 			<p>Your Spellfire Burst improves. You add your Sorcerer level to the Temporary Hit Points gained from Bolstering Flames, and the damage of your Radiant Fire increases to 1d8.</p>
@@ -124,13 +124,13 @@
 		<sheet display="false"/>
 	</element>
 
-	<element name="Level 18: Crown of Spellfire" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_ARCHETYPE_FEATURE_SORCERER_SPELLFIRE_CROWN_OF_SPELLFIRE">
+	<element name="Level 18: Crown of Spellfire" type="Archetype Feature" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_ARCHETYPE_FEATURE_SORCERER_SPELLFIRE_CROWN_OF_SPELLFIRE">
 		<requirements>!ID_INTERNAL_FRHOF_FEATURE_REPLACEMENT_SORCERER_SPELLFIRE_CROWN_OF_SPELLFIRE</requirements>
 		<description>
-			<p>When you use Innate Sorcery, you can alter it and infuse yourself with the essence of spellfire, gaining the following benefits while this use of Innate Sorcery is active. Once you use this feature to alter Innate Sorcery, you can’t use it again until you finish a Long Rest unless you spend 5 Sorcery Points (no action required) to restore your use of it.</p>
+			<p>When you use Innate Sorcery, you can alter it and infuse yourself with the essence of spellfire, gaining the following benefits while this use of Innate Sorcery is active. Once you use this feature to alter Innate Sorcery, you canâ€™t use it again until you finish a Long Rest unless you spend 5 Sorcery Points (no action required) to restore your use of it.</p>
 			<p class="indent"><b><i>Burning Life Force.</i></b> Once per turn when you are hit by an attack roll, you can expend a number of Hit Point Dice, up to a maximum equal to your Charisma modifier (minimum of one). Roll the expended dice, and reduce the amount of damage from that attack equal to the total rolled.</p>
 			<p class="indent"><b><i>Flight.</i></b> You gain a Fly Speed of 60 feet and can hover.</p>
-			<p class="indent"><b><i>Spell Avoidance.</i></b> When you’re subjected to a spell or magical effect that allows you to make a saving throw to take only half damage, you instead take no damage if you succeed on the save and only half damage if you fail. You can’t use this benefit if you have the Incapacitated condition.</p>
+			<p class="indent"><b><i>Spell Avoidance.</i></b> When youâ€™re subjected to a spell or magical effect that allows you to make a saving throw to take only half damage, you instead take no damage if you succeed on the save and only half damage if you fail. You canâ€™t use this benefit if you have the Incapacitated condition.</p>
 		</description>
 		<sheet alt="Crown of Spellfire" usage="Innate Sorcery - 1/Long Rest">
 			<description>When you use Innate Sorcery, you can alter it and gain the following benefits while this use of Innate Sorcery is active. You can spend 5 Sorcery Points (no action required) to restore your use of this feature.</description>
@@ -141,7 +141,7 @@
 			<select type="Archetype Feature" name="Radiant Fire" supports="Spellfire Spell Avoidance" default="ID_WOTC_FRHOF_ARCHETYPE_FEATURE_SORCERER_SPELLFIRE_CROWN_OF_SPELLFIRE_SPELL_AVOIDANCE" />
 		</rules>
 	</element>
-	<element name="Burning Life Force" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_ARCHETYPE_FEATURE_SORCERER_SPELLFIRE_CROWN_OF_SPELLFIRE_BURNING_LIFE_FORCE">
+	<element name="Burning Life Force" type="Archetype Feature" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_ARCHETYPE_FEATURE_SORCERER_SPELLFIRE_CROWN_OF_SPELLFIRE_BURNING_LIFE_FORCE">
 		<compendium display="false" />
 		<supports>Spellfire Burning Life Force</supports>
 		<description>
@@ -155,7 +155,7 @@
 			<stat name="burning life force:count" value="charisma:modifier" bonus="base"/>
 		</rules>
 	</element>
-	<element name="Flight" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_ARCHETYPE_FEATURE_SORCERER_SPELLFIRE_CROWN_OF_SPELLFIRE_FLIGHT">
+	<element name="Flight" type="Archetype Feature" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_ARCHETYPE_FEATURE_SORCERER_SPELLFIRE_CROWN_OF_SPELLFIRE_FLIGHT">
 		<compendium display="false" />
 		<supports>Spellfire Flight</supports>
 		<description>
@@ -165,14 +165,14 @@
 			<description>You gain a Fly Speed of 60 feet and can hover.</description>
 		</sheet>
 	</element>
-	<element name="Spell Avoidance" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_ARCHETYPE_FEATURE_SORCERER_SPELLFIRE_CROWN_OF_SPELLFIRE_SPELL_AVOIDANCE">
+	<element name="Spell Avoidance" type="Archetype Feature" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_ARCHETYPE_FEATURE_SORCERER_SPELLFIRE_CROWN_OF_SPELLFIRE_SPELL_AVOIDANCE">
 		<compendium display="false" />
 		<supports>Spellfire Spell Avoidance</supports>
 		<description>
-			<p>When you’re subjected to a spell or magical effect that allows you to make a saving throw to take only half damage, you instead take no damage if you succeed on the save and only half damage if you fail. You can’t use this benefit if you have the Incapacitated condition.</p>
+			<p>When youâ€™re subjected to a spell or magical effect that allows you to make a saving throw to take only half damage, you instead take no damage if you succeed on the save and only half damage if you fail. You canâ€™t use this benefit if you have the Incapacitated condition.</p>
 		</description>
 		<sheet>
-			<description>When you’re subjected to a spell or magical effect that allows you to make a saving throw to take only half damage, you instead take no damage if you succeed on the save and only half damage if you fail. You can’t use this benefit if you have the Incapacitated condition.</description>
+			<description>When youâ€™re subjected to a spell or magical effect that allows you to make a saving throw to take only half damage, you instead take no damage if you succeed on the save and only half damage if you fail. You canâ€™t use this benefit if you have the Incapacitated condition.</description>
 		</sheet>
 	</element>
 
@@ -184,3 +184,4 @@
 	<element name="Crown of Spellfire Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_FRHOF_FEATURE_REPLACEMENT_SORCERER_SPELLFIRE_CROWN_OF_SPELLFIRE" />
 
 </elements>
+

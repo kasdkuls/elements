@@ -1,15 +1,15 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Carouser</name>
-		<description>The Carouser Background from Astarion’s Book of Hungers.</description>
+		<description>The Carouser Background from Astarionâ€™s Book of Hungers.</description>
 		<author url="https://marketplace.dndbeyond.com/adventures/DBRWE7DB3">Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="background-carouser.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/astarions-book-of-hungers/backgrounds/background-carouser.xml" />
+			<file name="background-carouser.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/astarions-book-of-hungers/backgrounds/background-carouser.xml" />
 		</update>
 	</info>
 
-	<element name="Carouser" type="Background" source="Astarion’s Book of Hungers" id="ID_WOTC_ABH_BACKGROUND_CAROUSER">
+	<element name="Carouser" type="Background" source="Astarionâ€™s Book of Hungers" id="ID_WOTC_ABH_BACKGROUND_CAROUSER">
 		<description>
 			<ul class="unstyled" style="text-indent:-1em; margin-left:1em; margin-bottom:5px">
 				<li><strong>Ability Scores:</strong> Dexterity, Intelligence, Charisma</li>
@@ -34,3 +34,4 @@
 	</element>
 
 </elements>
+

@@ -1,9 +1,9 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Harengon</name>
 		<update version="0.0.3">
-			<file name="race-harengon.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/wild-beyond-the-witchlight/race-harengon.xml" />
+			<file name="race-harengon.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/wild-beyond-the-witchlight/race-harengon.xml" />
 		</update>
 	</info>
 	<element name="Harengon" type="Race" source="The Wild Beyond The Witchlight" id="ID_WOTC_WBW_RACE_HARENGON">
@@ -88,3 +88,4 @@
 	</element>
 
 </elements>
+

@@ -1,13 +1,13 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Vehicles</name>
 		<update version="0.0.5">
-			<file name="items-vehicle.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/core/dungeon-masters-guide/items/items-vehicle.xml" /> <!-- file name is explained in the DMG.index file -->
+			<file name="items-vehicle.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/core/dungeon-masters-guide/items/items-vehicle.xml" /> <!-- file name is explained in the DMG.index file -->
 		</update>
 	</info>
 	
-	<element name="Airship" type="Item" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_ITEM_AIRSHIP">
+	<element name="Airship" type="Item" source="Dungeon Masterâ€™s Guide" id="ID_WOTC_DMG_ITEM_AIRSHIP">
 		<supports>Airborne</supports>
 		<description>
 			<ul class="unstyled">
@@ -17,7 +17,7 @@
 				<li><strong>Cargo (tons).</strong> 1</li>
 				<li><strong>AC.</strong> 13</li>
 				<li><strong>HP.</strong> 300</li>
-				<li><strong>Damage Threshold.</strong> —</li>
+				<li><strong>Damage Threshold.</strong> â€”</li>
 			</ul>
 		</description>
 		<setters>
@@ -28,12 +28,12 @@
 		</setters>
 	</element> 
 
-	<element name="Galley" type="Item" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_ITEM_GALLEY">
+	<element name="Galley" type="Item" source="Dungeon Masterâ€™s Guide" id="ID_WOTC_DMG_ITEM_GALLEY">
 		<description>
 			<ul class="unstyled">
 				<li><strong>Speed.</strong> 4 mph</li>
 				<li><strong>Crew.</strong> 80</li>
-				<li><strong>Passengers.</strong> —</li>
+				<li><strong>Passengers.</strong> â€”</li>
 				<li><strong>Cargo (tons).</strong> 150</li>
 				<li><strong>AC.</strong> 15</li>
 				<li><strong>HP.</strong> 500</li>
@@ -48,7 +48,7 @@
 		</setters>
 	</element>
 
-	<element name="Keelboat" type="Item" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_ITEM_KEELBOAT">
+	<element name="Keelboat" type="Item" source="Dungeon Masterâ€™s Guide" id="ID_WOTC_DMG_ITEM_KEELBOAT">
 		<description>
 			<ul class="unstyled">
 				<li><strong>Speed.</strong> 1 mph</li>
@@ -68,7 +68,7 @@
 		</setters>
 	</element>
 
-	<element name="Longship" type="Item" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_ITEM_LONGSHIP">
+	<element name="Longship" type="Item" source="Dungeon Masterâ€™s Guide" id="ID_WOTC_DMG_ITEM_LONGSHIP">
 		<description>
 			<ul class="unstyled">
 				<li><strong>Speed.</strong> 3 mph</li>
@@ -88,16 +88,16 @@
 		</setters>
 	</element>
 
-	<element name="Rowboat" type="Item" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_ITEM_ROWBOAT">
+	<element name="Rowboat" type="Item" source="Dungeon Masterâ€™s Guide" id="ID_WOTC_DMG_ITEM_ROWBOAT">
 		<description>
 			<ul class="unstyled">
-				<li><strong>Speed.</strong> 1½ mph</li>
+				<li><strong>Speed.</strong> 1Â½ mph</li>
 				<li><strong>Crew.</strong> 1</li>
 				<li><strong>Passengers.</strong> 3</li>
-				<li><strong>Cargo (tons).</strong> —</li>
+				<li><strong>Cargo (tons).</strong> â€”</li>
 				<li><strong>AC.</strong> 11</li>
 				<li><strong>HP.</strong> 50</li>
-				<li><strong>Damage Threshold.</strong> —</li>
+				<li><strong>Damage Threshold.</strong> â€”</li>
 			</ul>
 		</description>
 		<setters>
@@ -108,7 +108,7 @@
 		</setters>
 	</element>
 
-	<element name="Sailing Ship" type="Item" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_ITEM_SAILING_SHIP">
+	<element name="Sailing Ship" type="Item" source="Dungeon Masterâ€™s Guide" id="ID_WOTC_DMG_ITEM_SAILING_SHIP">
 		<description>
 			<ul class="unstyled">
 				<li><strong>Speed.</strong> 2 mph</li>
@@ -128,10 +128,10 @@
 		</setters>
 	</element>
 
-	<element name="Warship" type="Item" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_ITEM_WARSHIP">
+	<element name="Warship" type="Item" source="Dungeon Masterâ€™s Guide" id="ID_WOTC_DMG_ITEM_WARSHIP">
 		<description>
 			<ul class="unstyled">
-				<li><strong>Speed.</strong> 2½ mph</li>
+				<li><strong>Speed.</strong> 2Â½ mph</li>
 				<li><strong>Crew.</strong> 60</li>
 				<li><strong>Passengers.</strong> 60</li>
 				<li><strong>Cargo (tons).</strong> 200</li>
@@ -151,3 +151,4 @@
 	<!-- p119 -->
 
 </elements>
+

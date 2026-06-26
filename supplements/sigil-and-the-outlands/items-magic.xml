@@ -1,9 +1,9 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Magic Items from Sigil and the Outlands</name>
 		<update version="0.0.1">
-			<file name="items-magic.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/sigil-and-the-outlands/items-magic.xml" />
+			<file name="items-magic.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/sigil-and-the-outlands/items-magic.xml" />
 		</update>
 	</info>
 
@@ -53,3 +53,4 @@
 		</setters>
 	</element>
 </elements>
+

@@ -1,15 +1,15 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Wayfarer</name>
-		<description>Wayfarer background from the Player’s Handbook 2024.</description>
+		<description>Wayfarer background from the Playerâ€™s Handbook 2024.</description>
 		<author url="https://dndstore.wizards.com/us/en/product/1001494/2024-player-s-handbook-digital-plus-physical-bundle">Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="background-wayfarer.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/core/players-handbook-2024/backgrounds/background-wayfarer.xml" />
+			<file name="background-wayfarer.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/core/players-handbook-2024/backgrounds/background-wayfarer.xml" />
 		</update>
 	</info>
 
-	<element name="Wayfarer" type="Background" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_BACKGROUND_WAYFARER">
+	<element name="Wayfarer" type="Background" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_BACKGROUND_WAYFARER">
 		<description>
 			<ul class="unstyled" style="text-indent:-1em; margin-left:1em; margin-bottom:5px">
 				<li><strong>Ability Scores:</strong> Dexterity, Wisdom, Charisma</li>
@@ -36,3 +36,4 @@
 		</rules>
 	</element>
 </elements>
+

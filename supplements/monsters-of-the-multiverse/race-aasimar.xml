@@ -1,9 +1,9 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Aasimar from Monsters of the Multiverse</name>
 		<update version="0.0.2">
-			<file name="race-aasimar.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/monsters-of-the-multiverse/race-aasimar.xml" />
+			<file name="race-aasimar.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/monsters-of-the-multiverse/race-aasimar.xml" />
 		</update>
 	</info>
 
@@ -30,9 +30,9 @@
 			<p class="indent"><strong><em>Speed.</em></strong> Your walking speed is 30 feet.</p>
 			<p class="indent"><strong><em>Celestial Resistance.</em></strong> You have resistance to necrotic damage and radiant damage.</p>
 			<p class="indent"><strong><em>Darkvision.</em></strong> You can see in dim light within 60 feet of you as if it were bright light and in darkness as if it were dim light. You discern colors in that darkness only as shades of gray.</p>
-			<p class="indent"><strong><em>Healing Hands.</em></strong> As an action, you can touch a creature and roll a number of d4s equal to your proficiency bonus. The creature regains a number of hit points equal to the total rolled. Once you use this trait, you can’t use it again until you finish a long rest.</p>
+			<p class="indent"><strong><em>Healing Hands.</em></strong> As an action, you can touch a creature and roll a number of d4s equal to your proficiency bonus. The creature regains a number of hit points equal to the total rolled. Once you use this trait, you canâ€™t use it again until you finish a long rest.</p>
 			<p class="indent"><strong><em>Light Bearer.</em></strong> You know the <i>light</i> cantrip. Charisma is your spellcasting ability for it.</p>
-			<p class="indent"><strong><em>Celestial Revelation.</em></strong> When you reach 3rd level, choose one of the revelation options below. Thereafter, you can use a bonus action to unleash the celestial energy within yourself, gaining the benefits of that revelation. Your transformation lasts for 1 minute or until you end it as a bonus action. Once you transform using your revelation below, you can’t use it again until you finish a long rest:</p>
+			<p class="indent"><strong><em>Celestial Revelation.</em></strong> When you reach 3rd level, choose one of the revelation options below. Thereafter, you can use a bonus action to unleash the celestial energy within yourself, gaining the benefits of that revelation. Your transformation lasts for 1 minute or until you end it as a bonus action. Once you transform using your revelation below, you canâ€™t use it again until you finish a long rest:</p>
 			<ul class="unstyled">
 				<li style="margin-left:1em;text-indent:-1em;"><strong>Necrotic Shroud.</strong> Your eyes briefly become pools of darkness, and ghostly, flightless wings sprout from your back temporarily. Creatures other than your allies within 10 feet of you that can see you must succeed on a Charisma saving throw (DC 8 + your proficiency bonus + your Charisma modifier) or become frightened of you until the end of your next turn. Until the transformation ends, once on each of your turns, you can deal extra necrotic damage to one target when you deal damage to it with an attack or a spell. The extra damage equals your proficiency bonus.</li>
 				<li style="margin-left:1em;text-indent:-1em;"><strong>Radiant Consumption.</strong> Searing light temporarily radiates from your eyes and mouth. For the duration, you shed bright light in a 10-foot radius and dim light for an additional 10 feet, and at the end of each of your turns, each creature within 10 feet of you takes radiant damage equal to your proficiency bonus. Until the transformation ends, once on each of your turns, you can deal extra radiant damage to one target when you deal damage to it with an attack or a spell. The extra damage equals your proficiency bonus.</li>
@@ -71,7 +71,7 @@
 
 	<element name="Healing Hands" type="Racial Trait" source="Monsters of the Multiverse" id="ID_WOTC_MOTM_RACIAL_TRAIT_AASIMAR_HEALING_HANDS">
 		<description>
-			<p>As an action, you can touch a creature and roll a number of d4s equal to your proficiency bonus. The creature regains a number of hit points equal to the total rolled. Once you use this trait, you can’t use it again until you finish a long rest.</p>
+			<p>As an action, you can touch a creature and roll a number of d4s equal to your proficiency bonus. The creature regains a number of hit points equal to the total rolled. Once you use this trait, you canâ€™t use it again until you finish a long rest.</p>
 		</description>
 		<sheet action="Action" usage="1/Long Rest">
 			<description>You can touch a creature and roll {{proficiency}}d4s. The creature regains a number of hit points equal to the total rolled.</description>
@@ -92,7 +92,7 @@
 
 	<element name="Celestial Revelation" type="Racial Trait" source="Monsters of the Multiverse" id="ID_WOTC_MOTM_RACIAL_TRAIT_AASIMAR_CELESTIAL_REVELATION">
 		<description>
-			<p>When you reach 3rd level, choose one of the revelation options below. Thereafter, you can use a bonus action to unleash the celestial energy within yourself, gaining the benefits of that revelation. Your transformation lasts for 1 minute or until you end it as a bonus action. Once you transform using your revelation below, you can’t use it again until you finish a long rest:</p>
+			<p>When you reach 3rd level, choose one of the revelation options below. Thereafter, you can use a bonus action to unleash the celestial energy within yourself, gaining the benefits of that revelation. Your transformation lasts for 1 minute or until you end it as a bonus action. Once you transform using your revelation below, you canâ€™t use it again until you finish a long rest:</p>
 		</description>
 		<sheet />
 		<rules>
@@ -141,3 +141,4 @@
 		</sheet>
 	</element>
 </elements>
+

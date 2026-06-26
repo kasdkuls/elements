@@ -1,15 +1,15 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Wands</name>
-		<description>Wands from the Dungeon Master’s Guide 2024</description>
+		<description>Wands from the Dungeon Masterâ€™s Guide 2024</description>
 		<author url="https://marketplace.dndbeyond.com/core-rules/3710000?pid=DB3710000">Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="items-wands.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/core/dungeon-masters-guide-2024/items/items-wands.xml" />
+			<file name="items-wands.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/core/dungeon-masters-guide-2024/items/items-wands.xml" />
 		</update>
 	</info>
 	
-	<element name="Wand of the War Mage +1" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_WAND_OF_THE_WAR_MAGE_1">
+	<element name="Wand of the War Mage +1" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_WAND_OF_THE_WAR_MAGE_1">
 		<description>
 			<p>While holding this wand, you gain a +1 bonus to spell attack rolls. In addition, you ignore Half Cover when making a spell attack roll.</p>
 		</description>
@@ -27,7 +27,7 @@
 			<stat name="spellcasting:attack" value="1" />
 		</rules>
 	</element>
-	<element name="Wand of the War Mage +2" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_WAND_OF_THE_WAR_MAGE_2">
+	<element name="Wand of the War Mage +2" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_WAND_OF_THE_WAR_MAGE_2">
 		<description>
 			<p>While holding this wand, you gain a +2 bonus to spell attack rolls. In addition, you ignore Half Cover when making a spell attack roll.</p>
 		</description>
@@ -45,7 +45,7 @@
 			<stat name="spellcasting:attack" value="2" />
 		</rules>
 	</element>
-	<element name="Wand of the War Mage +3" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_WAND_OF_THE_WAR_MAGE_3">
+	<element name="Wand of the War Mage +3" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_WAND_OF_THE_WAR_MAGE_3">
 		<description>
 			<p>While holding this wand, you gain a +3 bonus to spell attack rolls. In addition, you ignore Half Cover when making a spell attack roll.</p>
 		</description>
@@ -63,7 +63,7 @@
 			<stat name="spellcasting:attack" value="3" />
 		</rules>
 	</element>
-	<element name="Wand of Binding" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_WAND_OF_BINDING">
+	<element name="Wand of Binding" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_WAND_OF_BINDING">
 		<description>
 			<p>This wand has 7 charges.</p>
 			<p><b><i>Spells.</i></b> While holding the wand, you can cast one of the spells (save DC 17) on the following table from it. The table indicates how many charges you must expend to cast the spell.</p>
@@ -93,7 +93,7 @@
 			<set name="charges">7</set>
 		</setters>
 	</element>
-	<element name="Wand of Conducting" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_WAND_OF_CONDUCTING">
+	<element name="Wand of Conducting" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_WAND_OF_CONDUCTING">
 		<description>
 			<p>This wand has 3 charges. While holding it, you can take a Magic action to expend 1 charge and create orchestral music by waving it around. The music can be heard out to 120 feet and ends when you stop waving the wand.</p>
 		</description>
@@ -107,7 +107,7 @@
 			<set name="charges">3</set>
 		</setters>
 	</element>
-	<element name="Wand of Enemy Detection" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_WAND_OF_ENEMY_DETECTION">
+	<element name="Wand of Enemy Detection" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_WAND_OF_ENEMY_DETECTION">
 		<description>
 			<p>This wand has 7 charges. While holding it, you can take a Magic action to expend 1 charge. For 1 minute, you know the direction of the nearest creature Hostile to you within 60 feet, but not its distance from you. The wand can sense the presence of Hostile creatures that are Invisible, ethereal, disguised, or hidden, as well as those in plain sight. The effect ends if you stop holding the wand.</p>
 		</description>
@@ -121,7 +121,7 @@
 			<set name="charges">7</set>
 		</setters>
 	</element>
-	<element name="Wand of Fear" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_WAND_OF_FEAR">
+	<element name="Wand of Fear" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_WAND_OF_FEAR">
 		<description>
 			<p>This wand has 7 charges.</p>
 			<p><b><i>Spells.</i></b> While holding the wand, you can cast one of the spells (save DC 15) on the following table from it. The table indicates how many charges you must expend to cast the spell.</p>
@@ -150,7 +150,7 @@
 			<set name="charges">7</set>
 		</setters>
 	</element>
-	<element name="Wand of Fireballs" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_WAND_OF_FIREBALLS">
+	<element name="Wand of Fireballs" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_WAND_OF_FIREBALLS">
 		<description>
 			<p>This wand has 7 charges. While holding it, you can expend no more than 3 charges to cast <i>Fireball</i> (save DC 15) from it. For 1 charge, you cast the level 3 version of the spell. You can increase the spell's level by 1 for each additional charge you expend.</p>
 			<p class="indent"><b><i>Regaining Charges.</i></b> The wand regains 1d6 + 1 expended charges daily at dawn. If you expend the wand's last charge, roll 1d20. On a 1, the wand crumbles into ashes and is destroyed.</p>
@@ -169,7 +169,7 @@
 			<set name="charges">7</set>
 		</setters>
 	</element>
-	<element name="Wand of Lightning Bolts" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_WAND_OF_LIGHTNING_BOLTS">
+	<element name="Wand of Lightning Bolts" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_WAND_OF_LIGHTNING_BOLTS">
 		<description>
 			<p>This wand has 7 charges. While holding it, you can expend no more than 3 charges to cast <i>Lightning Bolt</i> (save DC 15) from it. For 1 charge, you cast the level 3 version of the spell. You can increase the spell's level by 1 for each additional charge you expend.</p>
 			<p class="indent"><b><i>Regaining Charges.</i></b> The wand regains 1d6 + 1 expended charges daily at dawn. If you expend the wand's last charge, roll 1d20. On a 1, the wand crumbles into ashes and is destroyed.</p>
@@ -188,7 +188,7 @@
 			<set name="charges">7</set>
 		</setters>
 	</element>
-	<element name="Wand of Magic Detection" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_WAND_OF_MAGIC_DETECTION">
+	<element name="Wand of Magic Detection" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_WAND_OF_MAGIC_DETECTION">
 		<description>
 			<p>This wand has 3 charges. While holding it, you can expend 1 charge to cast <i>Detect Magic</i> from it. The wand regains 1d3 expended charges daily at dawn.</p>
 			<div class="reference">
@@ -205,7 +205,7 @@
 			<set name="charges">3</set>
 		</setters>
 	</element>
-	<element name="Wand of Magic Missiles" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_WAND_OF_MAGIC_MISSILES">
+	<element name="Wand of Magic Missiles" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_WAND_OF_MAGIC_MISSILES">
 		<description>
 			<p>This wand has 7 charges. While holding it, you can expend no more than 3 charges to cast <i>Magic Missile</i> from it. For 1 charge, you cast the level 1 version of the spell. You can increase the spell's level by 1 for each additional charge you expend.</p>
 			<p class="indent"><b><i>Regaining Charges.</i></b> The wand regains 1d6 + 1 expended charges daily at dawn. If you expend the wand's last charge, roll 1d20. On a 1, the wand crumbles into ashes and is destroyed.</p>
@@ -223,7 +223,7 @@
 			<set name="charges">7</set>
 		</setters>
 	</element>
-	<element name="Wand of Orcus" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_WAND_OF_ORCUS">
+	<element name="Wand of Orcus" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_WAND_OF_ORCUS">
 		<description>
 			<p>Crafted and wielded by Orcus, this ghastly wand slips from the demon lord's grasp from time to time. When it does, it magically appears wherever the demon lord senses an opportunity to achieve some fell goal.</p>
 			<p class="indent">The wand is topped with a skull that once belonged to a human hero slain by Orcus. The wand can magically change in size to better conform to the grip of its user. All Holy Water within 10 feet of the wand is destroyed.</p>
@@ -257,7 +257,7 @@
 			<p class="indent">The wand communicates telepathically with its wielder and speaks Abyssal and Common.</p>
 			<p><b><i>Personality.</i></b> The wand's purpose is to help satisfy Orcus's desire to slay everything in the multiverse. The wand is cruel, nihilistic, and bereft of humor.</p>
 			<p class="indent">To further Orcus's goals, the wand feigns devotion to its current user and makes grandiose promises that it has no intention of fulfilling, such as vowing to help its user overthrow Orcus.</p>
-			<p><b><i>Destroying the Wand.</i></b> Destroying the <i>Wand of Orcus</i> requires that it be taken to the Positive Energy Plane by the ancient hero whose skull surmounts it. For this to happen, the long-lost hero must first be restored to life—no easy task, given the fact that Orcus has imprisoned the hero's soul and keeps it hidden and well guarded.</p> 
+			<p><b><i>Destroying the Wand.</i></b> Destroying the <i>Wand of Orcus</i> requires that it be taken to the Positive Energy Plane by the ancient hero whose skull surmounts it. For this to happen, the long-lost hero must first be restored to lifeâ€”no easy task, given the fact that Orcus has imprisoned the hero's soul and keeps it hidden and well guarded.</p> 
 			<p class="indent">Bathing the wand in positive energy (such as that which permeates the Positive Plane) causes it to crack and explode, but unless the above conditions are met, the wand instantly re-forms on Orcus's layer of the Abyss.</p>
 			<div class="reference">
 				<div element="ID_WOTC_DMG_ARTIFACT_TABLE" />
@@ -297,7 +297,7 @@
 			<stat name="ac:misc" value="3" alt="Wand of Orcus"/>
 		</rules>
 	</element>
-	<element name="Wand of Paralysis" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_WAND_OF_PARALYSIS">
+	<element name="Wand of Paralysis" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_WAND_OF_PARALYSIS">
 		<description>
 			<p>This wand has 7 charges. While holding it, you can take a Magic action to expend 1 charge to cause a thin blue ray to streak from the tip toward a creature you can see within 60 feet of yourself. The target must succeed on a DC 15 Constitution saving throw or have the Paralyzed condition for 1 minute. At the end of each of the target's turns, it repeats the save, ending the effect on itself on a success.</p>
 			<p class="indent"><b><i>Regaining Charges.</i></b> The wand regains 1d6 + 1 expended charges daily at dawn. If you expend the wand's last charge, roll 1d20. On a 1, the wand crumbles into ashes and is destroyed.</p>
@@ -313,7 +313,7 @@
 			<set name="charges">7</set>
 		</setters>
 	</element>
-	<element name="Wand of Polymorph" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_WAND_OF_POLYMORPH">
+	<element name="Wand of Polymorph" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_WAND_OF_POLYMORPH">
 		<description>
 			<p>This wand has 7 charges. While holding it, you can expend 1 charge to cast <i>Polymorph</i> (save DC 15) from it.</p>
 			<p class="indent"><b><i>Regaining Charges.</i></b> The wand regains 1d6 + 1 expended charges daily at dawn. If you expend the wand's last charge, roll 1d20. On a 1, the wand crumbles into ashes and is destroyed.</p>
@@ -332,7 +332,7 @@
 			<set name="charges">7</set>
 		</setters>
 	</element>
-	<element name="Wand of Pyrotechnics" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_WAND_OF_PYROTECHNICS">
+	<element name="Wand of Pyrotechnics" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_WAND_OF_PYROTECHNICS">
 		<description>
 			<p>This wand has 7 charges. While holding it, you can take a Magic action to expend 1 charge and create a harmless burst of multicolored light at a point you can see up to 120 feet away. The burst of light is accompanied by a crackling noise that can be heard up to 300 feet away. The light is as bright as a torch flame but lasts only a second.</p>
 			<p class="indent"><b><i>Regaining Charges.</i></b> The wand regains 1d6 + 1 expended charges daily at dawn. If you expend the wand's last charge, roll 1d20. On a 1, the wand erupts in a harmless pyrotechnic display and is destroyed.</p>
@@ -347,7 +347,7 @@
 			<set name="charges">7</set>
 		</setters>
 	</element>
-	<element name="Wand of Secrets" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_WAND_OF_SECRETS">
+	<element name="Wand of Secrets" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_WAND_OF_SECRETS">
 		<description>
 			<p>This wand has 3 charges and regains 1d3 expended charges daily at dawn. While holding it, you can take a Magic action to expend 1 charge, and if a secret door or trap is within 60 feet of you, the wand pulses and points at the one nearest to you.</p>
 		</description>
@@ -361,10 +361,10 @@
 			<set name="charges">3</set>
 		</setters>
 	</element>
-	<element name="Wand of Web" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_WAND_OF_WEB">
+	<element name="Wand of Web" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_WAND_OF_WEB">
 		<description>
 			<p>This wand has 7 charges. While holding it, you can expend 1 charge to cast <i>Web</i> (save DC 13) from it.</p>
-			<p class="indent">The wand regains 1d6 + 1 expended charges daily at dawn. If you expend the wand’s last charge, roll a d20. On a 1, the wand crumbles into ashes and is destroyed.</p>
+			<p class="indent">The wand regains 1d6 + 1 expended charges daily at dawn. If you expend the wandâ€™s last charge, roll a d20. On a 1, the wand crumbles into ashes and is destroyed.</p>
 			<p class="indent"><b><i>Regaining Charges.</i></b> The wand regains 1d6 + 1 expended charges daily at dawn. If you expend the wand's last charge, roll 1d20. On a 1, the wand crumbles into ashes and is destroyed.</p>
 			<div class="reference">
 				<div element="ID_WOTC_PHB24_SPELL_WEB" />
@@ -381,7 +381,7 @@
 			<set name="charges">7</set>
 		</setters>
 	</element>
-	<element name="Wand of Wonder" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_WAND_OF_WONDER">
+	<element name="Wand of Wonder" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_WAND_OF_WONDER">
 		<description>
 			<p>This wand has 7 charges. While holding it, you can take a Magic action to expend 1 charge while choosing a point within 120 feet of yourself. That location becomes the point of origin of a spell or other magical effect determined by rolling on the Wand of Wonder Effects table. Spells cast from the wand have a save DC of 15. If a spell's maximum range is normally less than 120 feet, it becomes 120 feet when cast from the wand. If an effect has multiple possible subjects, the DM determines randomly which among them are affected.</p>
 			<p class="indent"><b><i>Regaining Charges.</i></b> The wand regains 1d6 + 1 expended charges daily at dawn. If you expend the wand's last charge, roll 1d20. On a 1, the wand crumbles into dust and is destroyed.</p>
@@ -406,7 +406,7 @@
 				<tr><td>73-77</td><td>Leaves grow from the creature nearest to the chosen point of origin. Unless they are picked off, the leaves turn brown and fall off after 24 hours.</td></tr>
 				<tr><td>78-82</td><td>Nothing happens at the chosen point of origin. Instead, a burst of colorful, shimmering light extends from you in a 30-foot Emanation. Each creature in the area must succeed on a DC 15 Constitution saving throw or have the Blinded condition for 1 minute. A creature repeats the save at the end of each of its turns, ending the effect on itself on a success.</td></tr>
 				<tr><td>83-87</td><td>Nothing happens at the chosen point of origin. Instead, you cast <i>Invisibility</i> on yourself.</td></tr>
-				<tr><td>88-92</td><td>Nothing happens at the chosen point of origin. Instead, a stream of 1d4 × 10 gems, each worth 1 GP, shoots from the wand's tip in a Line 30 feet long and 5 feet wide toward the chosen point of origin. Each gem deals 1 Bludgeoning damage, and the total damage of the gems is divided equally among all creatures in the Line.</td></tr>
+				<tr><td>88-92</td><td>Nothing happens at the chosen point of origin. Instead, a stream of 1d4 Ã— 10 gems, each worth 1 GP, shoots from the wand's tip in a Line 30 feet long and 5 feet wide toward the chosen point of origin. Each gem deals 1 Bludgeoning damage, and the total damage of the gems is divided equally among all creatures in the Line.</td></tr>
 				<tr><td>93-97</td><td>You cast <i>Polymorph</i>, targeting the creature closest to the chosen point of origin. Roll 1d4 to determine the target's new form. On a 1, the new form is a Black Bear; on a 2, the new form is a Giant Wasp; on a 3-4, the new form is a Frog.</td></tr>
 				<tr><td>98-00</td><td>The creature closest to the chosen point of origin makes a DC 15 Constitution saving throw. On a failed save, the creature has the Restrained condition and begins to turn to stone. While Restrained in this way, the creature repeats the save at the end of its next turn. On a successful save, the effect ends. On a failed save, the creature has the Petrified condition instead of the Restrained condition. The petrification lasts until the creature is freed by the <i>Greater Restoration</i> spell or similar magic.</td></tr>
 				</tbody>

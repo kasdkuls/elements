@@ -1,14 +1,14 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Weapons</name>
 		<update version="0.0.5">
-			<file name="items-weapons.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/core/players-handbook/items/items-weapons.xml" />
+			<file name="items-weapons.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/core/players-handbook/items/items-weapons.xml" />
 		</update>
 	</info>
 	
 	<!-- simple -->
-	<element name="Club" type="Weapon" source="Player’s Handbook" id="ID_WOTC_PHB_WEAPON_CLUB">
+	<element name="Club" type="Weapon" source="Playerâ€™s Handbook" id="ID_WOTC_PHB_WEAPON_CLUB">
 		<supports>ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_MELEE, ID_INTERNAL_DAMAGE_TYPE_BLUDGEONING, ID_INTERNAL_WEAPON_PROPERTY_LIGHT, ID_INTERNAL_WEAPON_GROUP_CLUBS</supports>
 		<description>
 			<p></p>
@@ -22,7 +22,7 @@
 			<set name="proficiency">ID_PROFICIENCY_WEAPON_PROFICIENCY_CLUB</set>
 		</setters>
 	</element>
-	<element name="Dagger" type="Weapon" source="Player’s Handbook" id="ID_WOTC_PHB_WEAPON_DAGGER">
+	<element name="Dagger" type="Weapon" source="Playerâ€™s Handbook" id="ID_WOTC_PHB_WEAPON_DAGGER">
 		<supports>ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_MELEE, ID_INTERNAL_DAMAGE_TYPE_PIERCING, ID_INTERNAL_WEAPON_PROPERTY_FINESSE, ID_INTERNAL_WEAPON_PROPERTY_LIGHT, ID_INTERNAL_WEAPON_PROPERTY_THROWN</supports>
 		<description>
 			<p></p>
@@ -37,7 +37,7 @@
 			<set name="proficiency">ID_PROFICIENCY_WEAPON_PROFICIENCY_DAGGER</set>
 		</setters>
 	</element>
-	<element name="Greatclub" type="Weapon" source="Player’s Handbook" id="ID_WOTC_PHB_WEAPON_GREATCLUB">
+	<element name="Greatclub" type="Weapon" source="Playerâ€™s Handbook" id="ID_WOTC_PHB_WEAPON_GREATCLUB">
 		<supports>ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_MELEE, ID_INTERNAL_DAMAGE_TYPE_BLUDGEONING, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_INTERNAL_WEAPON_GROUP_CLUBS</supports>
 		<description>
 			<p></p>
@@ -51,7 +51,7 @@
 			<set name="proficiency">ID_PROFICIENCY_WEAPON_PROFICIENCY_GREATCLUB</set>
 		</setters>
 	</element>
-	<element name="Handaxe" type="Weapon" source="Player’s Handbook" id="ID_WOTC_PHB_WEAPON_HANDAXE">
+	<element name="Handaxe" type="Weapon" source="Playerâ€™s Handbook" id="ID_WOTC_PHB_WEAPON_HANDAXE">
 		<supports>ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_MELEE, ID_INTERNAL_DAMAGE_TYPE_SLASHING, ID_INTERNAL_WEAPON_PROPERTY_LIGHT, ID_INTERNAL_WEAPON_PROPERTY_THROWN, ID_INTERNAL_WEAPON_GROUP_AXES</supports>
 		<description>
 			<p></p>
@@ -66,7 +66,7 @@
 			<set name="proficiency">ID_PROFICIENCY_WEAPON_PROFICIENCY_HANDAXE</set>
 		</setters>
 	</element>
-	<element name="Javelin" type="Weapon" source="Player’s Handbook" id="ID_WOTC_PHB_WEAPON_JAVELIN">
+	<element name="Javelin" type="Weapon" source="Playerâ€™s Handbook" id="ID_WOTC_PHB_WEAPON_JAVELIN">
 		<supports>ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_MELEE, ID_INTERNAL_DAMAGE_TYPE_PIERCING, ID_INTERNAL_WEAPON_PROPERTY_THROWN</supports>
 		<description>
 			<p></p>
@@ -81,7 +81,7 @@
 			<set name="proficiency">ID_PROFICIENCY_WEAPON_PROFICIENCY_JAVELIN</set>
 		</setters>
 	</element>
-	<element name="Light Hammer" type="Weapon" source="Player’s Handbook" id="ID_WOTC_PHB_WEAPON_LIGHTHAMMER">
+	<element name="Light Hammer" type="Weapon" source="Playerâ€™s Handbook" id="ID_WOTC_PHB_WEAPON_LIGHTHAMMER">
 		<supports>ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_MELEE, ID_INTERNAL_DAMAGE_TYPE_BLUDGEONING, ID_INTERNAL_WEAPON_PROPERTY_LIGHT, ID_INTERNAL_WEAPON_PROPERTY_THROWN, ID_INTERNAL_WEAPON_GROUP_HAMMERS</supports>
 		<description>
 			<p></p>
@@ -96,7 +96,7 @@
 			<set name="proficiency">ID_PROFICIENCY_WEAPON_PROFICIENCY_LIGHT_HAMMER</set>
 		</setters>
 	</element>
-	<element name="Mace" type="Weapon" source="Player’s Handbook" id="ID_WOTC_PHB_WEAPON_MACE">
+	<element name="Mace" type="Weapon" source="Playerâ€™s Handbook" id="ID_WOTC_PHB_WEAPON_MACE">
 		<supports>ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_MELEE, ID_INTERNAL_DAMAGE_TYPE_BLUDGEONING, ID_INTERNAL_WEAPON_GROUP_MACES</supports>
 		<description>
 			<p></p>
@@ -110,7 +110,7 @@
 			<set name="proficiency">ID_PROFICIENCY_WEAPON_PROFICIENCY_MACE</set>
 		</setters>
 	</element>
-	<element name="Quarterstaff" type="Weapon" source="Player’s Handbook" id="ID_WOTC_PHB_WEAPON_QUARTERSTAFF">
+	<element name="Quarterstaff" type="Weapon" source="Playerâ€™s Handbook" id="ID_WOTC_PHB_WEAPON_QUARTERSTAFF">
 		<supports>ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_MELEE, ID_INTERNAL_DAMAGE_TYPE_BLUDGEONING, ID_INTERNAL_WEAPON_PROPERTY_VERSATILE, ID_INTERNAL_WEAPON_GROUP_POLEARMS</supports>
 		<description>
 			<p></p>
@@ -125,7 +125,7 @@
 			<set name="proficiency">ID_PROFICIENCY_WEAPON_PROFICIENCY_QUARTERSTAFF</set>
 		</setters>
 	</element>
-	<element name="Sickle" type="Weapon" source="Player’s Handbook" id="ID_WOTC_PHB_WEAPON_SICKLE">
+	<element name="Sickle" type="Weapon" source="Playerâ€™s Handbook" id="ID_WOTC_PHB_WEAPON_SICKLE">
 		<supports>ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_MELEE, ID_INTERNAL_DAMAGE_TYPE_SLASHING, ID_INTERNAL_WEAPON_PROPERTY_LIGHT</supports>
 		<description>
 			<p></p>
@@ -139,7 +139,7 @@
 			<set name="proficiency">ID_PROFICIENCY_WEAPON_PROFICIENCY_SICKLE</set>
 		</setters>
 	</element>
-	<element name="Spear" type="Weapon" source="Player’s Handbook" id="ID_WOTC_PHB_WEAPON_SPEAR">
+	<element name="Spear" type="Weapon" source="Playerâ€™s Handbook" id="ID_WOTC_PHB_WEAPON_SPEAR">
 		<supports>ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_MELEE, ID_INTERNAL_DAMAGE_TYPE_PIERCING, ID_INTERNAL_WEAPON_PROPERTY_THROWN, ID_INTERNAL_WEAPON_PROPERTY_VERSATILE, ID_INTERNAL_WEAPON_GROUP_SPEARS, ID_INTERNAL_WEAPON_GROUP_POLEARMS</supports>
 		<description>
 			<p></p>
@@ -155,7 +155,7 @@
 			<set name="proficiency">ID_PROFICIENCY_WEAPON_PROFICIENCY_SPEAR</set>
 		</setters>
 	</element>
-	<element name="Light Crossbow" type="Weapon" source="Player’s Handbook" id="ID_WOTC_PHB_WEAPON_CROSSBOW_LIGHT">
+	<element name="Light Crossbow" type="Weapon" source="Playerâ€™s Handbook" id="ID_WOTC_PHB_WEAPON_CROSSBOW_LIGHT">
 		<supports>ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_RANGED, ID_INTERNAL_DAMAGE_TYPE_PIERCING, ID_INTERNAL_WEAPON_PROPERTY_AMMUNITION, ID_INTERNAL_WEAPON_PROPERTY_LOADING, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_INTERNAL_WEAPON_GROUP_CROSSBOWS</supports>
 		<description>
 			<p></p>
@@ -170,7 +170,7 @@
 			<set name="proficiency">ID_PROFICIENCY_WEAPON_PROFICIENCY_CROSSBOW_LIGHT</set>
 		</setters>
 	</element>
-	<element name="Dart" type="Weapon" source="Player’s Handbook" id="ID_WOTC_PHB_WEAPON_DART">
+	<element name="Dart" type="Weapon" source="Playerâ€™s Handbook" id="ID_WOTC_PHB_WEAPON_DART">
 		<supports>ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_RANGED, ID_INTERNAL_DAMAGE_TYPE_PIERCING, ID_INTERNAL_WEAPON_PROPERTY_FINESSE, ID_INTERNAL_WEAPON_PROPERTY_THROWN</supports>
 		<description>
 			<p></p>
@@ -185,7 +185,7 @@
 			<set name="proficiency">ID_PROFICIENCY_WEAPON_PROFICIENCY_DART</set>
 		</setters>
 	</element>
-	<element name="Shortbow" type="Weapon" source="Player’s Handbook" id="ID_WOTC_PHB_WEAPON_SHORTBOW">
+	<element name="Shortbow" type="Weapon" source="Playerâ€™s Handbook" id="ID_WOTC_PHB_WEAPON_SHORTBOW">
 		<supports>ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_RANGED, ID_INTERNAL_DAMAGE_TYPE_PIERCING, ID_INTERNAL_WEAPON_PROPERTY_AMMUNITION, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_INTERNAL_WEAPON_GROUP_BOWS</supports>
 		<description>
 			<p></p>
@@ -200,7 +200,7 @@
 			<set name="proficiency">ID_PROFICIENCY_WEAPON_PROFICIENCY_SHORTBOW</set>
 		</setters>
 	</element>
-	<element name="Sling" type="Weapon" source="Player’s Handbook" id="ID_WOTC_PHB_WEAPON_SLING">
+	<element name="Sling" type="Weapon" source="Playerâ€™s Handbook" id="ID_WOTC_PHB_WEAPON_SLING">
 		<supports>ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_RANGED, ID_INTERNAL_DAMAGE_TYPE_BLUDGEONING, ID_INTERNAL_WEAPON_PROPERTY_AMMUNITION</supports>
 		<description>
 			<p></p>
@@ -208,7 +208,7 @@
 		<setters>
 			<set name="category">Weapons</set>
 			<set name="cost" currency="sp">1</set>
-			<set name="weight" lb="0">—</set>
+			<set name="weight" lb="0">â€”</set>
 			<set name="slot">onehand</set>
 			<set name="range">30/120</set>
 			<set name="damage" type="bludgeoning">1d4</set>
@@ -217,7 +217,7 @@
 	</element>
 
 	<!-- martial -->
-	<element name="Battleaxe" type="Weapon" source="Player’s Handbook" id="ID_WOTC_PHB_WEAPON_BATTLEAXE">
+	<element name="Battleaxe" type="Weapon" source="Playerâ€™s Handbook" id="ID_WOTC_PHB_WEAPON_BATTLEAXE">
 		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_SLASHING, ID_INTERNAL_WEAPON_PROPERTY_VERSATILE, ID_INTERNAL_WEAPON_GROUP_AXES</supports>
 		<description>
 			<p></p>
@@ -232,7 +232,7 @@
 			<set name="proficiency">ID_PROFICIENCY_WEAPON_PROFICIENCY_BATTLEAXE</set>
 		</setters>
 	</element>
-	<element name="Flail" type="Weapon" source="Player’s Handbook" id="ID_WOTC_PHB_WEAPON_FLAIL">
+	<element name="Flail" type="Weapon" source="Playerâ€™s Handbook" id="ID_WOTC_PHB_WEAPON_FLAIL">
 		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_BLUDGEONING</supports>
 		<description>
 			<p></p>
@@ -246,7 +246,7 @@
 			<set name="proficiency">ID_PROFICIENCY_WEAPON_PROFICIENCY_FLAIL</set>
 		</setters>
 	</element>
-	<element name="Glaive" type="Weapon" source="Player’s Handbook" id="ID_WOTC_PHB_WEAPON_GLAIVE">
+	<element name="Glaive" type="Weapon" source="Playerâ€™s Handbook" id="ID_WOTC_PHB_WEAPON_GLAIVE">
 		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_SLASHING, ID_INTERNAL_WEAPON_PROPERTY_HEAVY, ID_INTERNAL_WEAPON_PROPERTY_REACH, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_INTERNAL_WEAPON_GROUP_POLEARMS</supports>
 		<description>
 			<p></p>
@@ -261,7 +261,7 @@
 			<set name="proficiency">ID_PROFICIENCY_WEAPON_PROFICIENCY_GLAIVE</set>
 		</setters>
 	</element>
-	<element name="Greataxe" type="Weapon" source="Player’s Handbook" id="ID_WOTC_PHB_WEAPON_GREATAXE">
+	<element name="Greataxe" type="Weapon" source="Playerâ€™s Handbook" id="ID_WOTC_PHB_WEAPON_GREATAXE">
 		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_SLASHING, ID_INTERNAL_WEAPON_PROPERTY_HEAVY, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_INTERNAL_WEAPON_GROUP_AXES</supports>
 		<description>
 			<p></p>
@@ -275,7 +275,7 @@
 			<set name="proficiency">ID_PROFICIENCY_WEAPON_PROFICIENCY_GREATAXE</set>
 		</setters>
 	</element>
-	<element name="Greatsword" type="Weapon" source="Player’s Handbook" id="ID_WOTC_PHB_WEAPON_GREATSWORD">
+	<element name="Greatsword" type="Weapon" source="Playerâ€™s Handbook" id="ID_WOTC_PHB_WEAPON_GREATSWORD">
 		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_SLASHING, ID_INTERNAL_WEAPON_PROPERTY_HEAVY, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_INTERNAL_WEAPON_GROUP_SWORDS</supports>
 		<description>
 			<p></p>
@@ -289,7 +289,7 @@
 			<set name="proficiency">ID_PROFICIENCY_WEAPON_PROFICIENCY_GREATSWORD</set>
 		</setters>
 	</element>
-	<element name="Halberd" type="Weapon" source="Player’s Handbook" id="ID_WOTC_PHB_WEAPON_HALBERD">
+	<element name="Halberd" type="Weapon" source="Playerâ€™s Handbook" id="ID_WOTC_PHB_WEAPON_HALBERD">
 		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_SLASHING, ID_INTERNAL_WEAPON_PROPERTY_HEAVY, ID_INTERNAL_WEAPON_PROPERTY_REACH, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_INTERNAL_WEAPON_GROUP_POLEARMS</supports>
 		<description>
 			<p></p>
@@ -304,7 +304,7 @@
 			<set name="proficiency">ID_PROFICIENCY_WEAPON_PROFICIENCY_HALBERD</set>
 		</setters>
 	</element>
-	<element name="Lance" type="Weapon" source="Player’s Handbook" id="ID_WOTC_PHB_WEAPON_LANCE">
+	<element name="Lance" type="Weapon" source="Playerâ€™s Handbook" id="ID_WOTC_PHB_WEAPON_LANCE">
 		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_PIERCING, ID_INTERNAL_WEAPON_PROPERTY_REACH, ID_INTERNAL_WEAPON_PROPERTY_SPECIAL, ID_INTERNAL_WEAPON_PROPERTY_SPECIAL_LANCE</supports>
 		<description>
 			<p></p>
@@ -321,7 +321,7 @@
 			<set name="proficiency">ID_PROFICIENCY_WEAPON_PROFICIENCY_LANCE</set>
 		</setters>
 	</element>
-	<element name="Longsword" type="Weapon" source="Player’s Handbook" id="ID_WOTC_PHB_WEAPON_LONGSWORD">
+	<element name="Longsword" type="Weapon" source="Playerâ€™s Handbook" id="ID_WOTC_PHB_WEAPON_LONGSWORD">
 		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_SLASHING, ID_INTERNAL_WEAPON_PROPERTY_VERSATILE, ID_INTERNAL_WEAPON_GROUP_SWORDS</supports>
 		<description>
 			<p></p>
@@ -336,7 +336,7 @@
 			<set name="proficiency">ID_PROFICIENCY_WEAPON_PROFICIENCY_LONGSWORD</set>
 		</setters>
 	</element>
-	<element name="Maul" type="Weapon" source="Player’s Handbook" id="ID_WOTC_PHB_WEAPON_MAUL">
+	<element name="Maul" type="Weapon" source="Playerâ€™s Handbook" id="ID_WOTC_PHB_WEAPON_MAUL">
 		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_BLUDGEONING, ID_INTERNAL_WEAPON_PROPERTY_HEAVY, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_INTERNAL_WEAPON_GROUP_MAULS</supports>
 		<description>
 			<p></p>
@@ -350,7 +350,7 @@
 			<set name="proficiency">ID_PROFICIENCY_WEAPON_PROFICIENCY_MAUL</set>
 		</setters>
 	</element>
-	<element name="Morningstar" type="Weapon" source="Player’s Handbook" id="ID_WOTC_PHB_WEAPON_MORNINGSTAR">
+	<element name="Morningstar" type="Weapon" source="Playerâ€™s Handbook" id="ID_WOTC_PHB_WEAPON_MORNINGSTAR">
 		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_PIERCING</supports>
 		<description>
 			<p></p>
@@ -364,7 +364,7 @@
 			<set name="proficiency">ID_PROFICIENCY_WEAPON_PROFICIENCY_MORNINGSTAR</set>
 		</setters>
 	</element>
-	<element name="Pike" type="Weapon" source="Player’s Handbook" id="ID_WOTC_PHB_WEAPON_PIKE">
+	<element name="Pike" type="Weapon" source="Playerâ€™s Handbook" id="ID_WOTC_PHB_WEAPON_PIKE">
 		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_PIERCING, ID_INTERNAL_WEAPON_PROPERTY_HEAVY, ID_INTERNAL_WEAPON_PROPERTY_REACH, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_INTERNAL_WEAPON_GROUP_POLEARMS</supports>
 		<description>
 			<p></p>
@@ -379,7 +379,7 @@
 			<set name="proficiency">ID_PROFICIENCY_WEAPON_PROFICIENCY_PIKE</set>
 		</setters>
 	</element>
-	<element name="Rapier" type="Weapon" source="Player’s Handbook" id="ID_WOTC_PHB_WEAPON_RAPIER">
+	<element name="Rapier" type="Weapon" source="Playerâ€™s Handbook" id="ID_WOTC_PHB_WEAPON_RAPIER">
 		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_PIERCING, ID_INTERNAL_WEAPON_PROPERTY_FINESSE, ID_INTERNAL_WEAPON_GROUP_SWORDS</supports>
 		<description>
 			<p></p>
@@ -393,7 +393,7 @@
 			<set name="proficiency">ID_PROFICIENCY_WEAPON_PROFICIENCY_RAPIER</set>
 		</setters>
 	</element>
-	<element name="Scimitar" type="Weapon" source="Player’s Handbook" id="ID_WOTC_PHB_WEAPON_SCIMITAR">
+	<element name="Scimitar" type="Weapon" source="Playerâ€™s Handbook" id="ID_WOTC_PHB_WEAPON_SCIMITAR">
 		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_SLASHING, ID_INTERNAL_WEAPON_PROPERTY_FINESSE, ID_INTERNAL_WEAPON_PROPERTY_LIGHT, ID_INTERNAL_WEAPON_GROUP_SWORDS</supports>
 		<description>
 			<p></p>
@@ -407,7 +407,7 @@
 			<set name="proficiency">ID_PROFICIENCY_WEAPON_PROFICIENCY_SCIMITAR</set>
 		</setters>
 	</element>
-	<element name="Shortsword" type="Weapon" source="Player’s Handbook" id="ID_WOTC_PHB_WEAPON_SHORTSWORD">
+	<element name="Shortsword" type="Weapon" source="Playerâ€™s Handbook" id="ID_WOTC_PHB_WEAPON_SHORTSWORD">
 		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_PIERCING, ID_INTERNAL_WEAPON_PROPERTY_FINESSE, ID_INTERNAL_WEAPON_PROPERTY_LIGHT, ID_INTERNAL_WEAPON_GROUP_SWORDS</supports>
 		<description>
 			<p></p>
@@ -421,7 +421,7 @@
 			<set name="proficiency">ID_PROFICIENCY_WEAPON_PROFICIENCY_SHORTSWORD</set>
 		</setters>
 	</element>
-	<element name="Trident" type="Weapon" source="Player’s Handbook" id="ID_WOTC_PHB_WEAPON_TRIDENT">
+	<element name="Trident" type="Weapon" source="Playerâ€™s Handbook" id="ID_WOTC_PHB_WEAPON_TRIDENT">
 		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_PIERCING, ID_INTERNAL_WEAPON_PROPERTY_THROWN, ID_INTERNAL_WEAPON_PROPERTY_VERSATILE</supports>
 		<description>
 			<p></p>
@@ -437,7 +437,7 @@
 			<set name="proficiency">ID_PROFICIENCY_WEAPON_PROFICIENCY_TRIDENT</set>
 		</setters>
 	</element>
-	<element name="War Pick" type="Weapon" source="Player’s Handbook" id="ID_WOTC_PHB_WEAPON_WAR_PICK">
+	<element name="War Pick" type="Weapon" source="Playerâ€™s Handbook" id="ID_WOTC_PHB_WEAPON_WAR_PICK">
 		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_PIERCING</supports>
 		<description>
 			<p></p>
@@ -451,7 +451,7 @@
 			<set name="proficiency">ID_PROFICIENCY_WEAPON_PROFICIENCY_WAR_PICK</set>
 		</setters>
 	</element>
-	<element name="Warhammer" type="Weapon" source="Player’s Handbook" id="ID_WOTC_PHB_WEAPON_WARHAMMER">
+	<element name="Warhammer" type="Weapon" source="Playerâ€™s Handbook" id="ID_WOTC_PHB_WEAPON_WARHAMMER">
 		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_BLUDGEONING, ID_INTERNAL_WEAPON_PROPERTY_VERSATILE, ID_INTERNAL_WEAPON_GROUP_HAMMERS</supports>
 		<description>
 			<p></p>
@@ -466,7 +466,7 @@
 			<set name="proficiency">ID_PROFICIENCY_WEAPON_PROFICIENCY_WARHAMMER</set>
 		</setters>
 	</element>
-	<element name="Whip" type="Weapon" source="Player’s Handbook" id="ID_WOTC_PHB_WEAPON_WHIP">
+	<element name="Whip" type="Weapon" source="Playerâ€™s Handbook" id="ID_WOTC_PHB_WEAPON_WHIP">
 		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_SLASHING, ID_INTERNAL_WEAPON_PROPERTY_FINESSE, ID_INTERNAL_WEAPON_PROPERTY_REACH</supports>
 		<description>
 			<p></p>
@@ -481,7 +481,7 @@
 			<set name="proficiency">ID_PROFICIENCY_WEAPON_PROFICIENCY_WHIP</set>
 		</setters>
 	</element>
-	<element name="Blowgun" type="Weapon" source="Player’s Handbook" id="ID_WOTC_PHB_WEAPON_BLOWGUN">
+	<element name="Blowgun" type="Weapon" source="Playerâ€™s Handbook" id="ID_WOTC_PHB_WEAPON_BLOWGUN">
 		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_RANGED, ID_INTERNAL_DAMAGE_TYPE_PIERCING, ID_INTERNAL_WEAPON_PROPERTY_AMMUNITION, ID_INTERNAL_WEAPON_PROPERTY_LOADING</supports>
 		<description>
 			<p></p>
@@ -496,7 +496,7 @@
 			<set name="proficiency">ID_PROFICIENCY_WEAPON_PROFICIENCY_BLOWGUN</set>
 		</setters>
 	</element>
-	<element name="Hand Crossbow" type="Weapon" source="Player’s Handbook" id="ID_WOTC_PHB_WEAPON_CROSSBOW_HAND">
+	<element name="Hand Crossbow" type="Weapon" source="Playerâ€™s Handbook" id="ID_WOTC_PHB_WEAPON_CROSSBOW_HAND">
 		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_RANGED,ID_INTERNAL_DAMAGE_TYPE_PIERCING,ID_INTERNAL_WEAPON_PROPERTY_AMMUNITION,ID_INTERNAL_WEAPON_PROPERTY_LIGHT,ID_INTERNAL_WEAPON_PROPERTY_LOADING, ID_INTERNAL_WEAPON_GROUP_CROSSBOWS</supports>
 		<description>
 			<p></p>
@@ -511,7 +511,7 @@
 			<set name="proficiency">ID_PROFICIENCY_WEAPON_PROFICIENCY_CROSSBOW_HAND</set>
 		</setters>
 	</element>
-	<element name="Heavy Crossbow" type="Weapon" source="Player’s Handbook" id="ID_WOTC_PHB_WEAPON_CROSSBOW_HEAVY">
+	<element name="Heavy Crossbow" type="Weapon" source="Playerâ€™s Handbook" id="ID_WOTC_PHB_WEAPON_CROSSBOW_HEAVY">
 		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_RANGED, ID_INTERNAL_DAMAGE_TYPE_PIERCING, ID_INTERNAL_WEAPON_PROPERTY_AMMUNITION, ID_INTERNAL_WEAPON_PROPERTY_HEAVY, ID_INTERNAL_WEAPON_PROPERTY_LOADING, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_INTERNAL_WEAPON_GROUP_CROSSBOWS</supports>
 		<description>
 			<p></p>
@@ -526,7 +526,7 @@
 			<set name="proficiency">ID_PROFICIENCY_WEAPON_PROFICIENCY_CROSSBOW_HEAVY</set>
 		</setters>
 	</element>
-	<element name="Longbow" type="Weapon" source="Player’s Handbook" id="ID_WOTC_PHB_WEAPON_LONGBOW">
+	<element name="Longbow" type="Weapon" source="Playerâ€™s Handbook" id="ID_WOTC_PHB_WEAPON_LONGBOW">
 		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_RANGED, ID_INTERNAL_DAMAGE_TYPE_PIERCING, ID_INTERNAL_WEAPON_PROPERTY_AMMUNITION, ID_INTERNAL_WEAPON_PROPERTY_HEAVY, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_INTERNAL_WEAPON_GROUP_BOWS</supports>
 		<description>
 			<p></p>
@@ -541,7 +541,7 @@
 			<set name="proficiency">ID_PROFICIENCY_WEAPON_PROFICIENCY_LONGBOW</set>
 		</setters>
 	</element>
-	<element name="Net" type="Weapon" source="Player’s Handbook" id="ID_WOTC_PHB_WEAPON_NET">
+	<element name="Net" type="Weapon" source="Playerâ€™s Handbook" id="ID_WOTC_PHB_WEAPON_NET">
 		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_RANGED, ID_INTERNAL_WEAPON_PROPERTY_SPECIAL, ID_INTERNAL_WEAPON_PROPERTY_SPECIAL_NET, ID_INTERNAL_WEAPON_PROPERTY_THROWN</supports>
 		<description>
 			<p></p>
@@ -553,8 +553,9 @@
 			<set name="weight" lb="3">3 lb.</set>
 			<set name="slot">onehand</set>
 			<set name="range">5/15</set>
-			<set name="damage">—</set>
+			<set name="damage">â€”</set>
 			<set name="proficiency">ID_PROFICIENCY_WEAPON_PROFICIENCY_NET</set>
 		</setters>
 	</element>
 </elements>
+

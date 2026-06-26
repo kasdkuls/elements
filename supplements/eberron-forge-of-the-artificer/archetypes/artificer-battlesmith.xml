@@ -1,11 +1,11 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Battle Smith</name>
 		<description>The Battle Smith subclass from Eberron: Forge of the Artificer.</description>
 		<author url="https://marketplace.dndbeyond.com/category/5147000?pid=D5147000">Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="artificer-battlesmith.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/eberron-forge-of-the-artificer/archetypes/artificer-battlesmith.xml" />
+			<file name="artificer-battlesmith.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/eberron-forge-of-the-artificer/archetypes/artificer-battlesmith.xml" />
 		</update>
 	</info>
 
@@ -40,7 +40,7 @@
 		<requirements>!ID_INTERNAL_EFOTA_FEATURE_REPLACEMENT_ARTIFICER_BATTLE_SMITH_TOOLS_OF_THE_TRADE</requirements>
 		<description>
 			<p>You gain the following benefits.</p>
-			<p class="indent"><b><i>Tool Proficiency.</i></b> You gain proficiency with Smith’s Tools. If you already have this proficiency, you gain proficiency with one other type of Artisan’s Tools of your choice.</p>
+			<p class="indent"><b><i>Tool Proficiency.</i></b> You gain proficiency with Smithâ€™s Tools. If you already have this proficiency, you gain proficiency with one other type of Artisanâ€™s Tools of your choice.</p>
 			<p class="indent"><b><i>Weapon Crafting.</i></b> When you craft a nonmagical or magic weapon, the amount of time required to craft it is halved.</p>
 		</description>
 		<sheet alt="Tools of the Trade">
@@ -97,19 +97,19 @@
 	<element name="Level 3: Steel Defender" type="Archetype Feature" source="Eberron: Forge of the Artificer" id="ID_WOTC_EFOTA_ARCHETYPE_FEATURE_ARTIFICER_BATTLE_SMITH_STEEL_DEFENDER">
 		<requirements>!ID_INTERNAL_EFOTA_FEATURE_REPLACEMENT_ARTIFICER_BATTLE_SMITH_STEEL_DEFENDER</requirements>
 		<description>
-			<p>Your tinkering has borne you a companion, a Steel Defender (see the stat block). You determine the defender’s appearance and whether it has two legs or four; your choices don’t affect the defender’s game statistics.</p>
+			<p>Your tinkering has borne you a companion, a Steel Defender (see the stat block). You determine the defenderâ€™s appearance and whether it has two legs or four; your choices donâ€™t affect the defenderâ€™s game statistics.</p>
 			<p class="indent">The defender is Friendly to you and your allies and obeys you. It vanishes if you die.</p>
-			<p class="indent"><b><i>The Defender in Combat.</i></b> In combat, the defender acts during your turn. It can move and take its Reaction on its own, but the only action it takes is the Dodge action unless you take a Bonus Action to command it to take an action. If you have the Incapacitated condition, the defender acts on its own and isn’t limited to the Dodge action.</p>
+			<p class="indent"><b><i>The Defender in Combat.</i></b> In combat, the defender acts during your turn. It can move and take its Reaction on its own, but the only action it takes is the Dodge action unless you take a Bonus Action to command it to take an action. If you have the Incapacitated condition, the defender acts on its own and isnâ€™t limited to the Dodge action.</p>
 			<p class="indent"><b><i>Restoring or Replacing the Defender.</i></b> If the defender has died within the last hour, you can take a Magic action to touch it and expend a spell slot. The defender returns to life after 1 minute with all its Hit Points restored.</p>
-			<p class="indent">Whenever you finish a Long Rest, you can create a new defender if you have Smith’s Tools in hand. If you already have a defender from this feature, the first one vanishes.</p>
+			<p class="indent">Whenever you finish a Long Rest, you can create a new defender if you have Smithâ€™s Tools in hand. If you already have a defender from this feature, the first one vanishes.</p>
 			<div class="reference">
 				<div element="ID_WOTC_EFOTA_INFORMATION_STEEL_DEFENDER_STATBLOCK" />
 			</div>
 		</description>
 		<sheet alt="Steel Defender">
-			<description>In combat, the defender acts during your turn. It can move and take its Reaction on its own, but the only action it takes is the Dodge action unless you take a Bonus Action to command it to take an action. If you have the Incapacitated condition, the defender acts on its own and isn’t limited to the Dodge action. &#13;
+			<description>In combat, the defender acts during your turn. It can move and take its Reaction on its own, but the only action it takes is the Dodge action unless you take a Bonus Action to command it to take an action. If you have the Incapacitated condition, the defender acts on its own and isnâ€™t limited to the Dodge action. &#13;
 			If the defender has died within the last hour, you can take a Magic action to touch it and expend a spell slot. The defender returns to life after 1 minute with all its Hit Points restored. &#13;
-			Whenever you finish a Long Rest, you can create a new defender if you have Smith’s Tools in hand. If you already have a defender from this feature, the first one vanishes.</description>
+			Whenever you finish a Long Rest, you can create a new defender if you have Smithâ€™s Tools in hand. If you already have a defender from this feature, the first one vanishes.</description>
 		</sheet>
 		<rules>
 			<select type="Companion" name="Steel Defender" supports="Steel Defender EFOTA Version" default="ID_WOTC_EFOTA_COMPANION_ARTIFICER_BATTLE_SMITH_STEEL_DEFENDER" />
@@ -175,7 +175,7 @@
 	<element name="Steel Defender" type="Companion" source="Eberron: Forge of the Artificer" id="ID_WOTC_EFOTA_COMPANION_ARTIFICER_BATTLE_SMITH_STEEL_DEFENDER">
 		<supports>Steel Defender EFOTA Version</supports>
 		<description>
-			<p>Your tinkering has borne you a companion. You determine the defender’s appearance and whether it has two legs or four; your choices don’t affect the defender’s game statistics. The defender is Friendly to you and your allies and obeys you. It vanishes if you die.</p>
+			<p>Your tinkering has borne you a companion. You determine the defenderâ€™s appearance and whether it has two legs or four; your choices donâ€™t affect the defenderâ€™s game statistics. The defender is Friendly to you and your allies and obeys you. It vanishes if you die.</p>
 			<p><b>Proficiency Bonus (PB)</b> equals your bonus</p>
 		</description>
 		<setters>
@@ -195,7 +195,7 @@
 			<set name="conditionImmunities">Charmed, Exhaustion, Poisoned</set>
 			<set name="senses">Darkvision 60 ft.; Passive Perception 10</set>
 			<set name="languages">Understands the languages you know</set>
-			<set name="challenge">—</set>
+			<set name="challenge">â€”</set>
 			<set name="traits">ID_WOTC_EFOTA_COMPANION_TRAIT_STEEL_DEFENDER_STEEL_BOND</set>
 			<set name="actions">ID_WOTC_EFOTA_COMPANION_ACTION_STEEL_DEFENDER_FORCE_EMPOWERED_REND,ID_WOTC_EFOTA_COMPANION_ACTION_STEEL_DEFENDER_REPAIR</set>
 			<set name="reactions">ID_WOTC_EFOTA_COMPANION_REACTION_STEEL_DEFENDER_DEFLECT_ATTACK</set>
@@ -265,7 +265,7 @@
 				<li><b>Condition Immunities</b> Charmed, Exhaustion, Poisoned</li>
 				<li><b>Senses</b> Darkvision 60 ft.; Passive Perception 10</li>
 				<li><b>Languages</b> Understands the languages you know</li>
-				<li style="margin-bottom:-1em"><b>Challenge</b> —</li>
+				<li style="margin-bottom:-1em"><b>Challenge</b> â€”</li>
 				<li style="text-align:right; margin-top:-1em"><b>Proficiency Bonus (PB)</b> equals your bonus</li>
 			</ul>
 			<h4 style="margin-top:5px; margin-bottom:10px" />
@@ -284,3 +284,4 @@
 		</description>
 	</element>
 </elements>
+

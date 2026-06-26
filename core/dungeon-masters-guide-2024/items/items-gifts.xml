@@ -1,16 +1,16 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Supernatural Gifts</name>
-		<description>Supernatural Gifts from the Dungeon Master’s Guide 2024</description>
+		<description>Supernatural Gifts from the Dungeon Masterâ€™s Guide 2024</description>
 		<author url="https://marketplace.dndbeyond.com/core-rules/3710000?pid=DB3710000">Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="items-gifts.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/core/dungeon-masters-guide-2024/items/items-gifts.xml" />
+			<file name="items-gifts.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/core/dungeon-masters-guide-2024/items/items-gifts.xml" />
 		</update>
 	</info>
 
 <!-- Blessings -->
-	<element name="Blessing of Health" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_BLESSING_OF_HEALTH">
+	<element name="Blessing of Health" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_BLESSING_OF_HEALTH">
 		<description>
 			<p>Your Constitution score increases by 2, up to a maximum of 22.</p>
 		</description>
@@ -24,7 +24,7 @@
 			<stat name="constitution:max" value="22" bonus="base" />
 		</rules>
 	</element>
-	<element name="Blessing of Magic Resistance" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_BLESSING_OF_MAGIC_RESISTANCE">
+	<element name="Blessing of Magic Resistance" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_BLESSING_OF_MAGIC_RESISTANCE">
 		<description>
 			<p>You have Advantage on saving throws against spells and other magical effects.</p>
 		</description>
@@ -34,7 +34,7 @@
 			<set name="slot">gift</set>
 		</setters>
 	</element>
-	<element name="Blessing of Protection" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_BLESSING_OF_PROTECTION">
+	<element name="Blessing of Protection" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_BLESSING_OF_PROTECTION">
 		<description>
 			<p>You gain a +1 bonus to AC and saving throws.</p>
 		</description>
@@ -53,7 +53,7 @@
 			<stat name="charisma:save:misc" value="1" />
 		</rules>
 	</element>
-	<element name="Blessing of Understanding" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_BLESSING_OF_UNDERSTANDING">
+	<element name="Blessing of Understanding" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_BLESSING_OF_UNDERSTANDING">
 		<description>
 			<p>Your Wisdom score increases by 2, up to a maximum of 22.</p>
 		</description>
@@ -67,7 +67,7 @@
 			<stat name="wisdom:max" value="22" bonus="base" />
 		</rules>
 	</element>
-	<element name="Blessing of Valhalla" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_BLESSING_OF_VALHALLA">
+	<element name="Blessing of Valhalla" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_BLESSING_OF_VALHALLA">
 		<description>
 			<p>This Blessing grants you the power to summon spirit warriors, as if you are blowing a silver <i>Horn of Valhalla</i>. Once you use this Blessing, you can't use it again until 7 days have passed.</p>
 			<div class="reference">
@@ -80,7 +80,7 @@
 			<set name="slot">gift</set>
 		</setters>
 	</element>
-	<element name="Blessing of Weapon Enhancement" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_BLESSING_OF_WEAPON_ENHANCEMENT">
+	<element name="Blessing of Weapon Enhancement" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_BLESSING_OF_WEAPON_ENHANCEMENT">
 		<description>
 			<p>One nonmagical weapon in your possession becomes a +1 Weapon while you wield it.</p>
 		</description>
@@ -90,7 +90,7 @@
 			<set name="slot">gift</set>
 		</setters>
 	</element>
-	<element name="Blessing of Wound Closure" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_BLESSING_OF_WOUND_CLOSURE">
+	<element name="Blessing of Wound Closure" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_BLESSING_OF_WOUND_CLOSURE">
 		<description>
 			<p>This Blessing grants you the benefits of a <i>Periapt of Wound Closure</i>.</p>
 			<div class="reference">
@@ -105,7 +105,7 @@
 	</element>
 
 <!-- Charms -->
-	<element name="Arcane Study Charm" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ARCANE_STUDY_CHARM">
+	<element name="Arcane Study Charm" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ARCANE_STUDY_CHARM">
 		<description>
 			<p>After spending a Long Rest in your Bastion, you gain a magical Charm that lasts for 7 days or until you use it. The Charm allows you to cast <i>Identify</i> without expending a spell slot or using Material components. You can't gain this Charm again while you still have it.</p>
 			<div class="reference">
@@ -118,7 +118,7 @@
 			<set name="slot">gift</set>
 		</setters>
 	</element>
-	<element name="Charm of Animal Conjuring" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_CHARM_OF_ANIMAL_CONJURING">
+	<element name="Charm of Animal Conjuring" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_CHARM_OF_ANIMAL_CONJURING">
 		<description>
 			<p>This Charm allows you to cast <i>Conjure Animals</i>. Once used three times, the Charm vanishes from you.</p>
 			<div class="reference">
@@ -131,7 +131,7 @@
 			<set name="slot">gift</set>
 		</setters>
 	</element>
-	<element name="Charm of Darkvision" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_CHARM_OF_DARKVISION">
+	<element name="Charm of Darkvision" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_CHARM_OF_DARKVISION">
 		<description>
 			<p>This Charm allows you to cast <i>Darkvision</i>. Once used three times, the Charm vanishes from you.</p>
 			<div class="reference">
@@ -144,7 +144,7 @@
 			<set name="slot">gift</set>
 		</setters>
 	</element>
-	<element name="Charm of Feather Falling" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_CHARM_OF_FEATHER_FALLING">
+	<element name="Charm of Feather Falling" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_CHARM_OF_FEATHER_FALLING">
 		<description>
 			<p>This Charm grants you the benefits of a <i>Ring of Feather Falling</i>. These benefits last for 10 days, after which the Charm vanishes from you.</p>
 			<div class="reference">
@@ -157,7 +157,7 @@
 			<set name="slot">gift</set>
 		</setters>
 	</element>
-	<element name="Charm of Heroism" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_CHARM_OF_HEROISM">
+	<element name="Charm of Heroism" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_CHARM_OF_HEROISM">
 		<description>
 			<p>This Charm allows you to give yourself the benefit of a <i>Potion of Heroism</i> as a Magic action. Once you do so, the Charm vanishes from you.</p>
 			<div class="reference">
@@ -170,7 +170,7 @@
 			<set name="slot">gift</set>
 		</setters>
 	</element>
-	<element name="Charm of Restoration" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_CHARM_OF_RESTORATION">
+	<element name="Charm of Restoration" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_CHARM_OF_RESTORATION">
 		<description>
 			<p>This Charm has 3 charges. You can expend some of its charges to cast one of the following spells: <i>Greater Restoration (2 charges)</i> or <i>Lesser Restoration (1 charge)</i>. Once all its charges have been expended, the Charm vanishes from you.</p>
 			<div class="reference">
@@ -187,7 +187,7 @@
 			<set name="charges">3</set>
 		</setters>
 	</element>
-	<element name="Charm of the Slayer" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_CHARM_OF_THE_SLAYER">
+	<element name="Charm of the Slayer" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_CHARM_OF_THE_SLAYER">
 		<description>
 			<p>One weapon in your possession becomes a <i>Dragon Slayer</i> or <i>Giant Slayer</i> (DM's choice) for the next 9 days. The Charm then vanishes from you, and the weapon returns to normal.</p>
 			<div class="reference">
@@ -203,7 +203,7 @@
 			<set name="slot">gift</set>
 		</setters>
 	</element>
-	<element name="Observatory Charm" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_OBSERVATORY_CHARM">
+	<element name="Observatory Charm" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_OBSERVATORY_CHARM">
 		<description>
 			<p>You can use your Observatory to peer into the far corners of Wildspace and the Astral Plane. After spending a Long Rest in your Observatory, you gain a magical Charm that lasts for 7 days or until you use it. The Charm allows you to cast <i>Contact Other Plane</i> without expending a spell slot. You can't gain this Charm again while you still have it.</p>
 			<div class="reference">
@@ -216,7 +216,7 @@
 			<set name="slot">gift</set>
 		</setters>
 	</element>
-	<element name="Reliquary Charm" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RELIQUARY_CHARM">
+	<element name="Reliquary Charm" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RELIQUARY_CHARM">
 		<description>
 			<p>After spending a Long Rest in your Bastion, you gain a magical Charm that lasts for 7 days or until you use it. The Charm allows you to cast <i>Greater Restoration</i> once without expending a spell slot or using Material components. You can't gain this Charm again while you still have it.</p>
 			<div class="reference">
@@ -229,7 +229,7 @@
 			<set name="slot">gift</set>
 		</setters>
 	</element>
-	<element name="Sanctuary Charm" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_SANCTUARY_CHARM">
+	<element name="Sanctuary Charm" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_SANCTUARY_CHARM">
 		<description>
 			<p>After spending a Long Rest in your Bastion, you gain a magical Charm that lasts for 7 days or until you use it. The Charm allows you to cast <i>Healing Word</i> once without expending a spell slot. You can't gain this Charm again while you still have it.</p>
 			<div class="reference">
@@ -242,7 +242,7 @@
 			<set name="slot">gift</set>
 		</setters>
 	</element>
-	<element name="Sanctum Charm" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_SANCTUM_CHARM">
+	<element name="Sanctum Charm" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_SANCTUM_CHARM">
 		<description>
 			<p>After spending a Long Rest in your Bastion, you gain a magical Charm that lasts for 7 days or until you use it. The Charm allows you to cast <i>Heal</i> once without expending a spell slot. You can't gain this Charm again while you still have it.</p>
 			<div class="reference">

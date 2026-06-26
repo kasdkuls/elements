@@ -1,9 +1,9 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Locathah</name>
 		<update version="0.0.5">
-			<file name="locathah-rising.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/extra-life/locathah-rising.xml" />
+			<file name="locathah-rising.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/extra-life/locathah-rising.xml" />
 		</update>
 	</info>
 
@@ -15,7 +15,7 @@
 		<setters>
 			<set name="abbreviation">LR</set>
 			<set name="url">https://www.dmsguild.com/product/289261/Locathah-Rising-5e</set>
-			<set name="image">https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/extra-life/EL-LR.jpg</set>
+			<set name="image">https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/extra-life/EL-LR.jpg</set>
 			<set name="author" abbreviation="WOTC" url="http://dnd.wizards.com">Wizards of the Coast</set>
 			<set name="official">true</set>
 			<set name="supplement">true</set>
@@ -33,7 +33,7 @@
 			<p class="indent"><b><i>Alignment. </i></b>Most locathah are true neutral or have some aspect of neutrality in their alignment. They tend toward good, coming from a culture where compassion for the downtrodden is a commonality.</p>
 			<p class="indent"><b><i>Size. </i></b>Locathah stand between 5 and 6 feet tall and average about 150 pounds. Your size is Medium.</p>
 			<p class="indent"><b><i>Speed. </i></b> Your base walking speed is 30 feet, and you have a swim speed of 30 feet.</p>
-			<p class="indent"><b><i>Natural Armor. </i></b>You have tough, scaly skin. When you aren’t wearing armor, your AC is 12 + your Dexterity modifier. You can use your natural armor to determine your AC if the armor you wear would leave you with a lower AC. A shield’s benefits apply as normal while you use your natural armor.</p>
+			<p class="indent"><b><i>Natural Armor. </i></b>You have tough, scaly skin. When you arenâ€™t wearing armor, your AC is 12 + your Dexterity modifier. You can use your natural armor to determine your AC if the armor you wear would leave you with a lower AC. A shieldâ€™s benefits apply as normal while you use your natural armor.</p>
 			<p class="indent"><b><i>Observant &amp; Athletic. </i></b>You have proficiency in the Athletics and Perception skills.</p>
 			<p class="indent"><b><i>Leviathan Will. </i></b>You have advantage on saving throws against being charmed, frightened, paralyzed, poisoned, stunned, or put to sleep.</p>
 			<p class="indent"><b><i>Limited Amphibiousness. </i></b>You can breathe air and water, but you need to be submerged at least once every 4 hours to avoid suffocating.</p>
@@ -66,10 +66,10 @@
 	</append>
 	<element name="Natural Armor" type="Racial Trait" source="Locathah Rising" id="ID_WOTC_LR_RACIAL_TRAIT_LOCATHAH_NATURAL_ARMOR">
 		<description>
-			<p>You have tough, scaly skin. When you aren’t wearing armor, your AC is 12 + your Dexterity modifier. You can use your natural armor to determine your AC if the armor you wear would leave you with a lower AC. A shield’s benefits apply as normal while you use your natural armor.</p>
+			<p>You have tough, scaly skin. When you arenâ€™t wearing armor, your AC is 12 + your Dexterity modifier. You can use your natural armor to determine your AC if the armor you wear would leave you with a lower AC. A shieldâ€™s benefits apply as normal while you use your natural armor.</p>
 		</description>
 		<sheet>
-			<description>You have tough, scaly skin. When you aren’t wearing armor, your AC is {{locathah:natural armor}}. You can use your natural armor to determine your AC if the armor you wear would leave you with a lower AC. A shield’s benefits apply as normal while you use your natural armor.</description>
+			<description>You have tough, scaly skin. When you arenâ€™t wearing armor, your AC is {{locathah:natural armor}}. You can use your natural armor to determine your AC if the armor you wear would leave you with a lower AC. A shieldâ€™s benefits apply as normal while you use your natural armor.</description>
 		</sheet>
 		<rules>
 			<stat name="locathah:natural armor" value="12" />
@@ -105,3 +105,4 @@
 		</sheet>
 	</element>
 </elements>
+

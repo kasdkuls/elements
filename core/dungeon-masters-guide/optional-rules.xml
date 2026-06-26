@@ -1,9 +1,9 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Optional Rules</name>
 		<update version="0.0.1">
-			<file name="optional-rules.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/core/dungeon-masters-guide/optional-rules.xml" />
+			<file name="optional-rules.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/core/dungeon-masters-guide/optional-rules.xml" />
 		</update>
 	</info>
 
@@ -14,9 +14,9 @@
 	</append>
 
 	<!--Proficiency Dice-->
-	<element name="Optional Rule: Proficiency Dice" type="Item" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_PROFICIENCY_DICE">
+	<element name="Optional Rule: Proficiency Dice" type="Item" source="Dungeon Masterâ€™s Guide" id="ID_WOTC_DMG_PROFICIENCY_DICE">
 		<description>
-			<p><i>You can equip this item to “enable” it. It remains hidden from the inventory on your character sheet.</i></p>
+			<p><i>You can equip this item to â€œenableâ€ it. It remains hidden from the inventory on your character sheet.</i></p>
 			<p>This optional rule replaces a character's proficiency bonus with a proficiency die, adding more randomness to the game and making proficiency a less reliable indicator of mastery. Instead of adding a proficiency bonus to an ability check, an attack roll, or saving throw, the character's player rolls a die. The Proficiency Die table shows which die or dice to roll, as determined by the character's level.</p>
 			<p class="indent">Whenever a feature, such as the rogue's Expertise, lets a character double his or her proficiency bonus, the player rolls the character's proficiency die twice instead of once.</p>
 			<p class="indent">This option is intended for player characters and nonplayer characters who have levels, as opposed to monsters who don't.</p>
@@ -39,7 +39,7 @@
 		</setters>
 	</element>
 
-	<element name="Proficiency Dice" type="Feat Feature" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_FEAT_FEATURE_PROFICIENCY_DICE">
+	<element name="Proficiency Dice" type="Feat Feature" source="Dungeon Masterâ€™s Guide" id="ID_WOTC_DMG_FEAT_FEATURE_PROFICIENCY_DICE">
 		<description>
 			<p>This optional rule replaces a character's proficiency bonus with a proficiency die, adding more randomness to the game and making proficiency a less reliable indicator of mastery. Instead of adding a proficiency bonus to an ability check, an attack roll, or saving throw, the character's player rolls a die. The Proficiency Die table shows which die or dice to roll, as determined by the character's level.</p>
 			<p class="indent">Whenever a feature, such as the rogue's Expertise, lets a character double his or her proficiency bonus, the player rolls the character's proficiency die twice instead of once.</p>

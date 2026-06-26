@@ -1,20 +1,20 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>College of Swords</name>
-		<description>The College of Swords from Xanathar’s Guide to Everything</description>
-		<author url="http://dnd.wizards.com/products/tabletop-games/rpg-products/xanathars-guide-everything">Xanathar’s Guide to Everything</author>
+		<description>The College of Swords from Xanatharâ€™s Guide to Everything</description>
+		<author url="http://dnd.wizards.com/products/tabletop-games/rpg-products/xanathars-guide-everything">Xanatharâ€™s Guide to Everything</author>
 		<update version="0.0.6">
-			<file name="bard-swords.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/xanathars-guide-to-everything/archetypes/bard-swords.xml" />
+			<file name="bard-swords.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/xanathars-guide-to-everything/archetypes/bard-swords.xml" />
 		</update>
 	</info>
 
-	<element name="College of Swords" type="Archetype" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_COLLEGE_OF_SWORDS">
+	<element name="College of Swords" type="Archetype" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_COLLEGE_OF_SWORDS">
 		<supports>Bard College</supports>
 		<description>
 			<p>Bards of the College of Swords are called blades, and they entertain through daring feats of weapon prowess. Blades perform stunts such as sword swallowing, knife throwing and juggling, and mock combats. Though they use their weapons to entertain, they are also highly trained and skilled warriors in their own right.</p>
-			<p class="indent">Their talent with weapons inspires many blades to lead double lives. One blade might use a circus troupe as cover for nefarious deeds such as assassination, robbery, and blackmail. Other blades strike at the wicked, bringing justice to bear against the cruel and powerful. Most troupes are happy to accept a blade’s talent for the excitement it adds to a performance, but few entertainers fully trust a blade in their ranks.</p>
-			<p class="indent">Blades who abandon their lives as entertainers have often run into trouble that makes maintaining their secret activities impossible. A blade caught stealing or engaging in vigilante justice is too great a liability for most troupes. With their weapon skills and magic, these blades either take up work as enforcers for thieves’ guilds or strike out on their own as adventurers.</p>
+			<p class="indent">Their talent with weapons inspires many blades to lead double lives. One blade might use a circus troupe as cover for nefarious deeds such as assassination, robbery, and blackmail. Other blades strike at the wicked, bringing justice to bear against the cruel and powerful. Most troupes are happy to accept a bladeâ€™s talent for the excitement it adds to a performance, but few entertainers fully trust a blade in their ranks.</p>
+			<p class="indent">Blades who abandon their lives as entertainers have often run into trouble that makes maintaining their secret activities impossible. A blade caught stealing or engaging in vigilante justice is too great a liability for most troupes. With their weapon skills and magic, these blades either take up work as enforcers for thievesâ€™ guilds or strike out on their own as adventurers.</p>
 			<div element="ID_WOTC_XGTE_ARCHETYPE_FEATURE_BARD_SWORDS_BONUS_PROFICIENCIES" />
 			<div element="ID_WOTC_XGTE_ARCHETYPE_FEATURE_BARD_SWORDS_FIGHTING_STYLE" />
 			<div element="ID_WOTC_XGTE_ARCHETYPE_FEATURE_BARD_SWORDS_BLADE_FLOURISH" />
@@ -31,13 +31,13 @@
 		</rules>
 	</element>
 
-	<element name="Bonus Proficiencies" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_BARD_SWORDS_BONUS_PROFICIENCIES">
+	<element name="Bonus Proficiencies" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_BARD_SWORDS_BONUS_PROFICIENCIES">
 		<description>
 			<p>When you join the College of Swords at 3rd level, you gain proficiency with medium armor and the scimitar.</p>
-			<p class="indent">If you‘re proficient with a simple or martial melee weapon, you can use it as a spellcasting focus for your bard spells.</p>
+			<p class="indent">If youâ€˜re proficient with a simple or martial melee weapon, you can use it as a spellcasting focus for your bard spells.</p>
 		</description>
 		<sheet>
-			<description>If you‘re proficient with a simple or martial melee weapon, you can use it as a spellcasting focus for your bard spells.</description>
+			<description>If youâ€˜re proficient with a simple or martial melee weapon, you can use it as a spellcasting focus for your bard spells.</description>
 		</sheet>
 		<rules>
 			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_MEDIUM_ARMOR" />
@@ -45,9 +45,9 @@
 		</rules>
 	</element>
 
-	<element name="Fighting Style" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_BARD_SWORDS_FIGHTING_STYLE">
+	<element name="Fighting Style" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_BARD_SWORDS_FIGHTING_STYLE">
 		<description>
-			<p>At 3rd level, you adopt a style of fighting as your specialty. Choose one of the following options. You can’t take a Fighting Style option more than once, even if something in the game lets you choose again.</p>
+			<p>At 3rd level, you adopt a style of fighting as your specialty. Choose one of the following options. You canâ€™t take a Fighting Style option more than once, even if something in the game lets you choose again.</p>
 			<h5>DUELING</h5>
 			<p>When you are wielding a melee weapon in one hand and no other weapons, you gain a +2 bonus to damage rolls with that weapon.</p>
 			<h5>TWO-WEAPON FIGHTING</h5>
@@ -61,7 +61,7 @@
 		</rules>
 	</element>
 
-	<element name="Blade Flourish" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_BARD_SWORDS_BLADE_FLOURISH">
+	<element name="Blade Flourish" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_BARD_SWORDS_BLADE_FLOURISH">
 		<description>
 			<p>At 3rd level, you learn to perform impressive displays of martial prowess and speed.</p>
 			<p class="indent">Whenever you take the Attack action on your turn, your walking speed increases by 10 feet until the end of the turn, and if a weapon attack that you make as part of this action hits a creature, you can use one of the following Blade Flourish options of your choice. You can use only one Blade Flourish option per turn.</p>
@@ -71,15 +71,15 @@
 		</description>
 		<sheet action="Attack" usage="1/Turn">
 			<description>Your speed increases by 10ft until the end of the turn. On a hit with a weapon attack, you can expend one of your Bardic Inspirations to use one of the following Blade Flourish options: &#13;
-			• Defensive Flourish. Roll a d{{bardic-inspiration:dice}}, the number you rolled is added to the damage of the hit and to your AC until the start of your next turn. &#13;
-			• Slashing Flourish. Roll a d{{bardic-inspiration:dice}}, the number you rolled is an additional damage dealt to the target of your hit and to any other creature of your choice that you can see within 5 feet of you. &#13;
-			• Mobile Flourish. Roll a d{{bardic-inspiration:dice}}, the number you rolled is added to the damage of the hit, and you can push the target up to the number you rolled + 5 feet away from you. You can then move up to your walking speed towards the target as a reaction.
+			â€¢ Defensive Flourish. Roll a d{{bardic-inspiration:dice}}, the number you rolled is added to the damage of the hit and to your AC until the start of your next turn. &#13;
+			â€¢ Slashing Flourish. Roll a d{{bardic-inspiration:dice}}, the number you rolled is an additional damage dealt to the target of your hit and to any other creature of your choice that you can see within 5 feet of you. &#13;
+			â€¢ Mobile Flourish. Roll a d{{bardic-inspiration:dice}}, the number you rolled is added to the damage of the hit, and you can push the target up to the number you rolled + 5 feet away from you. You can then move up to your walking speed towards the target as a reaction.
 			</description>
 		</sheet>
 	</element>
 	<!-- todo: create elements for these attacks? -->
 
-	<element name="Extra Attack" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_BARD_SWORDS_EXTRA_ATTACK">
+	<element name="Extra Attack" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_BARD_SWORDS_EXTRA_ATTACK">
 		<description>
 			<p>Starting at 6th level, you can attack twice, instead of once, whenever you take the Attack action on your turn.</p>
 		</description>
@@ -89,7 +89,7 @@
 		</rules>
 	</element>
 
-	<element name="Master's Flourish" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_BARD_SWORDS_MASTERS_FLOURISH">
+	<element name="Master's Flourish" type="Archetype Feature" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_BARD_SWORDS_MASTERS_FLOURISH">
 		<description>
 			<p>Starting at 14th level, whenever you use a Blade Flourish option, you can roll a d6 and use it instead of expending a Bardic Inspiration die.</p>
 		</description>
@@ -99,3 +99,4 @@
 	</element>
 	
 </elements>
+

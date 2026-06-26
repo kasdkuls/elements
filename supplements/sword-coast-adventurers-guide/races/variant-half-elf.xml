@@ -1,22 +1,22 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Half-Elf Variant</name>
-		<description>Variant Half-Elf from the Sword Coast Adventurer’s Guide</description>
+		<description>Variant Half-Elf from the Sword Coast Adventurerâ€™s Guide</description>
 		<author url="http://dnd.wizards.com/products/tabletop-games/rpg-products/rpg_playershandbook">Wizards of the Coast</author>
 		<update version="0.0.3">
-			<file name="variant-half-elf.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/sword-coast-adventurers-guide/races/variant-half-elf.xml" />
+			<file name="variant-half-elf.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/sword-coast-adventurers-guide/races/variant-half-elf.xml" />
 		</update>
 	</info>
 	
 	<!-- requirements grant -->
-	<element name="Half-Elf Variant" type="Grants" source="Sword Coast Adventurer’s Guide" id="ID_WOTC_SCAG_GRANTS_VARIANT_HALF_ELF" />
+	<element name="Half-Elf Variant" type="Grants" source="Sword Coast Adventurerâ€™s Guide" id="ID_WOTC_SCAG_GRANTS_VARIANT_HALF_ELF" />
 
 	<!-- removed with Errata v2.2 -->
-	<!-- <element name="Keen Senses Variant" type="Race Variant" source="Sword Coast Adventurer’s Guide" id="ID_WOTC_SCAG_RACE_VARIANT_HALF_ELF_KEEN_SENSES_VARIANT">
+	<!-- <element name="Keen Senses Variant" type="Race Variant" source="Sword Coast Adventurerâ€™s Guide" id="ID_WOTC_SCAG_RACE_VARIANT_HALF_ELF_KEEN_SENSES_VARIANT">
 		<supports>Half-Elf Variant</supports>
 		<description>
-			<p>Some half-elves in Faerûn have a racial trait in place of the Skill Versatility trait. If your DM allows it, your half-elf character can forgo Skill Versatility and instead take the elf trait Keen Senses.</p>
+			<p>Some half-elves in FaerÃ»n have a racial trait in place of the Skill Versatility trait. If your DM allows it, your half-elf character can forgo Skill Versatility and instead take the elf trait Keen Senses.</p>
 			<div element="ID_RACIAL_TRAIT_KEEN_SENSES" />
 		</description>
 		<sheet display="false" />
@@ -26,10 +26,10 @@
 		</rules>
 	</element> -->
 
-	<element name="Wood Elf Descent" type="Race Variant" source="Sword Coast Adventurer’s Guide" id="ID_WOTC_SCAG_RACE_VARIANT_HALF_ELF_WOOD_ELF_DESCENT">
+	<element name="Wood Elf Descent" type="Race Variant" source="Sword Coast Adventurerâ€™s Guide" id="ID_WOTC_SCAG_RACE_VARIANT_HALF_ELF_WOOD_ELF_DESCENT">
 		<supports>Half-Elf Variant</supports>
 		<description>
-			<p>Some half-elves in Faerûn have a racial trait in place of the Skill Versatility trait. If your DM allows it, your half-elf character can forgo Skill Versatility and instead choose the wood elf's Elf Weapon Training, Fleet of Foot, or Mask of the Wild.</p>
+			<p>Some half-elves in FaerÃ»n have a racial trait in place of the Skill Versatility trait. If your DM allows it, your half-elf character can forgo Skill Versatility and instead choose the wood elf's Elf Weapon Training, Fleet of Foot, or Mask of the Wild.</p>
 			<div element="ID_RACIAL_TRAIT_ELF_WEAPON_TRAINING" />
 			<div element="ID_RACIAL_TRAIT_FLEET_OF_FOOT" />
 			<div element="ID_RACIAL_TRAIT_MASK_OF_THE_WILD" />
@@ -40,10 +40,10 @@
 			<select type="Racial Trait" name="Racial Trait, Wood Elf Descent" supports="ID_RACIAL_TRAIT_ELF_WEAPON_TRAINING|ID_RACIAL_TRAIT_FLEET_OF_FOOT|ID_RACIAL_TRAIT_MASK_OF_THE_WILD" />
 		</rules>
 	</element>
-	<element name="Moon Elf Descent" type="Race Variant" source="Sword Coast Adventurer’s Guide" id="ID_WOTC_SCAG_RACE_VARIANT_HALF_ELF_MOON_ELF_DESCENT">
+	<element name="Moon Elf Descent" type="Race Variant" source="Sword Coast Adventurerâ€™s Guide" id="ID_WOTC_SCAG_RACE_VARIANT_HALF_ELF_MOON_ELF_DESCENT">
 		<supports>Half-Elf Variant</supports>
 		<description>
-			<p>Some half-elves in Faerûn have a racial trait in place of the Skill Versatility trait. If your DM allows it, your half-elf character can forgo Skill Versatility and instead choose the high-elf's elf's Elf Weapon Training or Cantrip.</p>
+			<p>Some half-elves in FaerÃ»n have a racial trait in place of the Skill Versatility trait. If your DM allows it, your half-elf character can forgo Skill Versatility and instead choose the high-elf's elf's Elf Weapon Training or Cantrip.</p>
 			<div element="ID_RACIAL_TRAIT_ELF_WEAPON_TRAINING" />
 			<div element="ID_RACIAL_TRAIT_CANTRIP" />
 		</description>
@@ -53,10 +53,10 @@
 			<select type="Racial Trait" name="Racial Trait, Moon Elf Descent" supports="ID_RACIAL_TRAIT_ELF_WEAPON_TRAINING|ID_RACIAL_TRAIT_CANTRIP" />
 		</rules>
 	</element>
-	<element name="Sun Elf Descent" type="Race Variant" source="Sword Coast Adventurer’s Guide" id="ID_WOTC_SCAG_RACE_VARIANT_HALF_ELF_SUN_ELF_DESCENT">
+	<element name="Sun Elf Descent" type="Race Variant" source="Sword Coast Adventurerâ€™s Guide" id="ID_WOTC_SCAG_RACE_VARIANT_HALF_ELF_SUN_ELF_DESCENT">
 		<supports>Half-Elf Variant</supports>
 		<description>
-			<p>Some half-elves in Faerûn have a racial trait in place of the Skill Versatility trait. If your DM allows it, your half-elf character can forgo Skill Versatility and instead choose the high-elf's elf's Elf Weapon Training or Cantrip.</p>
+			<p>Some half-elves in FaerÃ»n have a racial trait in place of the Skill Versatility trait. If your DM allows it, your half-elf character can forgo Skill Versatility and instead choose the high-elf's elf's Elf Weapon Training or Cantrip.</p>
 			<div element="ID_RACIAL_TRAIT_ELF_WEAPON_TRAINING" />
 			<div element="ID_RACIAL_TRAIT_CANTRIP" />
 		</description>
@@ -66,10 +66,10 @@
 			<select type="Racial Trait" name="Racial Trait, Sun Elf Descent" supports="ID_RACIAL_TRAIT_ELF_WEAPON_TRAINING|ID_RACIAL_TRAIT_CANTRIP" />
 		</rules>
 	</element>
-	<element name="Drow Descent" type="Race Variant" source="Sword Coast Adventurer’s Guide" id="ID_WOTC_SCAG_RACE_VARIANT_HALF_ELF_DROW_DESCENT">
+	<element name="Drow Descent" type="Race Variant" source="Sword Coast Adventurerâ€™s Guide" id="ID_WOTC_SCAG_RACE_VARIANT_HALF_ELF_DROW_DESCENT">
 		<supports>Half-Elf Variant</supports>
 		<description>
-			<p>Some half-elves in Faerûn have a racial trait in place of the Skill Versatility trait. If your DM allows it, your half-elf character can forgo Skill Versatility and instead choose the drow's Drow Magic.</p>
+			<p>Some half-elves in FaerÃ»n have a racial trait in place of the Skill Versatility trait. If your DM allows it, your half-elf character can forgo Skill Versatility and instead choose the drow's Drow Magic.</p>
 			<div class="reference">
 				<div element="ID_RACIAL_TRAIT_DROW_MAGIC" />
 			</div>
@@ -80,10 +80,10 @@
 			<grant type="Racial Trait" id="ID_RACIAL_TRAIT_DROW_MAGIC" />
 		</rules>
 	</element>
-	<element name="Aquatic Heritage" type="Race Variant" source="Sword Coast Adventurer’s Guide" id="ID_WOTC_SCAG_RACE_VARIANT_HALF_ELF_AQUATIC_HERITAGE">
+	<element name="Aquatic Heritage" type="Race Variant" source="Sword Coast Adventurerâ€™s Guide" id="ID_WOTC_SCAG_RACE_VARIANT_HALF_ELF_AQUATIC_HERITAGE">
 		<supports>Half-Elf Variant</supports>
 		<description>
-			<p>Some half-elves in Faerûn have a racial trait in place of the Skill Versatility trait. If your DM allows it, your half-elf character can forgo Skill Versatility and instead choose a swimming speed of 30 feet.</p>
+			<p>Some half-elves in FaerÃ»n have a racial trait in place of the Skill Versatility trait. If your DM allows it, your half-elf character can forgo Skill Versatility and instead choose a swimming speed of 30 feet.</p>
 		</description>
 		<sheet alt="Half-Elf (Aquatic)" display="false" />
 		<rules>

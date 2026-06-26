@@ -1,9 +1,9 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Rewarded Background</name>
 		<update version="0.0.1">
-			<file name="background-rewarded.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/the-book-of-many-things/backgrounds/background-rewarded.xml" />
+			<file name="background-rewarded.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/the-book-of-many-things/backgrounds/background-rewarded.xml" />
 		</update>
 	</info>
 
@@ -81,3 +81,4 @@
 		</rules>
 	</element>
 </elements>
+

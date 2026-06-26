@@ -1,15 +1,15 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Origin Feats</name>
-		<description>Origin Feats from Astarion’s Book of Hungers.</description>
+		<description>Origin Feats from Astarionâ€™s Book of Hungers.</description>
 		<author url="https://marketplace.dndbeyond.com/adventures/DBRWE7DB3">Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="feats-origin.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/astarions-book-of-hungers/feats/feats-origin.xml" />
+			<file name="feats-origin.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/astarions-book-of-hungers/feats/feats-origin.xml" />
 		</update>
 	</info>
 		
-	<element name="Tireless Reveler" type="Feat" source="Astarion’s Book of Hungers" id="ID_WOTC_ABH_FEAT_TIRELESS_REVELER">
+	<element name="Tireless Reveler" type="Feat" source="Astarionâ€™s Book of Hungers" id="ID_WOTC_ABH_FEAT_TIRELESS_REVELER">
 		<supports>Origin</supports>
 		<prerequisite>Origin Feat</prerequisite>
 		<description>
@@ -21,7 +21,7 @@
 		</sheet>
 	</element>
 
-	<element name="Vampire's Plaything" type="Feat" source="Astarion’s Book of Hungers" id="ID_WOTC_ABH_FEAT_VAMPIRES_PLAYTHING">
+	<element name="Vampire's Plaything" type="Feat" source="Astarionâ€™s Book of Hungers" id="ID_WOTC_ABH_FEAT_VAMPIRES_PLAYTHING">
 		<supports>Origin</supports>
 		<prerequisite>Origin Feat</prerequisite>
 		<description>
@@ -40,7 +40,7 @@
 			<select type="Feat Feature" name="Vampiric Connection" supports="Vampiric Connection" default="ID_WOTC_ABH_FEAT_FEATURE_VAMPIRES_PLAYTHING_VAMPIRIC_CONNECTION"/>
 		</rules>
 	</element>
-	<element name="Decanting" type="Feat Feature" source="Astarion’s Book of Hungers" id="ID_WOTC_ABH_FEAT_FEATURE_VAMPIRES_PLAYTHING_DECANTING">
+	<element name="Decanting" type="Feat Feature" source="Astarionâ€™s Book of Hungers" id="ID_WOTC_ABH_FEAT_FEATURE_VAMPIRES_PLAYTHING_DECANTING">
 		<compendium display="false" />
 		<supports>Decanting</supports>
 		<description>
@@ -50,7 +50,7 @@
 			<description>When you finish a Long Rest, you can create one Potion of Healing or an Antitoxin, as long as you have an empty vial or flask. These liquids evaporate when you finish another Long Rest.</description>
 		</sheet>
 	</element>
-	<element name="Timely Retreat" type="Feat Feature" source="Astarion’s Book of Hungers" id="ID_WOTC_ABH_FEAT_FEATURE_VAMPIRES_PLAYTHING_TIMELY_RETREAT">
+	<element name="Timely Retreat" type="Feat Feature" source="Astarionâ€™s Book of Hungers" id="ID_WOTC_ABH_FEAT_FEATURE_VAMPIRES_PLAYTHING_TIMELY_RETREAT">
 		<compendium display="false" />
 		<supports>Timely Retreat</supports>
 		<description>
@@ -60,7 +60,7 @@
 			<description>You can take the Dash action or the Disengage action.</description>
 		</sheet>
 	</element>
-	<element name="Vampiric Connection" type="Feat Feature" source="Astarion’s Book of Hungers" id="ID_WOTC_ABH_FEAT_FEATURE_VAMPIRES_PLAYTHING_VAMPIRIC_CONNECTION">
+	<element name="Vampiric Connection" type="Feat Feature" source="Astarionâ€™s Book of Hungers" id="ID_WOTC_ABH_FEAT_FEATURE_VAMPIRES_PLAYTHING_VAMPIRIC_CONNECTION">
 		<compendium display="false" />
 		<supports>Vampiric Connection</supports>
 		<description>
@@ -71,7 +71,7 @@
 		</sheet>
 	</element>
 
-	<element name="Vampire Hunter" type="Feat" source="Astarion’s Book of Hungers" id="ID_WOTC_ABH_FEAT_VAMPIRE_HUNTER">
+	<element name="Vampire Hunter" type="Feat" source="Astarionâ€™s Book of Hungers" id="ID_WOTC_ABH_FEAT_VAMPIRE_HUNTER">
 		<supports>Origin</supports>
 		<prerequisite>Origin Feat</prerequisite>
 		<description>
@@ -88,7 +88,7 @@
 			<select type="Feat Feature" name="Vitality Ward" supports="Vitality Ward" default="ID_WOTC_ABH_FEAT_FEATURE_VAMPIRE_HUNTER_VITALITY_WARD"/>
 		</rules>
 	</element>
-	<element name="Adroit Escape" type="Feat Feature" source="Astarion’s Book of Hungers" id="ID_WOTC_ABH_FEAT_FEATURE_VAMPIRE_HUNTER_ADROIT_ESCAPE">
+	<element name="Adroit Escape" type="Feat Feature" source="Astarionâ€™s Book of Hungers" id="ID_WOTC_ABH_FEAT_FEATURE_VAMPIRE_HUNTER_ADROIT_ESCAPE">
 		<compendium display="false" />
 		<supports>Adroit Escape</supports>
 		<description>
@@ -98,7 +98,7 @@
 			<description>You have Advantage on checks to escape from nonmagical restraints or the Grappled condition.</description>
 		</sheet>
 	</element>
-	<element name="Vitality Ward" type="Feat Feature" source="Astarion’s Book of Hungers" id="ID_WOTC_ABH_FEAT_FEATURE_VAMPIRE_HUNTER_VITALITY_WARD">
+	<element name="Vitality Ward" type="Feat Feature" source="Astarionâ€™s Book of Hungers" id="ID_WOTC_ABH_FEAT_FEATURE_VAMPIRE_HUNTER_VITALITY_WARD">
 		<compendium display="false" />
 		<supports>Vitality Ward</supports>
 		<description>
@@ -110,3 +110,4 @@
 	</element>
 
 </elements>
+

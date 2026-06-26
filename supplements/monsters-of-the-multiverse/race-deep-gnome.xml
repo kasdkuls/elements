@@ -1,9 +1,9 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Deep Gnome</name>
 		<update version="0.0.2">
-			<file name="race-deep-gnome.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/monsters-of-the-multiverse/race-deep-gnome.xml" />
+			<file name="race-deep-gnome.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/monsters-of-the-multiverse/race-deep-gnome.xml" />
 		</update>
 	</info>
 
@@ -109,3 +109,4 @@
 		</sheet>
 	</element>
 </elements>
+

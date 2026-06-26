@@ -1,15 +1,15 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>General Category Feats</name>
-		<description>General Feats from Forgotten Realms: Heroes of Faerûn.</description>
+		<description>General Feats from Forgotten Realms: Heroes of FaerÃ»n.</description>
 		<author url="https://dndstore.wizards.com/us/en/product/1246485/heroes-of-faerun">Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="feats-general.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/forgotten-realms-heroes-of-faerun/feats/feats-general.xml" />
+			<file name="feats-general.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/forgotten-realms-heroes-of-faerun/feats/feats-general.xml" />
 		</update>
 	</info>
 
-	<element name="Cold Caster" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_COLD_CASTER">
+	<element name="Cold Caster" type="Feat" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_COLD_CASTER">
 		<requirements>[level:4]</requirements>
 		<supports>General</supports>
 		<prerequisite>Level 4+</prerequisite>
@@ -17,8 +17,8 @@
 			<p class="flavor">General Feat (Prerequisite: Level 4+)</p>
 			<p>You gain the following benefits.</p>
 			<p class="indent"><b><i>Ability Score Increase.</i></b> Increase your Intelligence, Wisdom, or Charisma score by 1, to a maximum of 20.</p>
-			<p class="indent"><b><i>Cantrip.</i></b> You learn the <i>Ray of Frost</i> cantrip. If you already know it, you learn a different Wizard cantrip of your choice. The spell’s spellcasting ability is the ability increased by this feat.</p>
-			<p class="indent"><b><i>Frostbite.</i></b> Once per turn when you hit a creature with an attack roll and deal Cold damage, you can temporarily negate the creature’s defenses. The creature subtracts 1d4 from the next saving throw it makes before the end of your next turn.</p>
+			<p class="indent"><b><i>Cantrip.</i></b> You learn the <i>Ray of Frost</i> cantrip. If you already know it, you learn a different Wizard cantrip of your choice. The spellâ€™s spellcasting ability is the ability increased by this feat.</p>
+			<p class="indent"><b><i>Frostbite.</i></b> Once per turn when you hit a creature with an attack roll and deal Cold damage, you can temporarily negate the creatureâ€™s defenses. The creature subtracts 1d4 from the next saving throw it makes before the end of your next turn.</p>
 			<div class="reference">
 				<div element="ID_WOTC_PHB24_SPELL_RAY_OF_FROST" />
 			</div>
@@ -29,7 +29,7 @@
 			<select type="Spell" name="Cantrip (Cold Caster)" supports="0,Wizard" default="ID_WOTC_PHB24_SPELL_RAY_OF_FROST" alt="Cold Caster" />
 		</rules>
 	</element>
-	<element name="Intelligence" type="Feat Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_FEATURE_COLD_CASTER_INTELLIGENCE">
+	<element name="Intelligence" type="Feat Feature" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_FEATURE_COLD_CASTER_INTELLIGENCE">
 		<compendium display="false" />
 		<supports>Cold Caster</supports>
 		<description>
@@ -42,7 +42,7 @@
 			<stat name="intelligence" value="1" alt="Cold Caster" />
 		</rules>
 	</element>
-	<element name="Wisdom" type="Feat Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_FEATURE_COLD_CASTER_WISDOM">
+	<element name="Wisdom" type="Feat Feature" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_FEATURE_COLD_CASTER_WISDOM">
 		<compendium display="false" />
 		<supports>Cold Caster</supports>
 		<description>
@@ -55,7 +55,7 @@
 			<stat name="wisdom" value="1" alt="Cold Caster" />
 		</rules>
 	</element>
-	<element name="Charisma" type="Feat Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_FEATURE_COLD_CASTER_CHARISMA">
+	<element name="Charisma" type="Feat Feature" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_FEATURE_COLD_CASTER_CHARISMA">
 		<compendium display="false" />
 		<supports>Cold Caster</supports>
 		<description>
@@ -69,7 +69,7 @@
 		</rules>
 	</element>
 
-	<element name="Dragonscarred" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_DRAGONSCARRED">
+	<element name="Dragonscarred" type="Feat" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_DRAGONSCARRED">
 		<requirements>[level:4],ID_WOTC_FRHOF_FEAT_CULT_OF_THE_DRAGON_INITIATE</requirements>
 		<supports>General</supports>
 		<prerequisite>Level 4+, Cult of the Dragon Initiate Feat</prerequisite>
@@ -78,13 +78,13 @@
 			<p>You gain the following benefits.</p>
 			<p class="indent"><b><i>Ability Score Increase.</i></b> Increase your Constitution or Charisma score by 1, to a maximum of 20.</p>
 			<p class="indent"><b><i>Damage Resistance.</i></b> When you gain this feat, choose Acid, Cold, Fire, Lightning, or Poison. You have Resistance to the chosen damage type.</p>
-			<p class="indent"><b><i>Fearsome Power.</i></b> When you deal damage to a creature as part of the Attack or Magic action on your turn, you can use the Dragon’s Terror benefit of the Cult of the Dragon Initiate feat as a Bonus Action this turn.</p>
+			<p class="indent"><b><i>Fearsome Power.</i></b> When you deal damage to a creature as part of the Attack or Magic action on your turn, you can use the Dragonâ€™s Terror benefit of the Cult of the Dragon Initiate feat as a Bonus Action this turn.</p>
 			<div class="reference">
 				<div element="ID_WOTC_FRHOF_FEAT_FEATURE_CULT_OF_THE_DRAGON_INITIATE_DRAGONS_TERROR" />
 			</div>
 		</description>
 		<sheet>
-			<description>When you deal damage to a creature as part of the Attack or Magic action on your turn, you can use Dragon’s Terror as a Bonus Action this turn.</description>
+			<description>When you deal damage to a creature as part of the Attack or Magic action on your turn, you can use Dragonâ€™s Terror as a Bonus Action this turn.</description>
 		</sheet>
 		<rules>
 			<select type="Ability Score Improvement" name="Ability Score Increase (Dragonscarred)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CONSTITUTION|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
@@ -92,7 +92,7 @@
 		</rules>
 	</element>
 
-	<element name="Enclave Magic" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_ENCLAVE_MAGIC">
+	<element name="Enclave Magic" type="Feat" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_ENCLAVE_MAGIC">
 		<requirements>[level:4],ID_WOTC_FRHOF_FEAT_EMERALD_ENCLAVE_FLEDGLING</requirements>
 		<supports>General</supports>
 		<prerequisite>Level 4+, Emerald Enclave Fledgling Feat</prerequisite>
@@ -101,7 +101,7 @@
 			<p>You gain the following benefits.</p>
 			<p class="indent"><b><i>Ability Score Increase.</i></b> Increase your Intelligence, Wisdom, or Charisma score by 1, to a maximum of 20.</p>
 			<p class="indent"><b><i>Friend to Animals.</i></b> You have Advantage on ability checks when taking the Influence action with Beasts.</p>
-			<p class="indent"><b><i>Two Hearts, One Mind.</i></b> You always have the <i>Beast Sense</i> spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. When you cast it without a spell slot using this feature, it doesn’t require Concentration. You can also cast the spell using any spell slots you have of the appropriate level. The spell’s spellcasting ability is the ability increased by this feat.</p>
+			<p class="indent"><b><i>Two Hearts, One Mind.</i></b> You always have the <i>Beast Sense</i> spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. When you cast it without a spell slot using this feature, it doesnâ€™t require Concentration. You can also cast the spell using any spell slots you have of the appropriate level. The spellâ€™s spellcasting ability is the ability increased by this feat.</p>
 			<div class="reference">
 				<div element="ID_WOTC_PHB24_SPELL_BEAST_SENSE" />
 			</div>
@@ -114,47 +114,47 @@
 			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BEAST_SENSE" alt="Enclave Magic"/>
 		</rules>
 	</element>
-	<element name="Intelligence" type="Feat Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_FEATURE_ENCLAVE_MAGIC_INTELLIGENCE">
+	<element name="Intelligence" type="Feat Feature" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_FEATURE_ENCLAVE_MAGIC_INTELLIGENCE">
 		<compendium display="false" />
 		<supports>Enclave Magic</supports>
 		<description>
 			<p>Increase your Intelligence by 1, to a maximum of 20.</p>
 		</description>
 		<sheet alt="Two Hearts, One Mind" usage="1/Long Rest">
-			<description>You always have the Beast Sense spell prepared, and can cast it once without a spell slot. When you cast it without a spell slot using this feature, it doesn’t require Concentration. You can also cast the spell using any spell slots you have of the appropriate level. The spell’s spellcasting ability is Intelligence.</description>
+			<description>You always have the Beast Sense spell prepared, and can cast it once without a spell slot. When you cast it without a spell slot using this feature, it doesnâ€™t require Concentration. You can also cast the spell using any spell slots you have of the appropriate level. The spellâ€™s spellcasting ability is Intelligence.</description>
 		</sheet>
 		<rules>
 			<stat name="intelligence" value="1" alt="Enclave Magic" />
 		</rules>
 	</element>
-	<element name="Wisdom" type="Feat Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_FEATURE_ENCLAVE_MAGIC_WISDOM">
+	<element name="Wisdom" type="Feat Feature" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_FEATURE_ENCLAVE_MAGIC_WISDOM">
 		<compendium display="false" />
 		<supports>Enclave Magic</supports>
 		<description>
 			<p>Increase your Wisdom by 1, to a maximum of 20.</p>
 		</description>
 		<sheet alt="Two Hearts, One Mind" usage="1/Long Rest">
-			<description>You always have the Beast Sense spell prepared, and can cast it once without a spell slot. When you cast it without a spell slot using this feature, it doesn’t require Concentration. You can also cast the spell using any spell slots you have of the appropriate level. The spell’s spellcasting ability is Wisdom.</description>
+			<description>You always have the Beast Sense spell prepared, and can cast it once without a spell slot. When you cast it without a spell slot using this feature, it doesnâ€™t require Concentration. You can also cast the spell using any spell slots you have of the appropriate level. The spellâ€™s spellcasting ability is Wisdom.</description>
 		</sheet>
 		<rules>
 			<stat name="wisdom" value="1" alt="Enclave Magic" />
 		</rules>
 	</element>
-	<element name="Charisma" type="Feat Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_FEATURE_ENCLAVE_MAGIC_CHARISMA">
+	<element name="Charisma" type="Feat Feature" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_FEATURE_ENCLAVE_MAGIC_CHARISMA">
 		<compendium display="false" />
 		<supports>Enclave Magic</supports>
 		<description>
 			<p>Increase your Charisma by 1, to a maximum of 20.</p>
 		</description>
 		<sheet alt="Two Hearts, One Mind" usage="1/Long Rest">
-			<description>You always have the Beast Sense spell prepared, and can cast it once without a spell slot. When you cast it without a spell slot using this feature, it doesn’t require Concentration. You can also cast the spell using any spell slots you have of the appropriate level. The spell’s spellcasting ability is Charisma.</description>
+			<description>You always have the Beast Sense spell prepared, and can cast it once without a spell slot. When you cast it without a spell slot using this feature, it doesnâ€™t require Concentration. You can also cast the spell using any spell slots you have of the appropriate level. The spellâ€™s spellcasting ability is Charisma.</description>
 		</sheet>
 		<rules>
 			<stat name="charisma" value="1" alt="Enclave Magic" />
 		</rules>
 	</element>
 
-	<element name="Fairy Trickster" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_FAIRY_TRICKSTER">
+	<element name="Fairy Trickster" type="Feat" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_FAIRY_TRICKSTER">
 		<requirements>[level:4]</requirements>
 		<supports>General</supports>
 		<prerequisite>Level 4+</prerequisite>
@@ -162,18 +162,18 @@
 			<p class="flavor">General Feat (Prerequisite: Level 4+)</p>
 			<p>You gain the following benefits.</p>
 			<p class="indent"><b><i>Ability Score Increase.</i></b> Increase your Dexterity or Charisma ability score by 1, to a maximum of 20.</p>
-			<p class="indent"><b><i>Faerie Trod Trotter.</i></b> When you take the Disengage action on your turn, Difficult Terrain doesn’t cost you extra movement for the rest of that turn.</p>
+			<p class="indent"><b><i>Faerie Trod Trotter.</i></b> When you take the Disengage action on your turn, Difficult Terrain doesnâ€™t cost you extra movement for the rest of that turn.</p>
 			<p class="indent"><b><i>Flustering Strike.</i></b> When you hit a creature with an attack roll, you can attempt to fluster the target. The target must succeed on a Wisdom saving throw (DC 8 plus the ability modifier of the score increased by this feat and your Proficiency Bonus) or have Disadvantage on saving throws until the end of your next turn.</p>
 			<p class="indent">You can use this benefit a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.</p>
 		</description>
 		<sheet>
-			<description>When you take the Disengage action on your turn, Difficult Terrain doesn’t cost you extra movement for the rest of that turn.</description>
+			<description>When you take the Disengage action on your turn, Difficult Terrain doesnâ€™t cost you extra movement for the rest of that turn.</description>
 		</sheet>
 		<rules>
 			<select type="Feat Feature" name="Ability Score Increase (Fairy Trickster)" supports="Fairy Trickster" />
 		</rules>
 	</element>
-	<element name="Dexterity" type="Feat Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_FEATURE_FAIRY_TRICKSTER_DEXTERITY">
+	<element name="Dexterity" type="Feat Feature" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_FEATURE_FAIRY_TRICKSTER_DEXTERITY">
 		<compendium display="false" />
 		<supports>Fairy Trickster</supports>
 		<description>
@@ -189,7 +189,7 @@
 			<stat name="flustering strike:dc" value="dexterity" />
 		</rules>
 	</element>
-	<element name="Charisma" type="Feat Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_FEATURE_FAIRY_TRICKSTER_CHARISMA">
+	<element name="Charisma" type="Feat Feature" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_FEATURE_FAIRY_TRICKSTER_CHARISMA">
 		<compendium display="false" />
 		<supports>Fairy Trickster</supports>
 		<description>
@@ -206,7 +206,7 @@
 		</rules>
 	</element>
 
-	<element name="Genie Magic" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_GENIE_MAGIC">
+	<element name="Genie Magic" type="Feat" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_GENIE_MAGIC">
 		<requirements>[level:4]</requirements>
 		<supports>General</supports>
 		<prerequisite>Level 4+</prerequisite>
@@ -214,7 +214,7 @@
 			<p class="flavor">General Feat (Prerequisite: Level 4+)</p>
 			<p>You gain the following benefits.</p>
 			<p class="indent"><b><i>Ability Score Increase.</i></b> Increase your Intelligence, Wisdom, or Charisma score by 1, to a maximum of 20.</p>
-			<p class="indent"><b><i>Wish Magic.</i></b> As a Magic action, you can cast a level 1 spell of your choice from the Sorcerer spell list that has a casting time of an action. Once you use this benefit, you can’t do so again until you finish a Long Rest. The spell’s spellcasting ability is the ability increased by this feat.</p>
+			<p class="indent"><b><i>Wish Magic.</i></b> As a Magic action, you can cast a level 1 spell of your choice from the Sorcerer spell list that has a casting time of an action. Once you use this benefit, you canâ€™t do so again until you finish a Long Rest. The spellâ€™s spellcasting ability is the ability increased by this feat.</p>
 			<p class="indent">When you reach level 11, the spell you cast with this feat is cast as though using a level 2 spell slot. When you reach level 17, the spell is cast as though using a level 3 spell slot.</p>
 		</description>
 		<sheet display="false"/>
@@ -222,7 +222,7 @@
 			<select type="Feat Feature" name="Ability Score Increase (Genie Magic)" supports="Genie Magic" />
 		</rules>
 	</element>
-	<element name="Intelligence" type="Feat Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_FEATURE_GENIE_MAGIC_INTELLIGENCE">
+	<element name="Intelligence" type="Feat Feature" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_FEATURE_GENIE_MAGIC_INTELLIGENCE">
 		<compendium display="false" />
 		<supports>Genie Magic</supports>
 		<description>
@@ -237,7 +237,7 @@
 			<stat name="intelligence" value="1" alt="Genie Magic" />
 		</rules>
 	</element>
-	<element name="Wisdom" type="Feat Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_FEATURE_GENIE_MAGIC_WISDOM">
+	<element name="Wisdom" type="Feat Feature" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_FEATURE_GENIE_MAGIC_WISDOM">
 		<compendium display="false" />
 		<supports>Genie Magic</supports>
 		<description>
@@ -252,7 +252,7 @@
 			<stat name="wisdom" value="1" alt="Genie Magic" />
 		</rules>
 	</element>
-	<element name="Charisma" type="Feat Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_FEATURE_GENIE_MAGIC_CHARISMA">
+	<element name="Charisma" type="Feat Feature" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_FEATURE_GENIE_MAGIC_CHARISMA">
 		<compendium display="false" />
 		<supports>Genie Magic</supports>
 		<description>
@@ -268,7 +268,7 @@
 		</rules>
 	</element>
 
-	<element name="Harper Teamwork" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_HARPER_TEAMWORK">
+	<element name="Harper Teamwork" type="Feat" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_HARPER_TEAMWORK">
 		<requirements>[level:4],ID_WOTC_FRHOF_FEAT_HARPER_AGENT</requirements>
 		<supports>General</supports>
 		<prerequisite>Level 4+, Harper Agent Feat</prerequisite>
@@ -276,11 +276,11 @@
 			<p class="flavor">General Feat (Prerequisite: Level 4+, Harper Agent Feat )</p>
 			<p>You gain the following benefits.</p>
 			<p class="indent"><b><i>Ability Score Increase.</i></b> Increase your Dexterity or Charisma ability score by 1, to a maximum of 20.</p>
-			<p class="indent"><b><i>Withering Wordplay.</i></b> When you take the Help action to assist an ally’s attack roll against an enemy, that enemy also has Disadvantage on the first saving throw it makes before the start of your next turn.</p>
+			<p class="indent"><b><i>Withering Wordplay.</i></b> When you take the Help action to assist an allyâ€™s attack roll against an enemy, that enemy also has Disadvantage on the first saving throw it makes before the start of your next turn.</p>
 			<p class="indent"><b><i>Inspiring Willpower.</i></b> If you succeed on a saving throw to end the Frightened or Paralyzed condition on yourself, you can choose one ally you can see within 30 feet of yourself that has the same condition. That condition immediately ends for that ally.</p>
 		</description>
 		<sheet>
-			<description>When you take the Help action to assist an ally’s attack roll against an enemy, that enemy also has Disadvantage on the first saving throw it makes before the start of your next turn. &#13;
+			<description>When you take the Help action to assist an allyâ€™s attack roll against an enemy, that enemy also has Disadvantage on the first saving throw it makes before the start of your next turn. &#13;
 			Additionally, if you succeed on a saving throw to end the Frightened or Paralyzed condition on yourself, you can choose one ally you can see within 30 feet of yourself that has the same condition. That condition immediately ends for that ally.</description>
 		</sheet>
 		<rules>
@@ -288,20 +288,20 @@
 		</rules>
 	</element>
 
-	<element name="Lordly Resolve" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_LORDLY_RESOLVE">
+	<element name="Lordly Resolve" type="Feat" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_LORDLY_RESOLVE">
 		<requirements>[level:4],ID_WOTC_FRHOF_FEAT_LORDS_ALLIANCE_AGENT</requirements>
 		<supports>General</supports>
 		<prerequisite>Level 4+, Lords' Alliance Agent Feat</prerequisite>
 		<description>
-			<p class="flavor">General Feat (Prerequisite: Level 4+, Lords’ Alliance Agent Feat)</p>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Lordsâ€™ Alliance Agent Feat)</p>
 			<p>You gain the following benefits.</p>
 			<p class="indent"><b><i>Ability Score Increase.</i></b> Increase your Strength or Charisma score by 1, to a maximum of 20.</p>
-			<p class="indent"><b><i>Standard Bearer.</i></b> As a Bonus Action, choose up to three creatures within 60 feet of yourself that can see you. Each target can immediately take a Reaction to right itself and end the Prone condition, provided its Speed isn’t 0.</p>
-			<p class="indent">Additionally, you bolster the targets’ resolve, which lasts for 1 minute or until you have the Incapacitated condition. While bolstered, a target can’t be possessed or gain the Charmed or Frightened condition; if a target is already possessed, Charmed, or Frightened, the target has Advantage on any new saving throw against the relevant effect.</p>
-			<p class="indent">Once you use this benefit, you can’t do so again until you finish a Long Rest.</p>
+			<p class="indent"><b><i>Standard Bearer.</i></b> As a Bonus Action, choose up to three creatures within 60 feet of yourself that can see you. Each target can immediately take a Reaction to right itself and end the Prone condition, provided its Speed isnâ€™t 0.</p>
+			<p class="indent">Additionally, you bolster the targetsâ€™ resolve, which lasts for 1 minute or until you have the Incapacitated condition. While bolstered, a target canâ€™t be possessed or gain the Charmed or Frightened condition; if a target is already possessed, Charmed, or Frightened, the target has Advantage on any new saving throw against the relevant effect.</p>
+			<p class="indent">Once you use this benefit, you canâ€™t do so again until you finish a Long Rest.</p>
 		</description>
 		<sheet action="Bonus Action" usage="1/Long Rest">
-			<description>Choose up to 3 creatures within 60 feet of yourself that can see you. Each target can immediately take a Reaction to end the Prone condition, provided its Speed isn’t 0.&#13;
+			<description>Choose up to 3 creatures within 60 feet of yourself that can see you. Each target can immediately take a Reaction to end the Prone condition, provided its Speed isnâ€™t 0.&#13;
 			Additionally, for 1 minute or until you have the Incapacitated condition, each target can't be possessed or gain the Charmed or Frightened condition; if they are already possessed, Charmed, or Frightened, they have Advantage on any new saving throws against the relevant effect.</description>
 		</sheet>
 		<rules>
@@ -309,7 +309,7 @@
 		</rules>
 	</element>
 
-	<element name="Mythal Touched" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_MYTHAL_TOUCHED">
+	<element name="Mythal Touched" type="Feat" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_MYTHAL_TOUCHED">
 		<requirements>[level:4]</requirements>
 		<supports>General</supports>
 		<prerequisite>Level 4+</prerequisite>
@@ -325,12 +325,12 @@
 					<tr><td class="col-10">1d20</td><td class="left">Effect</td></tr>
 				</thead>
 				<tr><td>1-2</td><td class="left">You and each creature within 15 feet of you make a Dexterity saving throw, taking Force damage equal to 1d8 times the level of the triggering spell on a failed save or half as much damage on a successful one.</td></tr>
-				<tr><td>3-7</td><td class="left">You and the triggering spell’s caster form a telepathic link for 1 hour.</td></tr>
+				<tr><td>3-7</td><td class="left">You and the triggering spellâ€™s caster form a telepathic link for 1 hour.</td></tr>
 				<tr><td>8-10</td><td class="left">Gravity is reversed in a 15-foot-radius, 60-foot-tall Cylinder centered on you for 1 minute, per the <i>Reverse Gravity</i> spell.</td></tr>
-				<tr><td>11-13</td><td class="left">You and the triggering spell’s caster each make a Constitution saving throw. On a failed save, the creature has the Stunned condition until the end of its next turn.</td></tr>
+				<tr><td>11-13</td><td class="left">You and the triggering spellâ€™s caster each make a Constitution saving throw. On a failed save, the creature has the Stunned condition until the end of its next turn.</td></tr>
 				<tr><td>14-17</td><td class="left">You gain a +2 bonus to AC for 1 minute, potentially turning the triggering spell into a miss if it was a spell attack.</td></tr>
-				<tr><td>18-19</td><td class="left">Any flammable, nonmagical object within 10 feet of the triggering spell’s caster that isn’t being worn or carried by another creature bursts into flame, takes 1d4 Fire damage, and is <i>Burning</i>.</td></tr>
-				<tr><td>20</td><td class="left">The triggering spell dissipates with no effect, and the action, Bonus Action, or Reaction used to cast it is wasted. If that spell was cast with a spell slot, the slot isn’t expended.</td></tr>
+				<tr><td>18-19</td><td class="left">Any flammable, nonmagical object within 10 feet of the triggering spellâ€™s caster that isnâ€™t being worn or carried by another creature bursts into flame, takes 1d4 Fire damage, and is <i>Burning</i>.</td></tr>
+				<tr><td>20</td><td class="left">The triggering spell dissipates with no effect, and the action, Bonus Action, or Reaction used to cast it is wasted. If that spell was cast with a spell slot, the slot isnâ€™t expended.</td></tr>
 			</table>
 		</description>
 		<sheet action="Reaction" usage="{{proficiency}}/Long Rest">
@@ -340,7 +340,7 @@
 			<select type="Feat Feature" name="Ability Score Increase (Mythal Touched)" supports="Mythal Touched" />
 		</rules>
 	</element>
-	<element name="Intelligence" type="Feat Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_FEATURE_MYTHAL_TOUCHED_INTELLIGENCE">
+	<element name="Intelligence" type="Feat Feature" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_FEATURE_MYTHAL_TOUCHED_INTELLIGENCE">
 		<compendium display="false" />
 		<supports>Mythal Touched</supports>
 		<description>
@@ -354,7 +354,7 @@
 			<stat name="mythal touched:dc" value="intelligence" />
 		</rules>
 	</element>
-	<element name="Wisdom" type="Feat Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_FEATURE_MYTHAL_TOUCHED_WISDOM">
+	<element name="Wisdom" type="Feat Feature" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_FEATURE_MYTHAL_TOUCHED_WISDOM">
 		<compendium display="false" />
 		<supports>Mythal Touched</supports>
 		<description>
@@ -368,7 +368,7 @@
 			<stat name="mythal touched:dc" value="wisdom" />
 		</rules>
 	</element>
-	<element name="Charisma" type="Feat Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_FEATURE_MYTHAL_TOUCHED_CHARISMA">
+	<element name="Charisma" type="Feat Feature" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_FEATURE_MYTHAL_TOUCHED_CHARISMA">
 		<compendium display="false" />
 		<supports>Mythal Touched</supports>
 		<description>
@@ -383,7 +383,7 @@
 		</rules>
 	</element>
 
-	<element name="Order's Resilience" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_ORDERS_RESILIENCE">
+	<element name="Order's Resilience" type="Feat" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_ORDERS_RESILIENCE">
 		<requirements>[level:4],ID_WOTC_FRHOF_FEAT_TYRO_OF_THE_GAUNTLET</requirements>
 		<supports>General</supports>
 		<prerequisite>Level 4+, Tyro of the Gauntlet Feat</prerequisite>
@@ -392,7 +392,7 @@
 			<p>You gain the following benefits.</p>
 			<p class="indent"><b><i>Ability Score Increase.</i></b> Increase your Strength, Wisdom, or Charisma score by 1, to a maximum of 20.</p>
 			<p class="indent"><b><i>Resurge.</i></b> When you have the Prone condition, you can right yourself with only 5 feet of movement.</p>
-			<p class="indent"><b><i>Stronger Together.</i></b> If you are within 5 feet of an ally that doesn’t have the Incapacitated condition, you and that ally have Advantage on Strength saving throws. You can’t use this benefit while you have the Incapacitated condition.</p>
+			<p class="indent"><b><i>Stronger Together.</i></b> If you are within 5 feet of an ally that doesnâ€™t have the Incapacitated condition, you and that ally have Advantage on Strength saving throws. You canâ€™t use this benefit while you have the Incapacitated condition.</p>
 		</description>
 		<sheet>
 			<description>When you have the Prone condition, you can right yourself with only 5 feet of movement.&#13;
@@ -403,7 +403,7 @@
 		</rules>
 	</element>
 
-	<element name="Purple Dragon Commandant" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_PURPLE_DRAGON_COMMANDANT">
+	<element name="Purple Dragon Commandant" type="Feat" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_PURPLE_DRAGON_COMMANDANT">
 		<requirements>[level:4],ID_WOTC_FRHOF_PURPLE_DRAGON_ROOK</requirements>
 		<supports>General</supports>
 		<prerequisite>Level 4+, Purple Dragon Rook Feat</prerequisite>
@@ -421,7 +421,7 @@
 			<select type="Feat Feature" name="Ability Score Increase (Purple Dragon Commandant)" supports="Purple Dragon Commandant" />
 		</rules>
 	</element>
-	<element name="Strength" type="Feat Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_FEATURE_PURPLE_DRAGON_COMMANDANT_STRENGTH">
+	<element name="Strength" type="Feat Feature" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_FEATURE_PURPLE_DRAGON_COMMANDANT_STRENGTH">
 		<compendium display="false" />
 		<supports>Purple Dragon Commandant</supports>
 		<description>
@@ -434,7 +434,7 @@
 			<stat name="strength" value="1" alt="Purple Dragon Commandant" />
 		</rules>
 	</element>
-	<element name="Dexterity" type="Feat Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_FEATURE_PURPLE_DRAGON_COMMANDANT_DEXTERITY">
+	<element name="Dexterity" type="Feat Feature" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_FEATURE_PURPLE_DRAGON_COMMANDANT_DEXTERITY">
 		<compendium display="false" />
 		<supports>Purple Dragon Commandant</supports>
 		<description>
@@ -448,7 +448,7 @@
 		</rules>
 	</element>
 
-	<element name="Spellfire Adept" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_SPELLFIRE_ADEPT">
+	<element name="Spellfire Adept" type="Feat" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_SPELLFIRE_ADEPT">
 		<requirements>[level:4],ID_WOTC_FRHOF_FEAT_SPELLFIRE_SPARK</requirements>
 		<supports>General</supports>
 		<prerequisite>Level 4+, Spellfire Spark Feat</prerequisite>
@@ -466,7 +466,7 @@
 			<select type="Feat Feature" name="Ability Score Increase (Spellfire Adept)" supports="Spellfire Adept" />
 		</rules>
 	</element>
-	<element name="Intelligence" type="Feat Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_FEATURE_SPELLFIRE_ADEPT_INTELLIGENCE">
+	<element name="Intelligence" type="Feat Feature" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_FEATURE_SPELLFIRE_ADEPT_INTELLIGENCE">
 		<compendium display="false" />
 		<supports>Spellfire Adept</supports>
 		<description>
@@ -479,7 +479,7 @@
 			<stat name="intelligence" value="1" alt="Spellfire Adept" />
 		</rules>
 	</element>
-	<element name="Wisdom" type="Feat Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_FEATURE_SPELLFIRE_ADEPT_WISDOM">
+	<element name="Wisdom" type="Feat Feature" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_FEATURE_SPELLFIRE_ADEPT_WISDOM">
 		<compendium display="false" />
 		<supports>Spellfire Adept</supports>
 		<description>
@@ -492,7 +492,7 @@
 			<stat name="wisdom" value="1" alt="Spellfire Adept" />
 		</rules>
 	</element>
-	<element name="Charisma" type="Feat Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_FEATURE_SPELLFIRE_ADEPT_CHARISMA">
+	<element name="Charisma" type="Feat Feature" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_FEATURE_SPELLFIRE_ADEPT_CHARISMA">
 		<compendium display="false" />
 		<supports>Spellfire Adept</supports>
 		<description>
@@ -506,7 +506,7 @@
 		</rules>
 	</element>
 
-	<element name="Street Justice" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_STREET_JUSTICE">
+	<element name="Street Justice" type="Feat" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_STREET_JUSTICE">
 		<requirements>[level:4]</requirements>
 		<supports>General</supports>
 		<prerequisite>Level 4+</prerequisite>
@@ -516,7 +516,7 @@
 			<p class="indent"><b><i>Ability Score Increase.</i></b> Increase your Strength, or Dexterity score by 1, to a maximum of 20.</p>
 			<p class="indent"><b><i>Headlock.</i></b> Your allies have Advantage on attack rolls against a creature Grappled by you.</p>
 			<p class="indent"><b><i>Sturdy Knot.</i></b> When you use Chain, Manacles, or Rope to bind a creature, add your Proficiency Bonus to the DC to escape or burst the Chain, Manacles, or Rope.</p>
-			<p class="indent"><b><i>Tough Talk.</i></b> A creature’s Hostile attitude doesn’t impose Disadvantage on your Charisma (Intimidation) checks to influence that creature.</p>
+			<p class="indent"><b><i>Tough Talk.</i></b> A creatureâ€™s Hostile attitude doesnâ€™t impose Disadvantage on your Charisma (Intimidation) checks to influence that creature.</p>
 		</description>
 		<sheet>
 			<description>Your allies have Advantage on attack rolls against creatures Grappled by you, and a creature's Hostile attitude doesn't impose Disadvantage on your Charisma (Intimidation) checks to influence it. &#13;
@@ -527,7 +527,7 @@
 		</rules>
 	</element>
 
-	<element name="Zhentarim Tactics" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_ZHENTARIM_TACTICS">
+	<element name="Zhentarim Tactics" type="Feat" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_ZHENTARIM_TACTICS">
 		<requirements>[level:4],ID_WOTC_FRHOF_FEAT_ZHENTARIM_RUFFIAN</requirements>
 		<supports>General</supports>
 		<prerequisite>Level 4+, Zhentarim Ruffian Feat</prerequisite>
@@ -549,3 +549,4 @@
 	</element>
 
 </elements>
+

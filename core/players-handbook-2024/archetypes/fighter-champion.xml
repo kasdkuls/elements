@@ -1,15 +1,15 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Champion</name>
-		<description>The Champion subclass from the Player’s Handbook 2024.</description>
+		<description>The Champion subclass from the Playerâ€™s Handbook 2024.</description>
 		<author url="https://dndstore.wizards.com/us/en/product/1001494/2024-player-s-handbook-digital-plus-physical-bundle">Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="fighter-champion.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/core/players-handbook-2024/archetypes/fighter-champion.xml" />
+			<file name="fighter-champion.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/core/players-handbook-2024/archetypes/fighter-champion.xml" />
 		</update>
 	</info>
 
-	<element name="Champion" type="Archetype" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FIGHTER_CHAMPION">
+	<element name="Champion" type="Archetype" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FIGHTER_CHAMPION">
 		<supports>Fighter Subclass</supports>
 		<description>
 			<p class="flavor">Pursue Physical Excellence in Combat</p>
@@ -32,17 +32,17 @@
 		</rules>
 	</element>
 
-	<element name="Level 3: Improved Critical" type="Archetype Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_FIGHTER_CHAMPION_IMPROVED_CRITICAL">
+	<element name="Level 3: Improved Critical" type="Archetype Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_FIGHTER_CHAMPION_IMPROVED_CRITICAL">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_FIGHTER_CHAMPION_IMPROVED_CRITICAL</requirements>
 		<description>
 			<p>Your attack rolls with weapons and Unarmed Strikes can score a Critical Hit on a roll of 19 or 20 on the d20.</p>
 		</description>
 		<sheet alt="Improved Critical">
-			<description>Your attack rolls with weapons and Unarmed Strikes can score a Critical Hit on a roll of 19–20.</description>
-			<description level="15">Your attack rolls with weapons and Unarmed Strikes can score a Critical Hit on a roll of 18–20.</description>
+			<description>Your attack rolls with weapons and Unarmed Strikes can score a Critical Hit on a roll of 19â€“20.</description>
+			<description level="15">Your attack rolls with weapons and Unarmed Strikes can score a Critical Hit on a roll of 18â€“20.</description>
 		</sheet>
 	</element>
-	<element name="Level 3: Remarkable Athlete" type="Archetype Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_FIGHTER_CHAMPION_REMARKABLE_ATHLETE">
+	<element name="Level 3: Remarkable Athlete" type="Archetype Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_FIGHTER_CHAMPION_REMARKABLE_ATHLETE">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_FIGHTER_CHAMPION_REMARKABLE_ATHLETE</requirements>
 		<description>
 			<p>Thanks to your athleticism, you have Advantage on Initiative rolls and Strength (Athletics) checks.</p>
@@ -56,7 +56,7 @@
 		</rules>
 	</element>
 
-	<element name="Level 7: Additional Fighting Style" type="Archetype Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_FIGHTER_CHAMPION_ADDITIONAL_FIGHTING_STYLE">
+	<element name="Level 7: Additional Fighting Style" type="Archetype Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_FIGHTER_CHAMPION_ADDITIONAL_FIGHTING_STYLE">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_FIGHTER_CHAMPION_ADDITIONAL_FIGHTING_STYLE</requirements>
 		<description>
 			<p>You gain another Fighting Style feat of your choice.</p>
@@ -67,7 +67,7 @@
 		</rules>
 	</element>
 
-	<element name="Level 10: Heroic Warrior" type="Archetype Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_FIGHTER_CHAMPION_HEROIC_WARRIOR">
+	<element name="Level 10: Heroic Warrior" type="Archetype Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_FIGHTER_CHAMPION_HEROIC_WARRIOR">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_FIGHTER_CHAMPION_HEROIC_WARRIOR</requirements>
 		<description>
 			<p>The thrill of battle drives you toward victory. During combat, you can give yourself Heroic Inspiration whenever you start your turn without it.</p>
@@ -77,19 +77,19 @@
 		</sheet>
 	</element>
 
-	<element name="Level 15: Superior Critical" type="Archetype Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_FIGHTER_CHAMPION_SUPERIOR_CRITICAL">
+	<element name="Level 15: Superior Critical" type="Archetype Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_FIGHTER_CHAMPION_SUPERIOR_CRITICAL">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_FIGHTER_CHAMPION_SUPERIOR_CRITICAL</requirements>
 		<description>
-			<p>Your attack rolls with weapons and Unarmed Strikes can now score a Critical Hit on a roll of 18–20 on the d20.</p>
+			<p>Your attack rolls with weapons and Unarmed Strikes can now score a Critical Hit on a roll of 18â€“20 on the d20.</p>
 		</description>
 		<sheet display="false" />
 	</element>
 
-	<element name="Level 18: Survivor" type="Archetype Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_FIGHTER_CHAMPION_SURVIVOR">
+	<element name="Level 18: Survivor" type="Archetype Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_FIGHTER_CHAMPION_SURVIVOR">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_FIGHTER_CHAMPION_SURVIVOR</requirements>
 		<description>
 			<p>You attain the pinnacle of resilience in battle, giving you these benefits.</p>
-			<p class="indent"><em><strong>Defy Death.</strong></em> You have Advantage on Death Saving Throws. Moreover, when you roll 18–20 on a Death Saving Throw, you gain the benefit of rolling a 20 on it.</p>
+			<p class="indent"><em><strong>Defy Death.</strong></em> You have Advantage on Death Saving Throws. Moreover, when you roll 18â€“20 on a Death Saving Throw, you gain the benefit of rolling a 20 on it.</p>
 			<p class="indent"><em><strong>Heroic Rally.</strong></em> At the start of each of your turns, you regain Hit Points equal to 5 plus your Constitution modifier if you are Bloodied and have at least 1 Hit Point.</p>
 		</description>
 		<sheet alt="Survivor">
@@ -105,3 +105,4 @@
 	<element name="Superior Critical Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_FIGHTER_CHAMPION_SUPERIOR_CRITICAL" />
 	<element name="Survivor Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_FIGHTER_CHAMPION_SURVIVOR" />
 </elements>
+

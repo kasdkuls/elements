@@ -1,8 +1,8 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<update version="0.0.5">
-			<file name="orc.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/eberron-rising-from-the-last-war/races/orc.xml" />
+			<file name="orc.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/eberron-rising-from-the-last-war/races/orc.xml" />
 		</update>
 	</info>
 	
@@ -107,3 +107,4 @@
 		</rules>
 	</element>	
 </elements>
+

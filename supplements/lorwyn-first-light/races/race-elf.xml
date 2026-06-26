@@ -1,11 +1,11 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Elf (Lorwyn)</name>
 		<description>The Elf species from Lorwyn: First Light.</description>
 		<author url="https://marketplace.dndbeyond.com/category/DBU4HPAC7">Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="race-elf.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/lorwyn-first-light/races/race-elf.xml" />
+			<file name="race-elf.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/lorwyn-first-light/races/race-elf.xml" />
 		</update>
 	</info>
 	
@@ -19,11 +19,11 @@
 			<h4>In Shadowmoor</h4>
 			<p>Shadowmoor elves' horns are long, wavy, and covered with a rough, thorny texture. Their pointed ears are usually longer than those of their Lorwyn counterparts.</p>
 			<p class="indent">Like Lorwyn elves, Shadowmoor elves protect beauty, though a Shadowmoor elf's definition of "beautiful" can be abstract. Many of their kind believe beauty is gained or lost in accordance with one's actions; in particular, they consider heroism and self-sacrifice the highest forms of beauty.</p>
-			<p class="indent">Bloomseekers are Shadowmoor elves who study and explore Lorwyn. Each one carries a <i>Reliquary of Twilight</i>. Alongside Safewrights—Shadowmoor elves who venture across their realm in search of beautiful things—Bloomseekers are among the most trusted and revered members of their society.</p>
+			<p class="indent">Bloomseekers are Shadowmoor elves who study and explore Lorwyn. Each one carries a <i>Reliquary of Twilight</i>. Alongside Safewrightsâ€”Shadowmoor elves who venture across their realm in search of beautiful thingsâ€”Bloomseekers are among the most trusted and revered members of their society.</p>
 			<h5>ELF TRAITS</h5>
 			<ul class="unstyled" style="text-indent:-1em; margin-left:1em; margin-bottom:5px">
 				<li><strong>Creature Type:</strong> Humanoid</li>
-				<li><strong>Size:</strong> Medium (about 5–6 feet tall)</li>
+				<li><strong>Size:</strong> Medium (about 5â€“6 feet tall)</li>
 				<li><strong>Speed:</strong> 30 feet</li>
 			</ul>
 			<p>As an Elf, you have these special traits.</p>
@@ -32,7 +32,7 @@
 			<p class="indent">When you reach character levels 3 and 5, you learn a higher-level spell, as shown on the table. You always have that spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast the spell using any spell slots you have of the appropriate level. Intelligence, Wisdom, or Charisma is your spellcasting ability for the spells you cast with this trait (choose the ability when you select the lineage).</p>
 			<p class="indent"><strong><em>Fey Ancestry.</em></strong> You have Advantage on saving throws you make to avoid or end the Charmed condition.</p>
 			<p class="indent"><strong><em>Keen Senses.</em></strong> You have proficiency in the Insight, Perception, or Survival skill.</p>
-			<p class="indent"><strong><em>Trance.</em></strong> You don’t need to sleep, and magic can’t put you to sleep. You can finish a Long Rest in 4 hours if you spend those hours in a trancelike meditation, during which you retain consciousness.</p>
+			<p class="indent"><strong><em>Trance.</em></strong> You donâ€™t need to sleep, and magic canâ€™t put you to sleep. You can finish a Long Rest in 4 hours if you spend those hours in a trancelike meditation, during which you retain consciousness.</p>
 			<h5>Elven Lineage</h5>
 			<table>
 				<thead>
@@ -150,7 +150,7 @@
 		<description>
 			<p>Shadowmoor elves' horns are long, wavy, and covered with a rough, thorny texture. Their pointed ears are usually longer than those of their Lorwyn counterparts.</p>
 			<p class="indent">Like Lorwyn elves, Shadowmoor elves protect beauty, though a Shadowmoor elf's definition of "beautiful" can be abstract. Many of their kind believe beauty is gained or lost in accordance with one's actions; in particular, they consider heroism and self-sacrifice the highest forms of beauty.</p>
-			<p class="indent">Bloomseekers are Shadowmoor elves who study and explore Lorwyn. Each one carries a <i>Reliquary of Twilight</i>. Alongside Safewrights—Shadowmoor elves who venture across their realm in search of beautiful things—Bloomseekers are among the most trusted and revered members of their society.</p>
+			<p class="indent">Bloomseekers are Shadowmoor elves who study and explore Lorwyn. Each one carries a <i>Reliquary of Twilight</i>. Alongside Safewrightsâ€”Shadowmoor elves who venture across their realm in search of beautiful thingsâ€”Bloomseekers are among the most trusted and revered members of their society.</p>
 			<p>As a Shadowmoor Elf, the range of your Darkvision increases to 120 feet, and you learn the <i>Starry Wisp</i> cantrip.</p>
 			<p class="indent">Additionally, you learn the <i>Heroism</i> spell when you reach 3rd level, and the <i>Gentle Repose</i> spell once you reach 5th level. You can cast each of these spells once without a spell slot, and you regain the ability to cast them in this way when you finish a Long Rest. You can also cast these spells using any spell slots you have of the appropriate level.</p>
 		</description>
@@ -161,7 +161,7 @@
 			<select type="Racial Trait" name="Spellcasting Ability (Elven Lineage)" supports="ID_WOTC_LFL_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_SHADOWMOOR_INTELLIGENCE|ID_WOTC_LFL_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_SHADOWMOOR_WISDOM|ID_WOTC_LFL_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_SHADOWMOOR_CHARISMA" />
 		</rules>
 	</element>
-	<element name="Intelligence" type="Racial Trait" source="Player’s Handbook (2024)" id="ID_WOTC_LFL_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_SHADOWMOOR_INTELLIGENCE">
+	<element name="Intelligence" type="Racial Trait" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_LFL_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_SHADOWMOOR_INTELLIGENCE">
 		<compendium display="false" />
 		<description>
 			<p>Intelligence is your spellcasting ability for the spells you cast with Elven Lineage trait.</p>
@@ -177,7 +177,7 @@
 			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GENTLE_REPOSE" level="5" />
 		</rules>
 	</element>
-	<element name="Wisdom" type="Racial Trait" source="Player’s Handbook (2024)" id="ID_WOTC_LFL_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_SHADOWMOOR_WISDOM">
+	<element name="Wisdom" type="Racial Trait" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_LFL_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_SHADOWMOOR_WISDOM">
 		<compendium display="false" />
 		<description>
 			<p>Wisdom is your spellcasting ability for the spells you cast with Elven Lineage trait.</p>
@@ -193,7 +193,7 @@
 			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GENTLE_REPOSE" level="5" />
 		</rules>
 	</element>
-	<element name="Charisma" type="Racial Trait" source="Player’s Handbook (2024)" id="ID_WOTC_LFL_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_SHADOWMOOR_CHARISMA">
+	<element name="Charisma" type="Racial Trait" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_LFL_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_SHADOWMOOR_CHARISMA">
 		<compendium display="false" />
 		<description>
 			<p>Charisma is your spellcasting ability for the spells you cast with Elven Lineage trait.</p>
@@ -235,10 +235,10 @@
 	<element name="Trance" type="Racial Trait" source="Lorwyn: First Light" id="ID_WOTC_LFL_RACIAL_TRAIT_ELF_TRANCE">
 		<requirements>!ID_INTERNAL_LFL_RACIAL_TRAIT_REPLACEMENT_ELF_TRANCE</requirements>
 		<description>
-			<p>You don’t need to sleep, and magic can’t put you to sleep. You can finish a Long Rest in 4 hours if you spend those hours in a trancelike meditation, during which you retain consciousness.</p>
+			<p>You donâ€™t need to sleep, and magic canâ€™t put you to sleep. You can finish a Long Rest in 4 hours if you spend those hours in a trancelike meditation, during which you retain consciousness.</p>
 		</description>
 		<sheet>
-			<description>You don’t need to sleep, and magic can’t put you to sleep. You can finish a Long Rest in 4 hours if you spend those hours in a trancelike meditation, during which you retain consciousness.</description>
+			<description>You donâ€™t need to sleep, and magic canâ€™t put you to sleep. You can finish a Long Rest in 4 hours if you spend those hours in a trancelike meditation, during which you retain consciousness.</description>
 		</sheet>
 	</element>
 
@@ -249,3 +249,4 @@
 	<element name="Trance Replacement" type="Grants" source="Internal" id="ID_INTERNAL_LFL_RACIAL_TRAIT_REPLACEMENT_ELF_TRANCE" />
 
 </elements>
+

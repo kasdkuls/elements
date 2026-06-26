@@ -1,11 +1,11 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>General Feats</name>
 		<description>General Feats from Eberron: Forge of the Artificer.</description>
 		<author url="https://marketplace.dndbeyond.com/category/5147000?pid=DB5147000/">Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="feats-general.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/eberron-forge-of-the-artificer/feats/feats-general.xml" />
+			<file name="feats-general.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/eberron-forge-of-the-artificer/feats/feats-general.xml" />
 		</update>
 	</info>
 		
@@ -33,7 +33,7 @@
 		<compendium display="false" />
 		<supports>Aberrant Fortitude</supports>
 		<description>
-			<p>When you fail a Constitution saving throw, you can take a Reaction to roll 1d6 and add the number rolled to the save, potentially turning the failure into a success. Once you’ve used this benefit, you can’t use it again until you finish a Short Rest.</p>
+			<p>When you fail a Constitution saving throw, you can take a Reaction to roll 1d6 and add the number rolled to the save, potentially turning the failure into a success. Once youâ€™ve used this benefit, you canâ€™t use it again until you finish a Short Rest.</p>
 		</description>
 		<sheet alt="Greater Aberrant Fortitude" action="Reaction" usage="1/Short Rest">
 			<description>When you fail a Constitution saving throw, you can roll 1d6 and add the number rolled to the save, potentially turning the failure into a success.</description>
@@ -68,11 +68,11 @@
 			<p class="flavor">General Feat (Prerequisite: Level 4+, Mark of Finding Feat)</p>
 			<p>You gain the following benefits.</p>
 			<p class="indent"><b><i>Ability Score Increase.</i></b> Increase one ability score of your choice by 1, to a maximum of 20.</p>
-			<p class="indent"><b><i>Improved Intuition.</i></b> When you use the Hunter’s Intuition benefit of your Mark of Finding feat, you can roll 1d6 instead of 1d4.</p>
-			<p class="indent"><b><i>Improved Finding.</i></b> When you use the Finder’s Magic benefit of your Mark of Finding to cast <i>Hunter’s Mark</i> without a spell slot, the range of the spell is doubled, and you can modify the spell so that the target can’t benefit from the Invisible condition for the duration.</p>
+			<p class="indent"><b><i>Improved Intuition.</i></b> When you use the Hunterâ€™s Intuition benefit of your Mark of Finding feat, you can roll 1d6 instead of 1d4.</p>
+			<p class="indent"><b><i>Improved Finding.</i></b> When you use the Finderâ€™s Magic benefit of your Mark of Finding to cast <i>Hunterâ€™s Mark</i> without a spell slot, the range of the spell is doubled, and you can modify the spell so that the target canâ€™t benefit from the Invisible condition for the duration.</p>
 		</description>
 		<sheet usage="Finder's Magic">
-			<description>When you cast Hunter’s Mark without a spell slot, the range of the spell is doubled, and you can modify the spell so that the target can’t benefit from the Invisible condition for the duration.</description>
+			<description>When you cast Hunterâ€™s Mark without a spell slot, the range of the spell is doubled, and you can modify the spell so that the target canâ€™t benefit from the Invisible condition for the duration.</description>
 		</sheet>
 		<rules>
 			<stat name="hunters intuition:die" value="1d6" inline="true" />
@@ -148,7 +148,7 @@
 			<p>You gain the following benefits.</p>
 			<p class="indent"><b><i>Ability Score Increase.</i></b> Increase one ability score of your choice by 1, to a maximum of 20.</p>
 			<p class="indent"><b><i>Improved Intuition.</i></b> When you use the Ever Hospitable benefit of your Mark of Hospitality feat, you can roll 1d6 instead of 1d4.</p>
-			<p class="indent"><b><i>Inspired Hospitality.</i></b> When you cast <i>Purify Food and Drink</i>, you can modify the spell so that instead of its normal effect, each creature of your choice within 30 feet of you is refreshed. Each affected creature’s Exhaustion level is reduced by 1, and the creature gains Temporary Hit Points equal to your Proficiency Bonus plus your Intelligence, Wisdom, or Charisma modifier (choose when you select this feat). Once you modify the spell with this benefit, you can’t do so again until you finish a Long Rest.</p>
+			<p class="indent"><b><i>Inspired Hospitality.</i></b> When you cast <i>Purify Food and Drink</i>, you can modify the spell so that instead of its normal effect, each creature of your choice within 30 feet of you is refreshed. Each affected creatureâ€™s Exhaustion level is reduced by 1, and the creature gains Temporary Hit Points equal to your Proficiency Bonus plus your Intelligence, Wisdom, or Charisma modifier (choose when you select this feat). Once you modify the spell with this benefit, you canâ€™t do so again until you finish a Long Rest.</p>
 		</description>
 		<sheet display="false"/>
 		<rules>
@@ -161,7 +161,7 @@
 		<compendium display="false" />
 		<supports>Inspired Hospitality Ability</supports>
 		<description>
-			<p>When you cast <i>Purify Food and Drink</i>, you can modify the spell so that instead of its normal effect, each creature of your choice within 30 feet of you is refreshed. Each affected creature’s Exhaustion level is reduced by 1, and the creature gains Temporary Hit Points equal to your Proficiency Bonus plus your Intelligence modifier. Once you modify the spell with this benefit, you can’t do so again until you finish a Long Rest.</p>
+			<p>When you cast <i>Purify Food and Drink</i>, you can modify the spell so that instead of its normal effect, each creature of your choice within 30 feet of you is refreshed. Each affected creatureâ€™s Exhaustion level is reduced by 1, and the creature gains Temporary Hit Points equal to your Proficiency Bonus plus your Intelligence modifier. Once you modify the spell with this benefit, you canâ€™t do so again until you finish a Long Rest.</p>
 		</description>
 		<sheet alt="Greater Mark of Hospitality" usage="1/Long Rest">
 			<description>When you cast Purify Food and Drink, you can modify the spell so that instead of its normal effect, each creature of your choice within 30 feet of you has their Exhaustion level reduced by 1, and the creature gains {{inspired hospitality:thp}} Temporary Hit Points.</description>
@@ -175,7 +175,7 @@
 		<compendium display="false" />
 		<supports>Inspired Hospitality Ability</supports>
 		<description>
-			<p>When you cast <i>Purify Food and Drink</i>, you can modify the spell so that instead of its normal effect, each creature of your choice within 30 feet of you is refreshed. Each affected creature’s Exhaustion level is reduced by 1, and the creature gains Temporary Hit Points equal to your Proficiency Bonus plus your Wisdom modifier. Once you modify the spell with this benefit, you can’t do so again until you finish a Long Rest.</p>
+			<p>When you cast <i>Purify Food and Drink</i>, you can modify the spell so that instead of its normal effect, each creature of your choice within 30 feet of you is refreshed. Each affected creatureâ€™s Exhaustion level is reduced by 1, and the creature gains Temporary Hit Points equal to your Proficiency Bonus plus your Wisdom modifier. Once you modify the spell with this benefit, you canâ€™t do so again until you finish a Long Rest.</p>
 		</description>
 		<sheet alt="Greater Mark of Hospitality" usage="1/Long Rest">
 			<description>When you cast Purify Food and Drink, you can modify the spell so that instead of its normal effect, each creature of your choice within 30 feet of you has their Exhaustion level reduced by 1, and the creature gains {{inspired hospitality:thp}} Temporary Hit Points.</description>
@@ -189,7 +189,7 @@
 		<compendium display="false" />
 		<supports>Inspired Hospitality Ability</supports>
 		<description>
-			<p>When you cast <i>Purify Food and Drink</i>, you can modify the spell so that instead of its normal effect, each creature of your choice within 30 feet of you is refreshed. Each affected creature’s Exhaustion level is reduced by 1, and the creature gains Temporary Hit Points equal to your Proficiency Bonus plus your Charisma modifier. Once you modify the spell with this benefit, you can’t do so again until you finish a Long Rest.</p>
+			<p>When you cast <i>Purify Food and Drink</i>, you can modify the spell so that instead of its normal effect, each creature of your choice within 30 feet of you is refreshed. Each affected creatureâ€™s Exhaustion level is reduced by 1, and the creature gains Temporary Hit Points equal to your Proficiency Bonus plus your Charisma modifier. Once you modify the spell with this benefit, you canâ€™t do so again until you finish a Long Rest.</p>
 		</description>
 		<sheet alt="Greater Mark of Hospitality" usage="1/Long Rest">
 			<description>When you cast Purify Food and Drink, you can modify the spell so that instead of its normal effect, each creature of your choice within 30 feet of you has their Exhaustion level reduced by 1, and the creature gains {{inspired hospitality:thp}} Temporary Hit Points.</description>
@@ -208,7 +208,7 @@
 			<p class="flavor">General Feat (Prerequisite: Level 4+, Mark of Making Feat)</p>
 			<p>You gain the following benefits.</p>
 			<p class="indent"><b><i>Ability Score Increase.</i></b> Increase one ability score of your choice by 1, to a maximum of 20.</p>
-			<p class="indent"><b><i>Improved Intuition.</i></b> When you use the Artisan’s Intuition benefit of your Mark of Making feat, you can roll 1d6 instead of 1d4.</p>
+			<p class="indent"><b><i>Improved Intuition.</i></b> When you use the Artisanâ€™s Intuition benefit of your Mark of Making feat, you can roll 1d6 instead of 1d4.</p>
 			<p class="indent"><b><i>Improved Making.</i></b> When you use the Spellsmith benefit of your Mark of Making feat to cast <i>Magic Weapon</i> without a spell slot, you cast the spell as its level 3 version.</p>
 		</description>
 		<sheet usage="Spellsmith">
@@ -249,7 +249,7 @@
 			<p>You gain the following benefits.</p>
 			<p class="indent"><b><i>Ability Score Increase.</i></b> Increase one ability score of your choice by 1, to a maximum of 20.</p>
 			<p class="indent"><b><i>Improved Intuition.</i></b> When you use the Gifted Scribe benefit of your Mark of Scribing feat, you can roll 1d6 instead of 1d4.</p>
-			<p class="indent"><b><i>Inspired Scribing.</i></b> When you cast <i>Comprehend Languages</i>, you can modify the spell to encompass up to three willing creatures you can see within 30 feet of yourself. Each chosen creature also gains the benefits of the spell for the duration. In addition, for the duration of the spell, you and the chosen creatures can communicate telepathically with each other while within 1 mile of each other. Once you modify the spell with this benefit, you can’t do so again until you finish a Long Rest.</p>
+			<p class="indent"><b><i>Inspired Scribing.</i></b> When you cast <i>Comprehend Languages</i>, you can modify the spell to encompass up to three willing creatures you can see within 30 feet of yourself. Each chosen creature also gains the benefits of the spell for the duration. In addition, for the duration of the spell, you and the chosen creatures can communicate telepathically with each other while within 1 mile of each other. Once you modify the spell with this benefit, you canâ€™t do so again until you finish a Long Rest.</p>
 		</description>
 		<sheet usage="1/Long Rest">
 			<description>When you cast Comprehend Languages, you can modify the spell to encompass up to three willing creatures you can see within 30 feet of yourself. Each chosen creature also gains the benefits of the spell for the duration. In addition, for the duration of the spell, you and the chosen creatures can communicate telepathically with each other while within 1 mile of each other.</description>
@@ -268,7 +268,7 @@
 			<p class="flavor">General Feat (Prerequisite: Level 4+, Mark of Sentinel Feat)</p>
 			<p>You gain the following benefits.</p>
 			<p class="indent"><b><i>Ability Score Increase.</i></b> Increase one ability score of your choice by 1, to a maximum of 20.</p>
-			<p class="indent"><b><i>Improved Intuition.</i></b> When you use the Sentinel’s Intuition benefit of your Mark of Sentinel feat, you can roll 1d6 instead of 1d4.</p>
+			<p class="indent"><b><i>Improved Intuition.</i></b> When you use the Sentinelâ€™s Intuition benefit of your Mark of Sentinel feat, you can roll 1d6 instead of 1d4.</p>
 			<p class="indent"><b><i>Improved Sentinel.</i></b> When you use the Vigilant Guardian benefit of your Mark of Sentinel feat, you can also make one attack with a weapon or an Unarmed Strike as part of that same Reaction.</p>
 		</description>
 		<sheet display="false" />
@@ -316,7 +316,7 @@
 			<p class="flavor">General Feat (Prerequisite: Level 4+, Mark of Storm Feat)</p>
 			<p>You gain the following benefits.</p>
 			<p class="indent"><b><i>Ability Score Increase.</i></b> Increase one ability score of your choice by 1, to a maximum of 20.</p>
-			<p class="indent"><b><i>Improved Intuition.</i></b> When you use the Windwright’s Intuition benefit of your Mark of Storm feat, you can roll 1d6 instead of 1d4.</p>
+			<p class="indent"><b><i>Improved Intuition.</i></b> When you use the Windwrightâ€™s Intuition benefit of your Mark of Storm feat, you can roll 1d6 instead of 1d4.</p>
 			<p class="indent"><b><i>Improved Storm.</i></b> When you use the Storm Magic benefit of your Mark of Storm feat to cast <i>Gust of Wind</i> without a spell slot, you also gain a Fly Speed of 60 feet for the duration of the spell.</p>
 		</description>
 		<sheet usage="Storm Magic">
@@ -336,7 +336,7 @@
 			<p class="flavor">General Feat (Prerequisite: Level 4+, Mark of Warding Feat)</p>
 			<p>You gain the following benefits.</p>
 			<p class="indent"><b><i>Ability Score Increase.</i></b> Increase one ability score of your choice by 1, to a maximum of 20.</p>
-			<p class="indent"><b><i>Improved Intuition.</i></b> When you use the Warder’s Intuition benefit of your Mark of Warding feat, you can roll 1d6 instead of 1d4.</p>
+			<p class="indent"><b><i>Improved Intuition.</i></b> When you use the Warderâ€™s Intuition benefit of your Mark of Warding feat, you can roll 1d6 instead of 1d4.</p>
 			<p class="indent"><b><i>Improved Warding.</i></b> When a creature makes an attack roll against you or a creature you can see within 30 feet of yourself, you can take a Reaction to impose Disadvantage on that roll. You can use this benefit a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.</p>
 		</description>
 		<sheet action="Reaction" usage="{{proficiency}}/Long Rest">
@@ -357,7 +357,7 @@
 			<p>You gain the following benefits.</p>
 			<p class="indent"><b><i>Ability Score Increase.</i></b> Increase the spellcasting ability score used by your Dragonmark feat by 1, to a maximum of 20.</p>
 			<p class="indent"><b><i>Dragonmark Preparation.</i></b> You always have the spells on your Spells of the Mark list (if any) prepared.</p>
-			<p class="indent"><b><i>Dragonmark Spellcasting.</i></b> You have one extra spell slot to cast the spells granted by your Dragonmark feat. The spell slot’s level is half your level (round up), to a maximum of level 5. You regain the expended slot when you finish a Short or Long Rest. You can use this spell slot to cast only a spell you have prepared because of your Dragonmark feat or the Dragonmark Preparation benefit of this feat.</p>
+			<p class="indent"><b><i>Dragonmark Spellcasting.</i></b> You have one extra spell slot to cast the spells granted by your Dragonmark feat. The spell slotâ€™s level is half your level (round up), to a maximum of level 5. You regain the expended slot when you finish a Short or Long Rest. You can use this spell slot to cast only a spell you have prepared because of your Dragonmark feat or the Dragonmark Preparation benefit of this feat.</p>
 		</description>
 		<sheet usage="1/Short Rest">
 			<description>You have an extra level {{potent dragonmark:spell level}} spell slot to cast a spell you have prepared because of your Dragonmark feat or the Dragonmark Preparation benefit of this feat.</description>
@@ -509,3 +509,4 @@
 	</element>
 
 </elements>
+

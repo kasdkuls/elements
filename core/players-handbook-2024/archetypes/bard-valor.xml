@@ -1,20 +1,20 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>College of Valor</name>
-		<description>The College of Valor subclass from the Player’s Handbook 2024.</description>
+		<description>The College of Valor subclass from the Playerâ€™s Handbook 2024.</description>
 		<author url="https://dndstore.wizards.com/us/en/product/1001494/2024-player-s-handbook-digital-plus-physical-bundle">Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="bard-valor.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/core/players-handbook-2024/archetypes/bard-valor.xml" />
+			<file name="bard-valor.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/core/players-handbook-2024/archetypes/bard-valor.xml" />
 		</update>
 	</info>
 
 	<!-- College of Valor -->
-	<element name="College of Valor" type="Archetype" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_BARD_COLLEGE_OF_VALOR">
+	<element name="College of Valor" type="Archetype" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_BARD_COLLEGE_OF_VALOR">
 		<supports>Bard Subclass</supports>
 		<description>
 			<p class="flavor">Sing the Deeds of Ancient Heroes</p>
-			<p>Bards of the College of Valor are daring storytellers whose tales preserve the memory of the great heroes of the past. These Bards sing the deeds of the mighty in vaulted halls or to crowds gathered around great bonfires. They travel to witness great events firsthand and to ensure that the memory of these events doesn’t pass away. With their songs, they inspire new generations to reach the same heights of accomplishment as the heroes of old.</p>
+			<p>Bards of the College of Valor are daring storytellers whose tales preserve the memory of the great heroes of the past. These Bards sing the deeds of the mighty in vaulted halls or to crowds gathered around great bonfires. They travel to witness great events firsthand and to ensure that the memory of these events doesnâ€™t pass away. With their songs, they inspire new generations to reach the same heights of accomplishment as the heroes of old.</p>
 			<div element="ID_WOTC_PHB24_ARCHETYPE_FEATURE_BARD_VALOR_COMBAT_INSPIRATION" />
 			<div element="ID_WOTC_PHB24_ARCHETYPE_FEATURE_BARD_VALOR_MARTIAL_TRAINING" />
 			<div element="ID_WOTC_PHB24_ARCHETYPE_FEATURE_BARD_VALOR_EXTRA_ATTACK" />
@@ -29,19 +29,19 @@
 		</rules>
 	</element>
 
-	<element name="Level 3: Combat Inspiration" type="Archetype Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_BARD_VALOR_COMBAT_INSPIRATION">
+	<element name="Level 3: Combat Inspiration" type="Archetype Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_BARD_VALOR_COMBAT_INSPIRATION">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_BARD_VALOR_COMBAT_INSPIRATION</requirements>
 		<description>
 			<p>You can use your wit to turn the tide of battle. A creature that has a Bardic Inspiration die from you can use it for one of the following effects.</p>
 				<p class="indent"><em><strong>Defense.</strong></em> When the creature is hit by an attack roll, that creature can use its Reaction to roll the Bardic Inspiration die and add the number rolled to its AC against that attack, potentially causing the attack to miss.</p>
-				<p class="indent"><em><strong>Offense.</strong></em> Immediately after the creature hits a target with an attack roll, the creature can roll the Bardic Inspiration die and add the number rolled to the attack’s damage against the target.</p>
+				<p class="indent"><em><strong>Offense.</strong></em> Immediately after the creature hits a target with an attack roll, the creature can roll the Bardic Inspiration die and add the number rolled to the attackâ€™s damage against the target.</p>
 		</description>
 		<sheet alt="Combat Inspiration">
 			<description>A creature that hits with an attack and has a Bardic Inspiration die from you can roll that die and add the number rolled to its damage roll. Alternatively, when the creature is hit by an attack, it can use its Reaction to roll the Bardic Inspiration die and add the number rolled to its AC, potentially causing the attack to miss instead.</description>
 		</sheet>
 	</element>
 	
-	<element name="Level 3: Martial Training" type="Archetype Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_BARD_VALOR_MARTIAL_TRAINING">
+	<element name="Level 3: Martial Training" type="Archetype Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_BARD_VALOR_MARTIAL_TRAINING">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_BARD_VALOR_MARTIAL_TRAINING</requirements>
 		<description>
 			<p>You gain proficiency with Martial weapons and training with Medium armor and Shields.</p>
@@ -57,7 +57,7 @@
 		</rules>
 	</element>
 
-	<element name="Level 6: Extra Attack" type="Archetype Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_BARD_VALOR_EXTRA_ATTACK">
+	<element name="Level 6: Extra Attack" type="Archetype Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_BARD_VALOR_EXTRA_ATTACK">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_BARD_VALOR_EXTRA_ATTACK</requirements>
 		<description>
 			<p>You can attack twice instead of once whenever you take the Attack action on your turn.</p>
@@ -71,7 +71,7 @@
 		</rules>
 	</element>
 
-	<element name="Level 14: Battle Magic" type="Archetype Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_BARD_VALOR_BATTLE_MAGIC">
+	<element name="Level 14: Battle Magic" type="Archetype Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_BARD_VALOR_BATTLE_MAGIC">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_BARD_VALOR_BATTLE_MAGIC</requirements>
 		<description>
 			<p>After you cast a spell that has a casting time of an action, you can make one attack with a weapon as a Bonus Action.</p>
@@ -87,3 +87,4 @@
 	<element name="Extra Attack Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_BARD_VALOR_EXTRA_ATTACK" />
 	<element name="Battle Magic Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_BARD_VALOR_BATTLE_MAGIC" />
 </elements>
+

@@ -1,11 +1,11 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Faerie</name>
 		<description>The Faerie species from Lorwyn: First Light.</description>
 		<author url="https://marketplace.dndbeyond.com/category/DBU4HPAC7">Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="race-faerie.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/lorwyn-first-light/races/race-faerie.xml" />
+			<file name="race-faerie.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/lorwyn-first-light/races/race-faerie.xml" />
 		</update>
 	</info>
 	
@@ -169,3 +169,4 @@
 	<element name="Shadowmoor Darkvision Replacement" type="Grants" source="Internal" id="ID_INTERNAL_LFL_RACIAL_TRAIT_REPLACEMENT_FAERIE_SHADOWMOOR_DARKVISION" />
 
 </elements>
+

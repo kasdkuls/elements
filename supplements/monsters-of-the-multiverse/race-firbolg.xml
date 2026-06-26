@@ -1,9 +1,9 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Firbolg from Monsters of the Multiverse</name>
 		<update version="0.0.2">
-			<file name="race-firbolg.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/monsters-of-the-multiverse/race-firbolg.xml" />
+			<file name="race-firbolg.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/monsters-of-the-multiverse/race-firbolg.xml" />
 		</update>
 	</info>
 
@@ -114,3 +114,4 @@
 		</sheet>
 	</element>
 </elements>
+

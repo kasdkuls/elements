@@ -1,24 +1,24 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Knight of the Gauntlet</name>
-		<description>The Knight of the Gauntlet background from Forgotten Realms: Heroes of Faerûn.</description>
+		<description>The Knight of the Gauntlet background from Forgotten Realms: Heroes of FaerÃ»n.</description>
 		<author url="https://dndstore.wizards.com/us/en/product/1246485/heroes-of-faerun">Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="background-knight-of-the-gauntlet.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/forgotten-realms-heroes-of-faerun/backgrounds/background-knight-of-the-gauntlet.xml" />
+			<file name="background-knight-of-the-gauntlet.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/forgotten-realms-heroes-of-faerun/backgrounds/background-knight-of-the-gauntlet.xml" />
 		</update>
 	</info>
 
-	<element name="Knight of the Gauntlet" type="Background" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_BACKGROUND_KNIGHT_OF_THE_GAUNTLET">
+	<element name="Knight of the Gauntlet" type="Background" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_BACKGROUND_KNIGHT_OF_THE_GAUNTLET">
 		<description>
 			<ul class="unstyled" style="text-indent:-1em; margin-left:1em; margin-bottom:5px">
 				<li><strong>Ability Scores:</strong> Strength, Intelligence, Wisdom</li>
 				<li><strong>Feat:</strong> Tyro of the Gauntlet</li>
 				<li><strong>Skill Proficiencies:</strong> Athletics and Medicine</li>
-				<li><strong>Tool Proficiency:</strong> Smith’s Tools</li>
-				<li><strong>Equipment:</strong><i> Choose A or B:</i> (A) Spear, Smith’s Tools, Bullseye Lantern, Holy Symbol, Manacles, Oil (5 flasks), Tinderbox, Traveler’s Clothes, 9 GP; or (B) 50 GP</li>
+				<li><strong>Tool Proficiency:</strong> Smithâ€™s Tools</li>
+				<li><strong>Equipment:</strong><i> Choose A or B:</i> (A) Spear, Smithâ€™s Tools, Bullseye Lantern, Holy Symbol, Manacles, Oil (5 flasks), Tinderbox, Travelerâ€™s Clothes, 9 GP; or (B) 50 GP</li>
 			</ul>
-			<p>Not all who answer the call of a higher power are content to pore over scripture in a stuffy temple apse. You chose the path of the holy warrior by joining the Order of the Gauntlet. As a knight of the Gauntlet, you exercise righteous scorn for the forces of evil, unswerving camaraderie for your siblings in arms, and heartfelt compassion for the survivors of war. With weapon and holy symbol in hand, you’ve sworn not to rest until the light of justice has vanquished the shadow of chaos across Faerûn.</p>
+			<p>Not all who answer the call of a higher power are content to pore over scripture in a stuffy temple apse. You chose the path of the holy warrior by joining the Order of the Gauntlet. As a knight of the Gauntlet, you exercise righteous scorn for the forces of evil, unswerving camaraderie for your siblings in arms, and heartfelt compassion for the survivors of war. With weapon and holy symbol in hand, youâ€™ve sworn not to rest until the light of justice has vanquished the shadow of chaos across FaerÃ»n.</p>
 			<p class="indent"><strong><em>Trinket.</em></strong> Roll on the Order of the Gauntlet Trinkets table to determine what trinket you have from your time with the Order of the Gauntlet.</p>
 			<h5>Order of the Gauntlet Trinkets</h5>
 			<table>
@@ -34,7 +34,7 @@
 			</table>
 		</description>
 		<setters>
-			<set name="short">Strength, Intelligence, Wisdom, Tyro of the Gauntlet Feat, Athletics and Medicine Skills, and Smith’s Tools</set>
+			<set name="short">Strength, Intelligence, Wisdom, Tyro of the Gauntlet Feat, Athletics and Medicine Skills, and Smithâ€™s Tools</set>
 		</setters>
 		<rules>
 			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_STR_INT_WIS" />
@@ -55,3 +55,4 @@
 	</element>
 
 </elements>
+

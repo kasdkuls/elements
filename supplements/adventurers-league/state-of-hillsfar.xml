@@ -1,10 +1,10 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>State of Hillsfar</name>
 		<description>Backgrounds from State of Hillsfar article as part of the Adventurers League: Rage of Demons storyline</description>
 		<update version="0.0.1">
-            <file name="state-of-hillsfar.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/adventurers-league/state-of-hillsfar.xml" />
+            <file name="state-of-hillsfar.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/adventurers-league/state-of-hillsfar.xml" />
 		</update>
 	</info>
 
@@ -34,7 +34,7 @@
 			<div element="ID_WOTC_ALSOH_BACKGROUND_CORMANTHOR_REFUGEE_FEATURE_SHELTER_OF_THE_ELVEN_CLERGY" />
 		</description>
 		<setters>
-			<set name="short">Nature, Survival, Artisan’s Tool, Elvish</set>
+			<set name="short">Nature, Survival, Artisanâ€™s Tool, Elvish</set>
 		</setters>
 		<rules>
 			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_NATURE" />
@@ -44,7 +44,7 @@
 			<grant type="Background Feature" id="ID_WOTC_ALSOH_BACKGROUND_CORMANTHOR_REFUGEE_FEATURE_SHELTER_OF_THE_ELVEN_CLERGY" />
 			<select name="Personality Trait" type="List" number="2">
 				<item id="1">I was kicked out of my home for involvement with magic, I wish not the same pain upon others around me.</item>
-				<item id="2">The king’s guard killed someone close to me, they will fall one day, by may hand or not.</item>
+				<item id="2">The kingâ€™s guard killed someone close to me, they will fall one day, by may hand or not.</item>
 				<item id="3">I live in the moment, knowing my life could be turned upside down any day.</item>
 				<item id="4">I appreciate beauty in all of its forms, it can all be ruined in an instant after all.</item>
 				<item id="5">I hate the Dwarves for their involvement in our lives.</item>
@@ -55,10 +55,10 @@
 			<select name="Ideal" type="List">
 				<item id="1">Patient: The Dwarves taught me to trust those closest to me, and to doubt all others.</item>
 				<item id="2">Rebellious: Governments and politicians drove my family to the camps. I subtly defy authority whenever I think I can get away with it. (Chaotic)</item>
-				<item id="3">Self-Absorbed: I’ve had to look out for number one so long that it has become second nature. (Any)</item>
+				<item id="3">Self-Absorbed: Iâ€™ve had to look out for number one so long that it has become second nature. (Any)</item>
 				<item id="4">Wanderlust: I want to see as much of the world beyond the camps as I can. (Any)</item>
 				<item id="5">Generous: I give everything I can to help those in need, regardless of who they are. (Good)</item>
-				<item id="6">To the Abyss with Them: The people of Hillsfar cast me out. I won’t risk my hide to help them. (Evil)</item>
+				<item id="6">To the Abyss with Them: The people of Hillsfar cast me out. I wonâ€™t risk my hide to help them. (Evil)</item>
 			</select>
 			<select name="Bond" type="List">
 				<item id="1">A Dwarf helped me despite the dangers, I will do my best to help others.</item>
@@ -96,7 +96,7 @@
 			<div element="ID_WOTC_ALSOH_BACKGROUND_GATE_URCHIN_FEATURE_RED_PLUME_AND_MAGE_GUILD_CONTACTS" />
 		</description>
 		<setters>
-			<set name="short">Deception, Sleight of Hand, Thieves’ Tools, Musical Instrument</set>
+			<set name="short">Deception, Sleight of Hand, Thievesâ€™ Tools, Musical Instrument</set>
 		</setters>
 		<rules>
 			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_DECEPTION" />
@@ -105,28 +105,28 @@
 			<select type="Proficiency" name="Musical Instrument (Gate Urchin)" supports="Musical Instrument"/>
 			<grant type="Background Feature" id="ID_WOTC_ALSOH_BACKGROUND_GATE_URCHIN_FEATURE_RED_PLUME_AND_MAGE_GUILD_CONTACTS" />
 			<select name="Personality Trait" type="List" number="2">
-				<item id="1">I appreciate the simple things in life: a song, a warm meal, a sunny day. I don’t need any more.</item>
-				<item id="2">My problems are always caused by others. I’m never to blame.</item>
+				<item id="1">I appreciate the simple things in life: a song, a warm meal, a sunny day. I donâ€™t need any more.</item>
+				<item id="2">My problems are always caused by others. Iâ€™m never to blame.</item>
 				<item id="3">I am afraid I could wind up back on the streets any day.</item>
 				<item id="4">I get along with everyone.</item>
 				<item id="5">I see people as marks for a con and have difficulty feeling true empathy for them.</item>
 				<item id="6">I have a real flair for matchmaking. I can find anyone a spouse!</item>
 				<item id="7">I think money is the true measure of appreciation and affection. Everything else is talk or an act.</item>
-				<item id="8">I don’t like having a lot of stuff, just a few simple things I need. I don’t like being tied down and tend to leave things behind when I don’t need them anymore.</item>
+				<item id="8">I donâ€™t like having a lot of stuff, just a few simple things I need. I donâ€™t like being tied down and tend to leave things behind when I donâ€™t need them anymore.</item>
 			</select>
 			<select name="Ideal" type="List">
 				<item id="1">Loyal: I never rat out any of my friends, even when the Red Plumes or the Rogues Guild ask. (Lawful)</item>
-				<item id="2">Adventurous: I don’t like doing the same thing every day. I crave variety. (Chaotic)</item>
+				<item id="2">Adventurous: I donâ€™t like doing the same thing every day. I crave variety. (Chaotic)</item>
 				<item id="3">Strong: Only the strong survive. I respect those who are strong and powerful. (Any)</item>
 				<item id="4">Witty: Brains are better than brawn. I rely on my wits and respect others who do the same. (Any)</item>
-				<item id="5">Honest: Others can do what they want, but I won’t lie or steal, even to feed my family. (Good)</item>
+				<item id="5">Honest: Others can do what they want, but I wonâ€™t lie or steal, even to feed my family. (Good)</item>
 				<item id="6">Ungrateful: Those who give, only do it to make themselves feel better. I steal from them. (Evil)</item>
 			</select>
 			<select name="Bond" type="List">
 				<item id="1">The Joydancers of Lliira gave me my instrument when I really needed food. I hate them for that.</item>
 				<item id="2">Busking has taught me to love music above all else.</item>
 				<item id="3">The Rogues Guild spared me when I did a job without cutting them in. I owe them a great debt.</item>
-				<item id="4">I know people hate the Red Plumes, but some of them were really good to me. I help Red Plumes whenever I can, and I respect them. They’re just doing what they have to do to get by in this world.</item>
+				<item id="4">I know people hate the Red Plumes, but some of them were really good to me. I help Red Plumes whenever I can, and I respect them. Theyâ€™re just doing what they have to do to get by in this world.</item>
 				<item id="5">I will be wealthy some day. My descendants will live in comfort and style.</item>
 				<item id="6">I know how hard life on the streets is. I do everything I can for those who have less than me.</item>
 			</select>
@@ -143,14 +143,14 @@
 	<element name="Feature: Red Plume and Mage Guild Contacts" type="Background Feature" source="Adventurers League: State of Hillsfar" id="ID_WOTC_ALSOH_BACKGROUND_GATE_URCHIN_FEATURE_RED_PLUME_AND_MAGE_GUILD_CONTACTS">
 		<supports>Background Feature</supports>
 		<description>
-			<p>You made a number of friends among the Red Plumes and the Mage’s Guild when you lived at the Hillsfar Gate. They remember you fondly and help you in little ways when they can. You can invoke their assistance in and around Hillsfar to obtain food, as well as simple equipment for temporary use. You can also invoke it to gain access to the low-security areas of their garrisons, halls, and encampments.</p>
+			<p>You made a number of friends among the Red Plumes and the Mageâ€™s Guild when you lived at the Hillsfar Gate. They remember you fondly and help you in little ways when they can. You can invoke their assistance in and around Hillsfar to obtain food, as well as simple equipment for temporary use. You can also invoke it to gain access to the low-security areas of their garrisons, halls, and encampments.</p>
 		</description>
 		<sheet alt="Red Plume and Mage Guild Contacts" />
 	</element>
 
 	<element name="Hillsfar Merchant" type="Background" source="Adventurers League: State of Hillsfar" id="ID_WOTC_ALSOH_BACKGROUND_HILLSFAR_MERCHANT">
 		<description>
-			<p>Before becoming an adventurer, you were a successful merchant operating out Hillsfar, the City of Trade. Your family operated warehouses, organized caravans, managed stores, or owned a ship and has trade contacts throughout the Moonsea region, as well as up and down the length of the Sword Coast. Perhaps they import ore, uncut gems, untreated furs, or grain into the City of Trade, or they export fine cloth, faceted gems, fine furs, or Dragon’s Breath, a brandy-like liquor. Regardless, you’ve largely given that life up for some reason and have chosen to seek adventure instead. Nevertheless, the training you received then, and perhaps the contacts you made, serve you well as an adventurer.</p>
+			<p>Before becoming an adventurer, you were a successful merchant operating out Hillsfar, the City of Trade. Your family operated warehouses, organized caravans, managed stores, or owned a ship and has trade contacts throughout the Moonsea region, as well as up and down the length of the Sword Coast. Perhaps they import ore, uncut gems, untreated furs, or grain into the City of Trade, or they export fine cloth, faceted gems, fine furs, or Dragonâ€™s Breath, a brandy-like liquor. Regardless, youâ€™ve largely given that life up for some reason and have chosen to seek adventure instead. Nevertheless, the training you received then, and perhaps the contacts you made, serve you well as an adventurer.</p>
 			<p class="indent"><b><i>Skill Proficiencies:</i></b> Insight, Persuasion</p>
 			<p class="indent"><b><i>Tool Proficiencies:</i></b> Vehicles (land), vehicles (water)</p>
 			<p class="indent"><b><i>Equipment:</i></b> A fine set of clothes, a signet ring, a letter of introduction from your family's trading house, and a purse containing 25 gp.</p>
@@ -170,7 +170,7 @@
 			<select name="Personality Trait" type="List" number="2">
 				<item id="1">I fill my evenings with wine or mead and song.</item>
 				<item id="2">I greatly admire gladiators and enjoy the Arena.</item>
-				<item id="3">I take my wealth for granted. It seldom occurs to me that others aren’t rich themselves.</item>
+				<item id="3">I take my wealth for granted. It seldom occurs to me that others arenâ€™t rich themselves.</item>
 				<item id="4">I leave broken hearts all around the Moonsea and up and down the Sword Coast.</item>
 				<item id="5">I work hard and seldom make time for fun.</item>
 				<item id="6">I am a particularly devout and pray often.</item>
@@ -206,7 +206,7 @@
 	<element name="Feature: Factor" type="Background Feature" source="Adventurers League: State of Hillsfar" id="ID_WOTC_ALSOH_BACKGROUND_HILLSFAR_MERCHANT_FEATURE_FACTOR">
 		<supports>Hillsfar Merchant Feature, Background Feature</supports>
 		<description>
-			<p>Although you’ve left the day-to-day life of a merchant behind, your family has assigned you the services of a loyal retainer from the business, a factor, husbanding agent, seafarer, caravan guard, or clerk. This individual is a commoner who can perform mundane tasks for you such as making purchases, delivering messages, and running errands. He or she will not fight for you and will not follow you into obviously dangerous areas (such as dungeons), and will leave if frequently endangered or abused. If he or she is killed, the family assigns you another within a few days.</p>
+			<p>Although youâ€™ve left the day-to-day life of a merchant behind, your family has assigned you the services of a loyal retainer from the business, a factor, husbanding agent, seafarer, caravan guard, or clerk. This individual is a commoner who can perform mundane tasks for you such as making purchases, delivering messages, and running errands. He or she will not fight for you and will not follow you into obviously dangerous areas (such as dungeons), and will leave if frequently endangered or abused. If he or she is killed, the family assigns you another within a few days.</p>
 		</description>
 		<sheet alt="Factor" />
 	</element>
@@ -277,7 +277,7 @@
 	<element name="Feature: Secret Passage" type="Background Feature" source="Adventurers League: State of Hillsfar" id="ID_WOTC_ALSOH_BACKGROUND_HILLSFAR_SMUGGLER_FEATURE_SECRET_PASSAGE">
 		<supports>Background Feature</supports>
 		<description>
-			<p>You can call on your contacts within the smuggling community to secure secret passage into or out of Hillsfar for yourself and your adventuring companions, no questions asked, and no Red Plume entanglements. Because you’re calling in a favor, you can’t be certain they will be able to help on your timetable or at all. Your Dungeon Master will determine whether you can be smuggled into or out of the city. In return for your passage, you and your companions may owe the Rogues Guild a favor and/or may have to pay bribes.</p>
+			<p>You can call on your contacts within the smuggling community to secure secret passage into or out of Hillsfar for yourself and your adventuring companions, no questions asked, and no Red Plume entanglements. Because youâ€™re calling in a favor, you canâ€™t be certain they will be able to help on your timetable or at all. Your Dungeon Master will determine whether you can be smuggled into or out of the city. In return for your passage, you and your companions may owe the Rogues Guild a favor and/or may have to pay bribes.</p>
 		</description>
 		<sheet alt="Secret Passage" />
 	</element>
@@ -427,14 +427,14 @@
 			<p>You are one of the many people that make sure the trade routes are clear at ALL times. You assure that the <b>Great Law of Trade</b> is followed at all costs. You work by yourself or in groups to quell bandits and brigands who might stop trade routes from going through. You investigate potential ambushes and possible rumors as to someone wanting to rob or stop caravans. You are as much an investigator as you are law enforcement.</p>
 			<p class="indent">You are able to go into a town/village around the Hillsfar area and find a contact that is willing to give you information from rumor to fact. This sometimes comes at a cost of a minor bribe of 1-9 silver pieces.</p>
 			<p class="indent"><b><i>Skill Proficiencies:</i></b> Investigation, Persuasion</p>
-			<p class="indent"><b><i>Tool Proficiencies:</i></b> Thieves’ Tools</p>
+			<p class="indent"><b><i>Tool Proficiencies:</i></b> Thievesâ€™ Tools</p>
 			<p class="indent"><b><i>Languages:</i></b> Elvish</p>
 			<p class="indent"><b><i>Equipment:</i></b> A thieves kit, a gray cloak, Sherrif's insignia (badge) a set of fine clothes, and 17 gp.</p>
 			<p class="indent"><b><i>Lifestyle:</i></b> Moderate</p>
 			<div element="ID_WOTC_ALSOH_BACKGROUND_TRADE_SHERIFF_FEATURE_INVESTIGATIVE_SERVICES" />
 		</description>
 		<setters>
-			<set name="short">Investigation, Persuasion, Thieves’ Tools, Elvish</set>
+			<set name="short">Investigation, Persuasion, Thievesâ€™ Tools, Elvish</set>
 		</setters>
 		<rules>
 			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_INVESTIGATION" />
@@ -472,7 +472,7 @@
 				<item id="1">I always over exaggerate my abilities.</item>
 				<item id="2">I cannot bear to let those I care for out of my sight.</item>
 				<item id="3">I took a bribe to tank an investigation and I would do anything to keep it secret.</item>
-				<item id="4">I have little respect for those that are of “low” intelligence/race.</item>
+				<item id="4">I have little respect for those that are of â€œlowâ€ intelligence/race.</item>
 				<item id="5">I always enjoy a good mug of ale ... or five to cover up my past.</item>
 				<item id="6">I speak for the First Lord of Hillsfar and make sure everyone knows it.</item>
 			</select>
@@ -486,7 +486,7 @@
 		<sheet alt="Investigative Services" />
 	</element>
 
-	<element name="Sheriff’s Insignia" type="Item" source="Adventurers League: State of Hillsfar" id="ID_WOTC_ALSOH_ITEM_GEAR_SHERIFFS_INSIGNIA">
+	<element name="Sheriffâ€™s Insignia" type="Item" source="Adventurers League: State of Hillsfar" id="ID_WOTC_ALSOH_ITEM_GEAR_SHERIFFS_INSIGNIA">
 		<description>
 			<p></p>
 		</description>

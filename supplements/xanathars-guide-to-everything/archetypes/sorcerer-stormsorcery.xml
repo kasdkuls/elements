@@ -1,11 +1,11 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
     <info>
         <name>Storm Sorcery</name>
-        <description>The Storm Sorcery from Xanathar’s Guide to Everything</description>
-        <author url="http://dnd.wizards.com/products/tabletop-games/rpg-products/xanathars-guide-everything">Xanathar’s Guide to Everything</author>
+        <description>The Storm Sorcery from Xanatharâ€™s Guide to Everything</description>
+        <author url="http://dnd.wizards.com/products/tabletop-games/rpg-products/xanathars-guide-everything">Xanatharâ€™s Guide to Everything</author>
         <update version="0.1">
-            <file name="sorcerer-stormsorcery.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/xanathars-guide-to-everything/archetypes/sorcerer-stormsorcery.xml" />
+            <file name="sorcerer-stormsorcery.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/xanathars-guide-to-everything/archetypes/sorcerer-stormsorcery.xml" />
         </update>
     </info>
     

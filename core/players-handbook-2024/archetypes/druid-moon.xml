@@ -1,20 +1,20 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Circle of the Moon</name>
-		<description>The Circle of the Moon subclass from the Player’s Handbook 2024.</description>
+		<description>The Circle of the Moon subclass from the Playerâ€™s Handbook 2024.</description>
 		<author url="https://dndstore.wizards.com/us/en/product/1001494/2024-player-s-handbook-digital-plus-physical-bundle">Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="druid-moon.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/core/players-handbook-2024/archetypes/druid-moon.xml" />
+			<file name="druid-moon.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/core/players-handbook-2024/archetypes/druid-moon.xml" />
 		</update>
 	</info>
 
-	<element name="Circle of the Moon" type="Archetype" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_DRUID_CIRCLE_OF_THE_MOON">
+	<element name="Circle of the Moon" type="Archetype" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_DRUID_CIRCLE_OF_THE_MOON">
 		<supports>Druid Subclass</supports>
 		<description>
 			<p class="flavor">Adopt Animal Forms to Guard the Wilds</p>
 			<p>Druids of the Circle of the Moon draw on lunar magic to transform themselves. Their order gathers under the moon to share news and perform rituals.</p>
-			<p class="indent">Changeable as the moon, a Druid of this circle might prowl as a great cat one night, soar over the treetops as an eagle the next day, and then crash through undergrowth as a bear to drive off a trespassing monster. The wild is in the Druid’s blood.</p>
+			<p class="indent">Changeable as the moon, a Druid of this circle might prowl as a great cat one night, soar over the treetops as an eagle the next day, and then crash through undergrowth as a bear to drive off a trespassing monster. The wild is in the Druidâ€™s blood.</p>
 			<div element="ID_WOTC_PHB24_ARCHETYPE_FEATURE_DRUID_MOON_CIRCLE_FORMS" />
 			<div element="ID_WOTC_PHB24_ARCHETYPE_FEATURE_DRUID_MOON_CIRCLE_OF_MOON_SPELLS" />
 			<div element="ID_WOTC_PHB24_ARCHETYPE_FEATURE_DRUID_MOON_IMPROVED_CIRCLE_FORMS" />
@@ -31,23 +31,23 @@
 		</rules>
 	</element>
 
-	<element name="Level 3: Circle Forms" type="Archetype Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_DRUID_MOON_CIRCLE_FORMS">
+	<element name="Level 3: Circle Forms" type="Archetype Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_DRUID_MOON_CIRCLE_FORMS">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_DRUID_MOON_CIRCLE_FORMS</requirements>
 		<description>
 			<p>You can channel lunar magic when you assume a Wild Shape form, granting you the benefits below.</p>
 			<p class="indent"><em><strong>Challenge Rating.</strong></em> The maximum Challenge Rating for the form equals your Druid level divided by 3 (round down).</p>
-			<p class="indent"><em><strong>Armor Class.</strong></em> Until you leave the form, your AC equals 13 plus your Wisdom modifier if that total is higher than the Beast’s AC.</p>
+			<p class="indent"><em><strong>Armor Class.</strong></em> Until you leave the form, your AC equals 13 plus your Wisdom modifier if that total is higher than the Beastâ€™s AC.</p>
 			<p class="indent"><em><strong>Temporary Hit Points.</strong></em> You gain a number of Temporary Hit Points equal to three times your Druid level.</p>
 		</description>
 		<sheet alt="Wild Shape" action="Bonus Action" usage="{{wild shape:uses}}/Long Rest">
 			<description>You can magically assume the form of a Beast you have learned (you can have {{wild shape:forms}} Known Forms of CR{{circle forms:cr}} or lower without a Fly Speed). You immediately gain {{wild shape:thp}} THPs, and you can stay in that form for {{wild shape:hours}} hours or until you use Wild Shape again, have the Incapacitated condition, or die. You can also leave the form early as a Bonus Action. &#13;
-			While transformed your statistics are replaced by the Beast’s, but you retain your creature type; HPs; Hit Dice; Intelligence, Wisdom, and Charisma scores; class features; languages; and feats. Your AC in this form is {{circle forms:ac}}, if it's higher than the Beast’s AC. You also retain your skill and saving throw proficiencies and use your Proficiency Bonus for them, in addition to gaining the proficiencies of the creature. You can use Beast's skill or saving throw modifier if it's higher than yours. You can cast only your Circle spells, but shape-shifting doesn’t break your Concentration or otherwise interfere with a spell you’ve already cast. &#13;
+			While transformed your statistics are replaced by the Beastâ€™s, but you retain your creature type; HPs; Hit Dice; Intelligence, Wisdom, and Charisma scores; class features; languages; and feats. Your AC in this form is {{circle forms:ac}}, if it's higher than the Beastâ€™s AC. You also retain your skill and saving throw proficiencies and use your Proficiency Bonus for them, in addition to gaining the proficiencies of the creature. You can use Beast's skill or saving throw modifier if it's higher than yours. You can cast only your Circle spells, but shape-shifting doesnâ€™t break your Concentration or otherwise interfere with a spell youâ€™ve already cast. &#13;
 			You regain one expended use of your Wild Shape when you finish a Short Rest.</description>
 			<description level="18">You can magically assume the form of a Beast you have learned (you can have {{wild shape:forms}} Known Forms of CR 1 or lower). You immediately gain {{wild shape:thp}} THPs, and you can stay in that form for {{wild shape:hours}} hours or until you use Wild Shape again, have the Incapacitated condition, or die. You can also leave the form early as a Bonus Action. &#13;
-			While transformed your statistics are replaced by the Beast’s, but you retain your creature type; HPs; Hit Dice; Intelligence, Wisdom, and Charisma scores; class features; languages; and feats. Your AC in this form is {{circle forms:ac}}, if it's higher than the Beast’s AC. You also retain your skill and saving throw proficiencies and use your Proficiency Bonus for them, in addition to gaining the proficiencies of the creature. You can use Beast's skill or saving throw modifier if it's higher than yours. You can cast Circle spells in Beast form, and spells that don't have a Material component that is consumed or has a cost. Shape-shifting doesn’t break your Concentration or otherwise interfere with a spell you’ve already cast. &#13;
+			While transformed your statistics are replaced by the Beastâ€™s, but you retain your creature type; HPs; Hit Dice; Intelligence, Wisdom, and Charisma scores; class features; languages; and feats. Your AC in this form is {{circle forms:ac}}, if it's higher than the Beastâ€™s AC. You also retain your skill and saving throw proficiencies and use your Proficiency Bonus for them, in addition to gaining the proficiencies of the creature. You can use Beast's skill or saving throw modifier if it's higher than yours. You can cast Circle spells in Beast form, and spells that don't have a Material component that is consumed or has a cost. Shape-shifting doesnâ€™t break your Concentration or otherwise interfere with a spell youâ€™ve already cast. &#13;
 			You regain one expended use of your Wild Shape when you finish a Short Rest.</description>
 			<description level="20">You can magically assume the form of a Beast you have learned (you can have {{wild shape:forms}} Known Forms of CR 1 or lower). You immediately gain {{wild shape:thp}} THPs, and you can stay in that form for {{wild shape:hours}} hours or until you use Wild Shape again, have the Incapacitated condition, or die. You can also leave the form early as a Bonus Action. &#13;
-			While transformed your statistics are replaced by the Beast’s, but you retain your creature type; HPs; Hit Dice; Intelligence, Wisdom, and Charisma scores; class features; languages; and feats. Your AC in this form is {{circle forms:ac}}, if it's higher than the Beast’s AC. You also retain your skill and saving throw proficiencies and use your Proficiency Bonus for them, in addition to gaining the proficiencies of the creature. You can use Beast's skill or saving throw modifier if it's higher than yours. You can cast Circle spells in Beast form, and spells that don't have a Material component that is consumed or has a cost. Shape-shifting doesn’t break your Concentration or otherwise interfere with a spell you’ve already cast. &#13;
+			While transformed your statistics are replaced by the Beastâ€™s, but you retain your creature type; HPs; Hit Dice; Intelligence, Wisdom, and Charisma scores; class features; languages; and feats. Your AC in this form is {{circle forms:ac}}, if it's higher than the Beastâ€™s AC. You also retain your skill and saving throw proficiencies and use your Proficiency Bonus for them, in addition to gaining the proficiencies of the creature. You can use Beast's skill or saving throw modifier if it's higher than yours. You can cast Circle spells in Beast form, and spells that don't have a Material component that is consumed or has a cost. Shape-shifting doesnâ€™t break your Concentration or otherwise interfere with a spell youâ€™ve already cast. &#13;
 			Whenever you roll Initiative and have no uses of Wild Shape left, you regain one expended use. You regain one expended use of your Wild Shape when you finish a Short Rest.</description>
 		</sheet>
 		<rules>
@@ -75,11 +75,11 @@
 		</rules>
 	</element>
 
-	<element name="Level 3: Circle of the Moon Spells" type="Archetype Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_DRUID_MOON_CIRCLE_OF_MOON_SPELLS">
+	<element name="Level 3: Circle of the Moon Spells" type="Archetype Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_DRUID_MOON_CIRCLE_OF_MOON_SPELLS">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_DRUID_MOON_CIRCLE_OF_MOON_SPELLS</requirements>
 		<description>
 			<p>When you reach a Druid level specified in the Circle of the Moon Spells table, you thereafter always have the listed spells prepared.</p>
-			<p class="indent">In addition, you can cast the spells from this feature while you’re in a Wild Shape form.</p>
+			<p class="indent">In addition, you can cast the spells from this feature while youâ€™re in a Wild Shape form.</p>
 			<h5>Circle of the Moon Spells</h5>
 			<table class="class-features">
 				<thead>
@@ -102,7 +102,7 @@
 		</rules>
 	</element>
 
-	<element name="Level 6: Improved Circle Forms" type="Archetype Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_DRUID_MOON_IMPROVED_CIRCLE_FORMS">
+	<element name="Level 6: Improved Circle Forms" type="Archetype Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_DRUID_MOON_IMPROVED_CIRCLE_FORMS">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_DRUID_MOON_IMPROVED_CIRCLE_FORMS</requirements>
 		<description>
 			<p>While in a Wild Shape form, you gain the following benefits.</p>
@@ -115,7 +115,7 @@
 		</sheet>
 	</element>
 
-	<element name="Level 10: Moonlight Step" type="Archetype Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_DRUID_MOON_MOONLIGHT_STEP">
+	<element name="Level 10: Moonlight Step" type="Archetype Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_DRUID_MOON_MOONLIGHT_STEP">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_DRUID_MOON_MOONLIGHT_STEP</requirements>
 		<description>
 			<p>You magically transport yourself, reappearing amid a burst of moonlight. As a Bonus Action, you teleport up to 30 feet to an unoccupied space you can see, and you have Advantage on the next attack roll you make before the end of this turn.</p>
@@ -133,11 +133,11 @@
 		</rules>
 	</element>
 
-	<element name="Level 14: Lunar Form" type="Archetype Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_DRUID_MOON_LUNAR_FORM">
+	<element name="Level 14: Lunar Form" type="Archetype Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_DRUID_MOON_LUNAR_FORM">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_DRUID_MOON_LUNAR_FORM</requirements>
 		<description>
 			<p>The power of the moon suffuses you, granting you the following benefits.</p>
-			<p class="indent"><em><strong>Improved Lunar Radiance.</strong></em> Once per turn, you can deal an extra 2d10 Radiant damage to a target you hit with a Wild Shape form’s attack.</p>
+			<p class="indent"><em><strong>Improved Lunar Radiance.</strong></em> Once per turn, you can deal an extra 2d10 Radiant damage to a target you hit with a Wild Shape formâ€™s attack.</p>
 			<p class="indent"><em><strong>Shared Moonlight.</strong></em> Whenever you use Moonlight Step, you can also teleport one willing creature. That creature must be within 10 feet of you, and you teleport it to an unoccupied space you can see within 10 feet of your destination space.</p>
 			</description>
 		<sheet display="false" />
@@ -151,3 +151,4 @@
 	<element name="Lunar Form Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_DRUID_MOON_LUNAR_FORM" />
 
 </elements>
+

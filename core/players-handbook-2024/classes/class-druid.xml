@@ -1,15 +1,15 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Druid</name>
-		<description>The Druid class from the Player’s Handbook 2024.</description>
+		<description>The Druid class from the Playerâ€™s Handbook 2024.</description>
 		<author url="https://dndstore.wizards.com/us/en/product/1001494/2024-player-s-handbook-digital-plus-physical-bundle">Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="class-druid.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/core/players-handbook-2024/classes/class-druid.xml" />
+			<file name="class-druid.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/core/players-handbook-2024/classes/class-druid.xml" />
 		</update>
 	</info>
 
-	<element name="Druid" type="Class" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_DRUID">
+	<element name="Druid" type="Class" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_DRUID">
 		<description>
 			<p>Druids belong to ancient orders that call on the forces of nature. Harnessing the magic of animals, plants, and the four elements, Druids heal, transform into animals, and wield elemental destruction.</p>
 			<p class="indent">Revering nature above all, individual Druids gain their magic from nature, a nature deity, or both, and they typically unite with other Druids to perform rites that mark the passage of the seasons and other natural cycles.</p>
@@ -24,19 +24,19 @@
 					<tr><td><b>Weapon Proficiencies</b></td><td class="left">Simple weapons</td></tr>
 					<tr><td><b>Tool Proficiencies</b></td><td class="left">Herbalism Kit</td></tr>
 					<tr><td><b>Armor Training</b></td><td class="left">Light armor and Shields</td></tr>
-					<tr><td><b>Starting Equipment</b></td><td class="left"><i>Choose A or B:</i> (A) Leather Armor, Shield, Sickle, Druidic Focus (Quarterstaff), Explorer’s Pack, Herbalism kit, 9 GP; or (B) 50 GP</td></tr>
+					<tr><td><b>Starting Equipment</b></td><td class="left"><i>Choose A or B:</i> (A) Leather Armor, Shield, Sickle, Druidic Focus (Quarterstaff), Explorerâ€™s Pack, Herbalism kit, 9 GP; or (B) 50 GP</td></tr>
 			</table>
 			</div>
 			<h4>BECOMING A DRUID ...</h4>
 			<h5 style="margin-top:-2em">AS A LEVEL 1 CHARACTER</h5>
 			<ul style="margin-top:-1em; margin-bottom: 0.5em">
 				<li>Gain all the traits in the Core Druid Traits table.</li>
-				<li>Gain the Druid’s level 1 features which are listed in the Druid Features table.</li>
+				<li>Gain the Druidâ€™s level 1 features which are listed in the Druid Features table.</li>
 			</ul>
 			<h5 style="margin-top: 0px">AS A MULTICLASS CHARACTER</h5>
 			<ul style="margin-top:-1em">
 				<li>Gain the following traits from the Core Druid Traits table: Hit Point Die and training with Light armor and Shields.</li>
-				<li>Gain the Druid’s level 1 features which are listed in the Druid Features table.</li>
+				<li>Gain the Druidâ€™s level 1 features which are listed in the Druid Features table.</li>
 			</ul>
 			<h5>DRUID FEATURES</h5>
 			<table class="class-features">
@@ -49,23 +49,23 @@
 					<td colspan="9" style="vertical-align:bottom; border-bottom: 0px">Spell Slots per Spell Level</td>
 				</tr>
 				<tr style="font-weight: bold"><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td></tr>
-				<tr><td>1</td><td class="left">Druidic, Primal Order, Spellcasting</td><td>—</td><td>2</td><td>4</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-				<tr><td>2</td><td class="left">Wild Companion, Wild Shape</td><td>2</td><td>2</td><td>5</td><td>3</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-				<tr><td>3</td><td class="left">Druid Subclass</td><td>2</td><td>2</td><td>6</td><td>4</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-				<tr><td>4</td><td class="left">Ability Score Improvement</td><td>2</td><td>3</td><td>7</td><td>4</td><td>3</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-				<tr><td>5</td><td class="left">Wild Resurgence</td><td>2</td><td>3</td><td>9</td><td>4</td><td>3</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-				<tr><td>6</td><td class="left">Subclass feature</td><td>3</td><td>3</td><td>10</td><td>4</td><td>3</td><td>3</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-				<tr><td>7</td><td class="left">Elemental Fury</td><td>3</td><td>3</td><td>11</td><td>4</td><td>3</td><td>3</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-				<tr><td>8</td><td class="left">Ability Score Improvement</td><td>3</td><td>3</td><td>12</td><td>4</td><td>3</td><td>3</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-				<tr><td>9</td><td class="left">—</td><td>3</td><td>3</td><td>14</td><td>4</td><td>3</td><td>3</td><td>3</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-				<tr><td>10</td><td class="left">Subclass feature</td><td>3</td><td>4</td><td>15</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-				<tr><td>11</td><td class="left">—</td><td>3</td><td>4</td><td>16</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>—</td><td>—</td><td>—</td></tr>
-				<tr><td>12</td><td class="left">Ability Score Improvement</td><td>3</td><td>4</td><td>16</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>—</td><td>—</td><td>—</td></tr>
-				<tr><td>13</td><td class="left">—</td><td>3</td><td>4</td><td>17</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>1</td><td>—</td><td>—</td></tr>
-				<tr><td>14</td><td class="left">Subclass feature</td><td>3</td><td>4</td><td>17</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>1</td><td>—</td><td>—</td></tr>
-				<tr><td>15</td><td class="left">Improved Elemental Fury</td><td>3</td><td>4</td><td>18</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>1</td><td>1</td><td>—</td></tr>
-				<tr><td>16</td><td class="left">Ability Score Improvement</td><td>3</td><td>4</td><td>18</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>1</td><td>1</td><td>—</td></tr>
-				<tr><td>17</td><td class="left">—</td><td>4</td><td>4</td><td>19</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>1</td><td>1</td><td>1</td></tr>
+				<tr><td>1</td><td class="left">Druidic, Primal Order, Spellcasting</td><td>â€”</td><td>2</td><td>4</td><td>2</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td></tr>
+				<tr><td>2</td><td class="left">Wild Companion, Wild Shape</td><td>2</td><td>2</td><td>5</td><td>3</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td></tr>
+				<tr><td>3</td><td class="left">Druid Subclass</td><td>2</td><td>2</td><td>6</td><td>4</td><td>2</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td></tr>
+				<tr><td>4</td><td class="left">Ability Score Improvement</td><td>2</td><td>3</td><td>7</td><td>4</td><td>3</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td></tr>
+				<tr><td>5</td><td class="left">Wild Resurgence</td><td>2</td><td>3</td><td>9</td><td>4</td><td>3</td><td>2</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td></tr>
+				<tr><td>6</td><td class="left">Subclass feature</td><td>3</td><td>3</td><td>10</td><td>4</td><td>3</td><td>3</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td></tr>
+				<tr><td>7</td><td class="left">Elemental Fury</td><td>3</td><td>3</td><td>11</td><td>4</td><td>3</td><td>3</td><td>1</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td></tr>
+				<tr><td>8</td><td class="left">Ability Score Improvement</td><td>3</td><td>3</td><td>12</td><td>4</td><td>3</td><td>3</td><td>2</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td></tr>
+				<tr><td>9</td><td class="left">â€”</td><td>3</td><td>3</td><td>14</td><td>4</td><td>3</td><td>3</td><td>3</td><td>1</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td></tr>
+				<tr><td>10</td><td class="left">Subclass feature</td><td>3</td><td>4</td><td>15</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td></tr>
+				<tr><td>11</td><td class="left">â€”</td><td>3</td><td>4</td><td>16</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>â€”</td><td>â€”</td><td>â€”</td></tr>
+				<tr><td>12</td><td class="left">Ability Score Improvement</td><td>3</td><td>4</td><td>16</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>â€”</td><td>â€”</td><td>â€”</td></tr>
+				<tr><td>13</td><td class="left">â€”</td><td>3</td><td>4</td><td>17</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>1</td><td>â€”</td><td>â€”</td></tr>
+				<tr><td>14</td><td class="left">Subclass feature</td><td>3</td><td>4</td><td>17</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>1</td><td>â€”</td><td>â€”</td></tr>
+				<tr><td>15</td><td class="left">Improved Elemental Fury</td><td>3</td><td>4</td><td>18</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>1</td><td>1</td><td>â€”</td></tr>
+				<tr><td>16</td><td class="left">Ability Score Improvement</td><td>3</td><td>4</td><td>18</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>1</td><td>1</td><td>â€”</td></tr>
+				<tr><td>17</td><td class="left">â€”</td><td>4</td><td>4</td><td>19</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>1</td><td>1</td><td>1</td></tr>
 				<tr><td>18</td><td class="left">Beast Spells</td><td>4</td><td>4</td><td>20</td><td>4</td><td>3</td><td>3</td><td>3</td><td>3</td><td>1</td><td>1</td><td>1</td><td>1</td></tr>
 				<tr><td>19</td><td class="left">Epic Boon</td><td>4</td><td>4</td><td>21</td><td>4</td><td>3</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>1</td><td>1</td></tr>
 				<tr><td>20</td><td class="left">Archdruid</td><td>4</td><td>4</td><td>22</td><td>4</td><td>3</td><td>3</td><td>3</td><td>3</td><td>2</td><td>2</td><td>1</td><td>1</td></tr>
@@ -125,7 +125,7 @@
 		</multiclass>
 	</element>
 
-	<element name="Level 1: Spellcasting" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_DRUID_SPELLCASTING">
+	<element name="Level 1: Spellcasting" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_DRUID_SPELLCASTING">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_DRUID_SPELLCASTING</requirements>
 		<description>
 			<p>You have learned to cast spells through studying the mystical forces of nature.</p>
@@ -134,8 +134,8 @@
 			<p class="indent">When you reach Druid levels 4 and 10, you learn another cantrip of your choice from the Druid spell list, as shown in the Cantrips column of the Druid Features table.</p>
 			<p class="indent"><em><strong>Spell Slots.</strong></em> The Druid Features table shows how many spell slots you have to cast your level 1+ spells. You regain all expended slots when you finish a Long Rest.</p>
 			<p class="indent"><em><strong>Prepared Spells of Level 1+.</strong></em> You prepare the list of level 1+ spells that are available for you to cast with this feature. To start, choose four level 1 spells from the Druid spell list. <i>Animal Friendship</i>, <i>Cure Wounds</i>, <i>Faerie Fire</i>, and <i>Thunderwave</i> are recommended.</p>
-			<p class="indent">The number of spells on your list increases as you gain Druid levels, as shown in the Prepared Spells column of the Druid Features table. Whenever that number increases, choose additional spells from the Druid spell list until the number of spells on your list matches the number on the table. The chosen spells must be of a level for which you have spell slots. For example, if you’re a level 3 Druid, your list of prepared spells can include six spells of levels 1 and 2 in any combination.</p>
-			<p class="indent">If another Druid feature gives you spells that you always have prepared, those spells don’t count against the number of spells you can prepare with this feature, but those spells otherwise count as Druid spells for you.</p>
+			<p class="indent">The number of spells on your list increases as you gain Druid levels, as shown in the Prepared Spells column of the Druid Features table. Whenever that number increases, choose additional spells from the Druid spell list until the number of spells on your list matches the number on the table. The chosen spells must be of a level for which you have spell slots. For example, if youâ€™re a level 3 Druid, your list of prepared spells can include six spells of levels 1 and 2 in any combination.</p>
+			<p class="indent">If another Druid feature gives you spells that you always have prepared, those spells donâ€™t count against the number of spells you can prepare with this feature, but those spells otherwise count as Druid spells for you.</p>
 			<p class="indent"><em><strong>Changing Your Prepared Spells.</strong></em> Whenever you finish a Long Rest, you can change your list of prepared spells, replacing any of the spells with other Druid spells for which you have spell slots.</p>
 			<p class="indent"><em><strong>Spellcasting Ability</strong></em> Wisdom is your spellcasting ability for your Druid spells.</p>
 			<p class="indent"><em><strong>Spellcasting Focus</strong></em> You can use a Druidic Focus as a Spellcasting Focus for your Druid spells.</p>
@@ -198,17 +198,17 @@
 		</rules>
 	</element>
 
-	<element name="Level 1: Druidic" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_DRUID_DRUIDIC">
+	<element name="Level 1: Druidic" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_DRUID_DRUIDIC">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_DRUID_DRUIDIC</requirements>
 		<description>
 			<p>You know Druidic, the secret language of Druids. While learning this ancient tongue, you also unlocked the magic of communicating with animals; you always have the <i>Speak with Animals</i> spell prepared.</p>
-			<p class="indent">You can use Druidic to leave hidden messages. You and others who know Druidic automatically spot such a message. Others spot the message’s presence with a successful DC 15 Intelligence (Investigation) check but can’t decipher it without magic.</p>
+			<p class="indent">You can use Druidic to leave hidden messages. You and others who know Druidic automatically spot such a message. Others spot the messageâ€™s presence with a successful DC 15 Intelligence (Investigation) check but canâ€™t decipher it without magic.</p>
 			<div class="reference">
 				<div element="ID_WOTC_PHB24_SPELL_SPEAK_WITH_ANIMALS" />
 			</div>
 		</description>
 		<sheet alt="Druidic">
-			<description>You can use Druidic to leave hidden messages. You and others who know Druidic automatically spot such a message. Others spot the message’s presence with a successful DC 15 Intelligence (Investigation) check but can’t decipher it without magic.</description>
+			<description>You can use Druidic to leave hidden messages. You and others who know Druidic automatically spot such a message. Others spot the messageâ€™s presence with a successful DC 15 Intelligence (Investigation) check but canâ€™t decipher it without magic.</description>
 		</sheet>
 		<rules>
 			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SPEAK_WITH_ANIMALS" spellcasting="Druid" prepared="true" />
@@ -216,7 +216,7 @@
 		</rules>
 	</element>
 
-	<element name="Level 1: Primal Order" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_DRUID_PRIMAL_ORDER">
+	<element name="Level 1: Primal Order" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_DRUID_PRIMAL_ORDER">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_DRUID_PRIMAL_ORDER</requirements>
 		<description>
 			<p>You have dedicated yourself to one of the following sacred roles of your choice.</p>
@@ -228,7 +228,7 @@
 			<select type="Class Feature" name="Sacred Role (Primal Order)" supports="PHB24 Primal Order" />
 		</rules>
 	</element>
-	<element name="Magician" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_DRUID_PRIMAL_ORDER_MAGICIAN">
+	<element name="Magician" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_DRUID_PRIMAL_ORDER_MAGICIAN">
 		<supports>PHB24 Primal Order</supports>
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_DRUID_PRIMAL_ORDER_MAGICIAN</requirements>
 		<description>
@@ -244,7 +244,7 @@
 			<stat name="nature:misc" value="magician:bonus" bonus="magician" />
 		</rules>
 	</element>
-	<element name="Warden" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_DRUID_PRIMAL_ORDER_WARDEN">
+	<element name="Warden" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_DRUID_PRIMAL_ORDER_WARDEN">
 		<supports>PHB24 Primal Order</supports>
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_DRUID_PRIMAL_ORDER_WARDEN</requirements>
 		<description>
@@ -257,7 +257,7 @@
 		</rules>
 	</element>
 
-	<element name="Level 2: Wild Shape" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_DRUID_WILD_SHAPE">
+	<element name="Level 2: Wild Shape" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_DRUID_WILD_SHAPE">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_DRUID_WILD_SHAPE</requirements>
 		<description>
 			<p>The power of nature allows you to assume the form of an animal. As a Bonus Action, you shape-shift into a Beast form that you have learned for this feature (see "Known Forms" below). You stay in that form for a number of hours equal to half your Druid level or until you use Wild Shape again, have the Incapacitated condition, or die. You can also leave the form early as a Bonus Action.</p>
@@ -278,26 +278,26 @@
 			<p class="indent"><em><strong>Rules While Transformed.</strong></em> While in a form, you retain your personality, memories, and ability to speak, and the following rules apply:</p>
 			<ul class="unstyled" style="text-indent:-1em; margin-left:1em">
 				<li><strong>Temporary Hit Points.</strong> When you assume a Wild Shape form, you gain a number of Temporary Hit Points equal to your Druid level.</li>
-				<li><strong>Game Statistics.</strong> Your game statistics are replaced by the Beast’s stat block, but you retain your creature type; Hit Points; Hit Point Dice; Intelligence, Wisdom, and Charisma scores; class features; languages; and feats. You also retain your skill and saving throw proficiencies and use your Proficiency Bonus for them, in addition to gaining the proficiencies of the creature. If a skill or saving throw modifier in the Beast’s stat block is higher than yours, use the one in the stat block.</li>
-				<li><strong>No Spellcasting.</strong> You can’t cast spells, but shape-shifting doesn’t break your Concentration or otherwise interfere with a spell you’ve already cast.</li>
-				<li><strong>Objects.</strong> Your ability to handle objects is determined by the form’s limbs rather than your own. In addition, you choose whether your equipment falls in your space, merges into your new form, or is worn by it. Worn equipment functions as normal, but the DM decides whether it’s practical for the new form to wear a piece of equipment based on the creature’s size and shape. Your equipment doesn’t change size or shape to match the new form, and any equipment that the new form can’t wear must either fall to the ground or merge with the form. Equipment that merges with the form has no effect while you’re in that form.</li>
+				<li><strong>Game Statistics.</strong> Your game statistics are replaced by the Beastâ€™s stat block, but you retain your creature type; Hit Points; Hit Point Dice; Intelligence, Wisdom, and Charisma scores; class features; languages; and feats. You also retain your skill and saving throw proficiencies and use your Proficiency Bonus for them, in addition to gaining the proficiencies of the creature. If a skill or saving throw modifier in the Beastâ€™s stat block is higher than yours, use the one in the stat block.</li>
+				<li><strong>No Spellcasting.</strong> You canâ€™t cast spells, but shape-shifting doesnâ€™t break your Concentration or otherwise interfere with a spell youâ€™ve already cast.</li>
+				<li><strong>Objects.</strong> Your ability to handle objects is determined by the formâ€™s limbs rather than your own. In addition, you choose whether your equipment falls in your space, merges into your new form, or is worn by it. Worn equipment functions as normal, but the DM decides whether itâ€™s practical for the new form to wear a piece of equipment based on the creatureâ€™s size and shape. Your equipment doesnâ€™t change size or shape to match the new form, and any equipment that the new form canâ€™t wear must either fall to the ground or merge with the form. Equipment that merges with the form has no effect while youâ€™re in that form.</li>
 			</ul>
 		</description>
 		<sheet alt="Wild Shape" action="Bonus Action" usage="{{wild shape:uses}}/Long Rest">
 			<description>You can magically assume the form of a Beast you have learned (you can have {{wild shape:forms}} Known Forms of CR 1/4 or lower without a Fly Speed). You immediately gain {{wild shape:thp}} THPs, and you can stay in that form for {{wild shape:hours}} hours or until you use Wild Shape again, have the Incapacitated condition, or die. You can also leave the form early as a Bonus Action. &#13;
-			While transformed your statistics are replaced by the Beast’s, but you retain your creature type; HP; Hit Dice; Intelligence, Wisdom, and Charisma scores; class features; languages; and feats. You also retain your skill and saving throw proficiencies and use your Proficiency Bonus for them, in addition to gaining the proficiencies of the creature. You can use Beast's skill or saving throw modifier if it's higher than yours. You can’t cast spells, but shape-shifting doesn’t break your Concentration or otherwise interfere with a spell you’ve already cast. &#13;
+			While transformed your statistics are replaced by the Beastâ€™s, but you retain your creature type; HP; Hit Dice; Intelligence, Wisdom, and Charisma scores; class features; languages; and feats. You also retain your skill and saving throw proficiencies and use your Proficiency Bonus for them, in addition to gaining the proficiencies of the creature. You can use Beast's skill or saving throw modifier if it's higher than yours. You canâ€™t cast spells, but shape-shifting doesnâ€™t break your Concentration or otherwise interfere with a spell youâ€™ve already cast. &#13;
 			You regain one expended use of your Wild Shape when you finish a Short Rest.</description>
 			<description level="4">You can magically assume the form of a Beast you have learned (you can have {{wild shape:forms}} Known Forms of CR 1/2 or lower without a Fly Speed). You immediately gain {{wild shape:thp}} THPs, and you can stay in that form for {{wild shape:hours}} hours or until you use Wild Shape again, have the Incapacitated condition, or die. You can also leave the form early as a Bonus Action. &#13;
-			While transformed your statistics are replaced by the Beast’s, but you retain your creature type; HP; Hit Dice; Intelligence, Wisdom, and Charisma scores; class features; languages; and feats. You also retain your skill and saving throw proficiencies and use your Proficiency Bonus for them, in addition to gaining the proficiencies of the creature. You can use Beast's skill or saving throw modifier if it's higher than yours. You can’t cast spells, but shape-shifting doesn’t break your Concentration or otherwise interfere with a spell you’ve already cast. &#13;
+			While transformed your statistics are replaced by the Beastâ€™s, but you retain your creature type; HP; Hit Dice; Intelligence, Wisdom, and Charisma scores; class features; languages; and feats. You also retain your skill and saving throw proficiencies and use your Proficiency Bonus for them, in addition to gaining the proficiencies of the creature. You can use Beast's skill or saving throw modifier if it's higher than yours. You canâ€™t cast spells, but shape-shifting doesnâ€™t break your Concentration or otherwise interfere with a spell youâ€™ve already cast. &#13;
 			You regain one expended use of your Wild Shape when you finish a Short Rest.</description>
 			<description level="8">You can magically assume the form of a Beast you have learned (you can have {{wild shape:forms}} Known Forms of CR 1 or lower). You immediately gain {{wild shape:thp}} THPs, and you can stay in that form for {{wild shape:hours}} hours or until you use Wild Shape again, have the Incapacitated condition, or die. You can also leave the form early as a Bonus Action. &#13;
-			While transformed your statistics are replaced by the Beast’s, but you retain your creature type; HP; Hit Dice; Intelligence, Wisdom, and Charisma scores; class features; languages; and feats. You also retain your skill and saving throw proficiencies and use your Proficiency Bonus for them, in addition to gaining the proficiencies of the creature. You can use Beast's skill or saving throw modifier if it's higher than yours. You can’t cast spells, but shape-shifting doesn’t break your Concentration or otherwise interfere with a spell you’ve already cast. &#13;
+			While transformed your statistics are replaced by the Beastâ€™s, but you retain your creature type; HP; Hit Dice; Intelligence, Wisdom, and Charisma scores; class features; languages; and feats. You also retain your skill and saving throw proficiencies and use your Proficiency Bonus for them, in addition to gaining the proficiencies of the creature. You can use Beast's skill or saving throw modifier if it's higher than yours. You canâ€™t cast spells, but shape-shifting doesnâ€™t break your Concentration or otherwise interfere with a spell youâ€™ve already cast. &#13;
 			You regain one expended use of your Wild Shape when you finish a Short Rest.</description>
 			<description level="18">You can magically assume the form of a Beast you have learned (you can have {{wild shape:forms}} Known Forms of CR 1 or lower). You immediately gain {{wild shape:thp}} THPs, and you can stay in that form for {{wild shape:hours}} hours or until you use Wild Shape again, have the Incapacitated condition, or die. You can also leave the form early as a Bonus Action. &#13;
-			While transformed your statistics are replaced by the Beast’s, but you retain your creature type; HP; Hit Dice; Intelligence, Wisdom, and Charisma scores; class features; languages; and feats. You also retain your skill and saving throw proficiencies and use your Proficiency Bonus for them, in addition to gaining the proficiencies of the creature. You can use Beast's skill or saving throw modifier if it's higher than yours. You can cast spells in Beast form, except for any spell that has a Material component that is consumed or has a cost. Shape-shifting doesn’t break your Concentration or otherwise interfere with a spell you’ve already cast. &#13;
+			While transformed your statistics are replaced by the Beastâ€™s, but you retain your creature type; HP; Hit Dice; Intelligence, Wisdom, and Charisma scores; class features; languages; and feats. You also retain your skill and saving throw proficiencies and use your Proficiency Bonus for them, in addition to gaining the proficiencies of the creature. You can use Beast's skill or saving throw modifier if it's higher than yours. You can cast spells in Beast form, except for any spell that has a Material component that is consumed or has a cost. Shape-shifting doesnâ€™t break your Concentration or otherwise interfere with a spell youâ€™ve already cast. &#13;
 			You regain one expended use of your Wild Shape when you finish a Short Rest.</description>
 			<description level="20">You can magically assume the form of a Beast you have learned (you can have {{wild shape:forms}} Known Forms of CR 1 or lower). You immediately gain {{wild shape:thp}} THPs, and you can stay in that form for {{wild shape:hours}} hours or until you use Wild Shape again, have the Incapacitated condition, or die. You can also leave the form early as a Bonus Action. &#13;
-			While transformed your statistics are replaced by the Beast’s, but you retain your creature type; HP; Hit Dice; Intelligence, Wisdom, and Charisma scores; class features; languages; and feats. You also retain your skill and saving throw proficiencies and use your Proficiency Bonus for them, in addition to gaining the proficiencies of the creature. You can use Beast's skill or saving throw modifier if it's higher than yours. You can cast spells in Beast form, except for any spell that has a Material component that is consumed or has a cost. Shape-shifting doesn’t break your Concentration or otherwise interfere with a spell you’ve already cast. &#13;
+			While transformed your statistics are replaced by the Beastâ€™s, but you retain your creature type; HP; Hit Dice; Intelligence, Wisdom, and Charisma scores; class features; languages; and feats. You also retain your skill and saving throw proficiencies and use your Proficiency Bonus for them, in addition to gaining the proficiencies of the creature. You can use Beast's skill or saving throw modifier if it's higher than yours. You can cast spells in Beast form, except for any spell that has a Material component that is consumed or has a cost. Shape-shifting doesnâ€™t break your Concentration or otherwise interfere with a spell youâ€™ve already cast. &#13;
 			Whenever you roll Initiative and have no uses of Wild Shape left, you regain one expended use. You regain one expended use of your Wild Shape when you finish a Short Rest.</description>
 		</sheet>
 		<rules>
@@ -312,7 +312,7 @@
 		</rules>
 	</element>
 
-	<element name="Level 2: Wild Companion" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_DRUID_WILD_COMPANION">
+	<element name="Level 2: Wild Companion" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_DRUID_WILD_COMPANION">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_DRUID_WILD_COMPANION</requirements>
 		<description>
 			<p>You can summon a nature spirit that assumes an animal form to aid you. As a Magic action, you can expend a spell slot or a use of Wild Shape to cast the <i>Find Familiar</i> spell without Material components.</p>
@@ -326,10 +326,10 @@
 		</sheet>
 	</element>
 
-	<element name="Level 3: Druid Subclass" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_DRUID_DRUID_SUBCLASS">
+	<element name="Level 3: Druid Subclass" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_DRUID_DRUID_SUBCLASS">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_DRUID_DRUID_SUBCLASS</requirements>
 		<description>
-			<p>You gain a Druid subclass of your choice. A subclass is a specialization that grants you features at certain Druid levels. For the rest of your career, you gain each of your subclass’s features that are of your Druid level or lower.</p>
+			<p>You gain a Druid subclass of your choice. A subclass is a specialization that grants you features at certain Druid levels. For the rest of your career, you gain each of your subclassâ€™s features that are of your Druid level or lower.</p>
 		</description>
 		<sheet display="false"/>
 		<rules>
@@ -337,7 +337,7 @@
 		</rules>
 	</element>
 
-	<element name="Level 4: Ability Score Improvement" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_DRUID_ABILITY_SCORE_IMPROVEMENT">
+	<element name="Level 4: Ability Score Improvement" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_DRUID_ABILITY_SCORE_IMPROVEMENT">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_DRUID_ABILITY_SCORE_IMPROVEMENT</requirements>
 		<compendium display="false" />
 		<description>
@@ -352,11 +352,11 @@
 		</rules>
 	</element>
 
-	<element name="Level 5: Wild Resurgence" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_DRUID_WILD_RESURGENCE">
+	<element name="Level 5: Wild Resurgence" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_DRUID_WILD_RESURGENCE">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_DRUID_WILD_RESURGENCE</requirements>
 		<description>
 			<p>Once on each of your turns, if you have no uses of Wild Shape left, you can give yourself one use by expending a spell slot (no action required).</p>
-			<p class="indent">In addition, you can expend one use of Wild Shape (no action required) to give yourself a level 1 spell slot, but you can’t do so again until you finish a Long Rest.</p>
+			<p class="indent">In addition, you can expend one use of Wild Shape (no action required) to give yourself a level 1 spell slot, but you canâ€™t do so again until you finish a Long Rest.</p>
 		</description>
 		<sheet alt="Wild Resurgence" usage="1/Turn">
 			<description>If you have no uses of Wild Shape left, you can give yourself one use by expending a spell slot. &#13;
@@ -366,19 +366,19 @@
 		</sheet>
 	</element>
 
-	<element name="Level 7: Elemental Fury" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_DRUID_ELEMENTAL_FURY">
+	<element name="Level 7: Elemental Fury" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_DRUID_ELEMENTAL_FURY">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_DRUID_ELEMENTAL_FURY</requirements>
 		<description>
 			<p>The might of the elements flows through you. You gain one of the following options of your choice.</p>
 			<p class="indent"><em><strong>Potent Spellcasting.</strong></em> Add your Wisdom modifier to the damage you deal with any Druid cantrip.</p>
-			<p class="indent"><em><strong>Primal Strike.</strong></em> Once on each of your turns when you hit a creature with an attack roll using a weapon or a Beast form’s attack in Wild Shape, you can cause the target to take an extra 1d8 Cold, Fire, Lightning, or Thunder damage (choose when you hit).</p>
+			<p class="indent"><em><strong>Primal Strike.</strong></em> Once on each of your turns when you hit a creature with an attack roll using a weapon or a Beast formâ€™s attack in Wild Shape, you can cause the target to take an extra 1d8 Cold, Fire, Lightning, or Thunder damage (choose when you hit).</p>
 		</description>
 		<sheet display="false" />
 		<rules>
 			<select type="Class Feature" name="Elemental Fury Option (Druid 7)" supports="Elemental Fury" />
 		</rules>
 	</element>
-	<element name="Potent Spellcasting" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_DRUID_ELEMENTAL_FURY_POTENT_SPELLCASTING">
+	<element name="Potent Spellcasting" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_DRUID_ELEMENTAL_FURY_POTENT_SPELLCASTING">
 		<supports>Elemental Fury</supports>
 		<description>
 			<p>Add your Wisdom modifier to the damage you deal with any Druid cantrip.</p>
@@ -388,28 +388,28 @@
 			<description level="15">Your Druid cantrips deal an additional +{{wisdom:modifier}} damage, and those with a range of 10ft or greater now have a range of 300ft.</description>
 		</sheet>
 	</element>
-	<element name="Primal Strike" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_DRUID_ELEMENTAL_FURY_PRIMAL_STRIKE">
+	<element name="Primal Strike" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_DRUID_ELEMENTAL_FURY_PRIMAL_STRIKE">
 		<supports>Elemental Fury</supports>
 		<description>
-			<p>Once on each of your turns when you hit a creature with an attack roll using a weapon or a Beast form’s attack in Wild Shape, you can cause the target to take an extra 1d8 Cold, Fire, Lightning, or Thunder damage (choose when you hit).</p>
+			<p>Once on each of your turns when you hit a creature with an attack roll using a weapon or a Beast formâ€™s attack in Wild Shape, you can cause the target to take an extra 1d8 Cold, Fire, Lightning, or Thunder damage (choose when you hit).</p>
 		</description>
 		<sheet alt="Primal Strike" usage="1/Turn">
-			<description>When you hit a creature with an attack roll using a weapon or a Beast form’s attack in Wild Shape, you can cause the target to take an extra 1d8 Cold, Fire, Lightning, or Thunder damage (choose when you hit).</description>
-			<description level="15">When you hit a creature with an attack roll using a weapon or a Beast form’s attack in Wild Shape, you can cause the target to take an extra 2d8 Cold, Fire, Lightning, or Thunder damage (choose when you hit).</description>
+			<description>When you hit a creature with an attack roll using a weapon or a Beast formâ€™s attack in Wild Shape, you can cause the target to take an extra 1d8 Cold, Fire, Lightning, or Thunder damage (choose when you hit).</description>
+			<description level="15">When you hit a creature with an attack roll using a weapon or a Beast formâ€™s attack in Wild Shape, you can cause the target to take an extra 2d8 Cold, Fire, Lightning, or Thunder damage (choose when you hit).</description>
 		</sheet>
 	</element>
 
-	<element name="Level 15: Improved Elemental Fury" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_DRUID_IMPROVED_ELEMENTAL_FURY">
+	<element name="Level 15: Improved Elemental Fury" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_DRUID_IMPROVED_ELEMENTAL_FURY">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_DRUID_IMPROVED_ELEMENTAL_FURY</requirements>
 		<description>
 			<p>The option you chose for Elemental Fury grows more powerful, as detailed below.</p>
-			<p class="indent"><em><strong>Potent Spellcasting.</strong></em> When you cast a Druid cantrip with a range of 10 feet or greater, the spell’s range increases by 300 feet.</p>
+			<p class="indent"><em><strong>Potent Spellcasting.</strong></em> When you cast a Druid cantrip with a range of 10 feet or greater, the spellâ€™s range increases by 300 feet.</p>
 			<p class="indent"><em><strong>Primal Strike.</strong></em> The extra damage of your Primal Strike increases to 2d8.</p>
 		</description>
 		<sheet display="false" />
 	</element>
 
-	<element name="Level 18: Beast Spells" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_DRUID_BEAST_SPELLS">
+	<element name="Level 18: Beast Spells" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_DRUID_BEAST_SPELLS">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_DRUID_BEAST_SPELLS</requirements>
 		<description>
 			<p>While using Wild Shape, you can cast spells in Beast form, except for any spell that has a Material component with a cost specified or that consumes its Material component.</p>
@@ -417,7 +417,7 @@
 		<sheet display="false" />
 	</element>
 
-	<element name="Level 19: Epic Boon" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_DRUID_EPIC_BOON">
+	<element name="Level 19: Epic Boon" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_DRUID_EPIC_BOON">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_DRUID_EPIC_BOON</requirements>
 		<description>
 			<p>You gain an Epic Boon feat or another feat of your choice for which you qualify. Boon of Dimensional Travel is recommended.</p>
@@ -428,12 +428,12 @@
 		</rules>
 	</element>
 
-	<element name="Level 20: Archdruid" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_DRUID_ARCHDRUID">
+	<element name="Level 20: Archdruid" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_DRUID_ARCHDRUID">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_DRUID_ARCHDRUID</requirements>
 		<description>
 			<p>The vitality of nature constantly blooms within you, granting you the following benefits.</p>
 			<p class="indent"><em><strong>Evergreen Wild Shape.</strong></em> Whenever you roll Initiative and have no uses of Wild Shape left, you regain one expended use of it.</p>
-			<p class="indent"><em><strong>Nature Magician.</strong></em> You can convert uses of Wild Shape into a spell slot (no action required). Choose a number of your unexpended uses of Wild Shape and convert them into a single spell slot, with each use contributing 2 spell levels. For example, if you convert two uses of Wild Shape, you produce a level 4 spell slot. Once you use this benefit, you can’t do so again until you finish a Long Rest.</p>
+			<p class="indent"><em><strong>Nature Magician.</strong></em> You can convert uses of Wild Shape into a spell slot (no action required). Choose a number of your unexpended uses of Wild Shape and convert them into a single spell slot, with each use contributing 2 spell levels. For example, if you convert two uses of Wild Shape, you produce a level 4 spell slot. Once you use this benefit, you canâ€™t do so again until you finish a Long Rest.</p>
 			<p class="indent"><em><strong>Longevity.</strong></em> The primal magic that you wield causes you to age more slowly. For every ten years that pass, your body ages only one year.</p>
 		</description>
 		<sheet alt="Archdruid">
@@ -459,3 +459,4 @@
 	<element name="Archdruid Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_DRUID_ARCHDRUID" />
 
 </elements>
+

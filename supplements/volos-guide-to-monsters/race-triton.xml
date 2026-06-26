@@ -1,12 +1,12 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Triton</name>
 		<update version="0.1.5">
-			<file name="race-triton.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/volos-guide-to-monsters/race-triton.xml" />
+			<file name="race-triton.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/volos-guide-to-monsters/race-triton.xml" />
 		</update>
 	</info>
-	<element name="Triton" type="Race" source="Volo’s Guide to Monsters" id="ID_WOTC_VGTM_RACE_TRITON">
+	<element name="Triton" type="Race" source="Voloâ€™s Guide to Monsters" id="ID_WOTC_VGTM_RACE_TRITON">
 		<description>
 			<p class="flavor">Tritons guard the ocean depths, building small settlements beside deep trenches, portals to the elemental planes, and other dangerous spots far from the eyes of land-bound folk. Long-established guardians of the deep ocean floor, in recent years the noble tritons have become increasingly active in the world above.</p>
 			<h4>AQUATIC CRUSADERS</h4>
@@ -55,7 +55,7 @@
 			<p class="indent"><strong><em>Size.</em></strong> Tritons are slightly sli'orter than humans, averaging about 5 feet tall. Your size is Medium.</p>
 			<p class="indent"><strong><em>Speed.</em></strong> Your base walking speed is 30 feet, and you have a swimming speed of 30 feet.</p>
 			<p class="indent"><strong><em>Amphibious.</em></strong> You can breathe air and water.</p>
-			<p class="indent"><strong><em>Control Air and Water.</em></strong> A child of the sea, you can call on the magic of elemental air and water. You can cast fog cloud with this trait. Starting at 3rd level, you can cast gust of wind with it, and starting at 5th level, you can also cast wall of water with it (see the spell in the sidebar). Once you cast a spell with this trait, you can’t cast that spell with it again until you finish a long rest. Charisma is your spellcasting ability for these spells.</p>
+			<p class="indent"><strong><em>Control Air and Water.</em></strong> A child of the sea, you can call on the magic of elemental air and water. You can cast fog cloud with this trait. Starting at 3rd level, you can cast gust of wind with it, and starting at 5th level, you can also cast wall of water with it (see the spell in the sidebar). Once you cast a spell with this trait, you canâ€™t cast that spell with it again until you finish a long rest. Charisma is your spellcasting ability for these spells.</p>
 			<p class="indent"><strong><em>Darkvision.</em></strong> You can see in dim light within 60 feet of you as if it were bright light and in darkness as if it were dim light. You can't discern color in darkness, only shades of gray.</p>
 			<p class="indent"><strong><em>Emissary of the Sea.</em></strong> Aquatic beasts have an extraordinary affinity with your people. You can communicate simple ideas with beasts that can breathe water. They can understand the meaning of your words, though you have no special ability to understand them in return.</p>
 			<p class="indent"><strong><em>Guardians of the Depths.</em></strong> Adapted to even the most extreme ocean depths, you have resistance to cold damage.</p>
@@ -89,7 +89,7 @@
 			<grant type="Racial Trait" id="ID_WOTC_VGTM_RACIAL_TRAIT_TRITON_GUARDIANS_OF_THE_DEPTHS" />
 		</rules>
 	</element>
-	<element name="Amphibious" type="Racial Trait" source="Volo’s Guide to Monsters" id="ID_WOTC_VGTM_RACIAL_TRAIT_TRITON_AMPHIBIOUS">
+	<element name="Amphibious" type="Racial Trait" source="Voloâ€™s Guide to Monsters" id="ID_WOTC_VGTM_RACIAL_TRAIT_TRITON_AMPHIBIOUS">
 		<description>
 			<p>You can breathe air and water.</p>
 		</description>
@@ -97,9 +97,9 @@
 			<description>You can breathe air and water.</description>
 		</sheet>
 	</element>
-	<element name="Control Air and Water" type="Racial Trait" source="Volo’s Guide to Monsters" id="ID_WOTC_VGTM_RACIAL_TRAIT_TRITON_CONTROL_AIR_AND_WATER">
+	<element name="Control Air and Water" type="Racial Trait" source="Voloâ€™s Guide to Monsters" id="ID_WOTC_VGTM_RACIAL_TRAIT_TRITON_CONTROL_AIR_AND_WATER">
 		<description>
-			<p>A child of the sea, you can call on the magic of elemental air and water. You can cast fog cloud with this trait. Starting at 3rd level, you can cast gust of wind with it, and starting at 5th level, you can also cast wall of water with it. Once you cast a spell with this trait, you can’t cast that spell with it again until you finish a long rest. Charisma is your spellcasting ability for these spells.</p>
+			<p>A child of the sea, you can call on the magic of elemental air and water. You can cast fog cloud with this trait. Starting at 3rd level, you can cast gust of wind with it, and starting at 5th level, you can also cast wall of water with it. Once you cast a spell with this trait, you canâ€™t cast that spell with it again until you finish a long rest. Charisma is your spellcasting ability for these spells.</p>
 		</description>
 		<sheet>
 			<description>You can cast fog cloud once per long rest. Charisma is your spellcasting ability for this spell.</description>
@@ -112,7 +112,7 @@
 			<grant type="Spell" id="ID_VGTM_SPELL_WALL_OF_WATER" level="5" />
 		</rules>
 	</element>
-	<element name="Emissary of the Sea" type="Racial Trait" source="Volo’s Guide to Monsters" id="ID_WOTC_VGTM_RACIAL_TRAIT_TRITON_EMISSARY_OF_THE_SEA">
+	<element name="Emissary of the Sea" type="Racial Trait" source="Voloâ€™s Guide to Monsters" id="ID_WOTC_VGTM_RACIAL_TRAIT_TRITON_EMISSARY_OF_THE_SEA">
 		<description>
 			<p>Aquatic beasts have an extraordinary affinity with your people. You can communicate simple ideas with beasts that can breathe water. They can understand the meaning of your words, though you have no special ability to understand them in return.</p>
 		</description>
@@ -120,7 +120,7 @@
 			<description>You can communicate simple ideas with beasts that can breathe water. They can understand the meaning of your words, though you have no special ability to understand them in return.</description>
 		</sheet>
 	</element>
-	<element name="Guardians of the Depths" type="Racial Trait" source="Volo’s Guide to Monsters" id="ID_WOTC_VGTM_RACIAL_TRAIT_TRITON_GUARDIANS_OF_THE_DEPTHS">
+	<element name="Guardians of the Depths" type="Racial Trait" source="Voloâ€™s Guide to Monsters" id="ID_WOTC_VGTM_RACIAL_TRAIT_TRITON_GUARDIANS_OF_THE_DEPTHS">
 		<description>
 			<p>Adapted to even the most extreme ocean depths, you have resistance to cold damage.</p>
 		</description>
@@ -130,3 +130,4 @@
 		</rules>
 	</element>
 </elements>
+

@@ -1,19 +1,19 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Sorcerer</name>
-		<description>The Sorcerer class from the Player’s Handbook 2024.</description>
+		<description>The Sorcerer class from the Playerâ€™s Handbook 2024.</description>
 		<author url="https://dndstore.wizards.com/us/en/product/1001494/2024-player-s-handbook-digital-plus-physical-bundle">Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="class-sorcerer.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/core/players-handbook-2024/classes/class-sorcerer.xml" />
+			<file name="class-sorcerer.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/core/players-handbook-2024/classes/class-sorcerer.xml" />
 		</update>
 	</info>
 
-	<element name="Sorcerer" type="Class" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_SORCERER">
+	<element name="Sorcerer" type="Class" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_SORCERER">
 		<description>
-			<p>Sorcerers wield innate magic that is stamped into their being. Some Sorcerers can’t name the origin of their power, while others trace it to strange events in their personal or family history. The blessing of a dragon or a dryad at a baby’s birth or the strike of lightning from a clear sky might spark a Sorcerer’s gift. So too might the gift of a deity, exposure to the strange magic of another plane of existence, or a glimpse into the inner workings of reality. Whatever the origin, the result is an indelible mark on the Sorcerer, a churning magic that can be passed down through generations.</p>
-			<p class="indent">Sorcerers don’t learn magic; the raw, roiling power of magic is part of them. The essential art of a Sorcerer is learning to harness and channel that innate magic, allowing the Sorcerer to discover new and staggering ways to unleash their power. As Sorcerers master their innate magic, they grow more attuned to its origin, developing distinct powers that reflect its source.</p>
-			<p class="indent">Sorcerers are rare. Some family lines produce exactly one Sorcerer in every generation, but most of the time, the talents of sorcery appear as a fluke. People who have this magical power soon discover that it doesn’t like to stay quiet. A Sorcerer’s magic wants to be wielded.</p>
+			<p>Sorcerers wield innate magic that is stamped into their being. Some Sorcerers canâ€™t name the origin of their power, while others trace it to strange events in their personal or family history. The blessing of a dragon or a dryad at a babyâ€™s birth or the strike of lightning from a clear sky might spark a Sorcererâ€™s gift. So too might the gift of a deity, exposure to the strange magic of another plane of existence, or a glimpse into the inner workings of reality. Whatever the origin, the result is an indelible mark on the Sorcerer, a churning magic that can be passed down through generations.</p>
+			<p class="indent">Sorcerers donâ€™t learn magic; the raw, roiling power of magic is part of them. The essential art of a Sorcerer is learning to harness and channel that innate magic, allowing the Sorcerer to discover new and staggering ways to unleash their power. As Sorcerers master their innate magic, they grow more attuned to its origin, developing distinct powers that reflect its source.</p>
+			<p class="indent">Sorcerers are rare. Some family lines produce exactly one Sorcerer in every generation, but most of the time, the talents of sorcery appear as a fluke. People who have this magical power soon discover that it doesnâ€™t like to stay quiet. A Sorcererâ€™s magic wants to be wielded.</p>
 			<div class="sidebar">
 				<h5>CORE SORCERER TRAITS</h5>
 				<table>
@@ -23,19 +23,19 @@
 					<tr><td><b>Skill Proficiencies</b></td><td class="left"><i>Choose 2:</i> Arcana, Deception, Insight, Intimidation, Persuasion, or Religion</td></tr>
 					<tr><td><b>Weapon Proficiencies</b></td><td class="left">Simple weapons</td></tr>
 					<tr><td><b>Armor Training</b></td><td class="left">None</td></tr>
-					<tr><td><b>Starting Equipment</b></td><td class="left"><i>Choose A or B:</i> (A) Spear, 2 Daggers, Arcane Focus (crystal), Dungeoneer’s Pack, and 28 GP; or (B) 50 GP</td></tr>
+					<tr><td><b>Starting Equipment</b></td><td class="left"><i>Choose A or B:</i> (A) Spear, 2 Daggers, Arcane Focus (crystal), Dungeoneerâ€™s Pack, and 28 GP; or (B) 50 GP</td></tr>
 				</table>
 			</div>
 			<h4>BECOMING A SORCERER ...</h4>
 			<h5 style="margin-top:-2em">AS A LEVEL 1 CHARACTER</h5>
 			<ul style="margin-top:-1em; margin-bottom: 0.5em">
 				<li>Gain all the traits in the Core Sorcerer Traits table.</li>
-				<li>Gain the Sorcerer’s level 1 features which are listed in the Sorcerer Features table.</li>
+				<li>Gain the Sorcererâ€™s level 1 features which are listed in the Sorcerer Features table.</li>
 			</ul>
 			<h5 style="margin-top: 0px">AS A MULTICLASS CHARACTER</h5>
 			<ul style="margin-top:-1em">
 				<li>Gain the Hit Point Die trait from the Core Sorcerer Traits table.</li>
-				<li>Gain the Sorcerer’s level 1 features which are listed in the Sorcerer Features table.</li>
+				<li>Gain the Sorcererâ€™s level 1 features which are listed in the Sorcerer Features table.</li>
 			</ul>
 			<h5>SORCERER FEATURES</h5>
 			<table class="class-features">
@@ -48,22 +48,22 @@
 					<td colspan="9" style="vertical-align:bottom; border-bottom: 0px">Spell Slots per Spell Level</td>
 				</tr>
 				<tr style="font-weight: bold"><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td></tr>
-				<tr><td>1</td><td class="left">Spellcasting, Innate Sorcery</td><td>—</td><td>4</td><td>2</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-				<tr><td>2</td><td class="left">Font of Magic, Metamagic</td><td>2</td><td>4</td><td>4</td><td>3</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-				<tr><td>3</td><td class="left">Sorcerer Subclass</td><td>3</td><td>4</td><td>6</td><td>4</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-				<tr><td>4</td><td class="left">Ability Score Improvement</td><td>4</td><td>5</td><td>7</td><td>4</td><td>3</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-				<tr><td>5</td><td class="left">Sorcerous Restoration</td><td>5</td><td>5</td><td>9</td><td>4</td><td>3</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-				<tr><td>6</td><td class="left">Subclass feature</td><td>6</td><td>5</td><td>10</td><td>4</td><td>3</td><td>3</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-				<tr><td>7</td><td class="left">Sorcery Incarnate</td><td>7</td><td>5</td><td>11</td><td>4</td><td>3</td><td>3</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-				<tr><td>8</td><td class="left">Ability Score Improvement</td><td>8</td><td>5</td><td>12</td><td>4</td><td>3</td><td>3</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-				<tr><td>9</td><td class="left">—</td><td>9</td><td>5</td><td>14</td><td>4</td><td>3</td><td>3</td><td>3</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-				<tr><td>10</td><td class="left">Metamagic</td><td>10</td><td>6</td><td>15</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-				<tr><td>11</td><td class="left">—</td><td>11</td><td>6</td><td>16</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>—</td><td>—</td><td>—</td></tr>
-				<tr><td>12</td><td class="left">Ability Score Improvement</td><td>12</td><td>6</td><td>16</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>—</td><td>—</td><td>—</td></tr>
-				<tr><td>13</td><td class="left">—</td><td>13</td><td>6</td><td>17</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>1</td><td>—</td><td>—</td></tr>
-				<tr><td>14</td><td class="left">Subclass feature</td><td>14</td><td>6</td><td>17</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>1</td><td>—</td><td>—</td></tr>
-				<tr><td>15</td><td class="left">—</td><td>15</td><td>6</td><td>18</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>1</td><td>1</td><td>—</td></tr>
-				<tr><td>16</td><td class="left">Ability Score Improvement</td><td>16</td><td>6</td><td>18</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>1</td><td>1</td><td>—</td></tr>
+				<tr><td>1</td><td class="left">Spellcasting, Innate Sorcery</td><td>â€”</td><td>4</td><td>2</td><td>2</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td></tr>
+				<tr><td>2</td><td class="left">Font of Magic, Metamagic</td><td>2</td><td>4</td><td>4</td><td>3</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td></tr>
+				<tr><td>3</td><td class="left">Sorcerer Subclass</td><td>3</td><td>4</td><td>6</td><td>4</td><td>2</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td></tr>
+				<tr><td>4</td><td class="left">Ability Score Improvement</td><td>4</td><td>5</td><td>7</td><td>4</td><td>3</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td></tr>
+				<tr><td>5</td><td class="left">Sorcerous Restoration</td><td>5</td><td>5</td><td>9</td><td>4</td><td>3</td><td>2</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td></tr>
+				<tr><td>6</td><td class="left">Subclass feature</td><td>6</td><td>5</td><td>10</td><td>4</td><td>3</td><td>3</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td></tr>
+				<tr><td>7</td><td class="left">Sorcery Incarnate</td><td>7</td><td>5</td><td>11</td><td>4</td><td>3</td><td>3</td><td>1</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td></tr>
+				<tr><td>8</td><td class="left">Ability Score Improvement</td><td>8</td><td>5</td><td>12</td><td>4</td><td>3</td><td>3</td><td>2</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td></tr>
+				<tr><td>9</td><td class="left">â€”</td><td>9</td><td>5</td><td>14</td><td>4</td><td>3</td><td>3</td><td>3</td><td>1</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td></tr>
+				<tr><td>10</td><td class="left">Metamagic</td><td>10</td><td>6</td><td>15</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>â€”</td><td>â€”</td><td>â€”</td><td>â€”</td></tr>
+				<tr><td>11</td><td class="left">â€”</td><td>11</td><td>6</td><td>16</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>â€”</td><td>â€”</td><td>â€”</td></tr>
+				<tr><td>12</td><td class="left">Ability Score Improvement</td><td>12</td><td>6</td><td>16</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>â€”</td><td>â€”</td><td>â€”</td></tr>
+				<tr><td>13</td><td class="left">â€”</td><td>13</td><td>6</td><td>17</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>1</td><td>â€”</td><td>â€”</td></tr>
+				<tr><td>14</td><td class="left">Subclass feature</td><td>14</td><td>6</td><td>17</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>1</td><td>â€”</td><td>â€”</td></tr>
+				<tr><td>15</td><td class="left">â€”</td><td>15</td><td>6</td><td>18</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>1</td><td>1</td><td>â€”</td></tr>
+				<tr><td>16</td><td class="left">Ability Score Improvement</td><td>16</td><td>6</td><td>18</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>1</td><td>1</td><td>â€”</td></tr>
 				<tr><td>17</td><td class="left">Metamagic</td><td>17</td><td>6</td><td>19</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>1</td><td>1</td><td>1</td></tr>
 				<tr><td>18</td><td class="left">Subclass feature</td><td>18</td><td>6</td><td>20</td><td>4</td><td>3</td><td>3</td><td>3</td><td>3</td><td>1</td><td>1</td><td>1</td><td>1</td></tr>
 				<tr><td>19</td><td class="left">Epic Boon</td><td>19</td><td>6</td><td>21</td><td>4</td><td>3</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>1</td><td>1</td></tr>
@@ -108,7 +108,7 @@
 			<prerequisite>Charisma 13</prerequisite>
 			<requirements>([cha:13],!(ID_WOTC_PHB_CLASS_SORCERER||ID_WOTC_PHB_MULTICLASS_SORCERER))||ID_INTERNAL_GRANTS_MULTICLASS_UNLOCKER</requirements>
 			<setters>
-				<set name="multiclass proficiencies">—</set>
+				<set name="multiclass proficiencies">â€”</set>
 			</setters>
 			<rules>
 				<grant type="Grants" id="ID_INTERNAL_GRANT_MULTICLASS" />
@@ -116,7 +116,7 @@
 		</multiclass>
 	</element>
 
-	<element name="Level 1: Spellcasting" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_SORCERER_SPELLCASTING">
+	<element name="Level 1: Spellcasting" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_SORCERER_SPELLCASTING">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_SORCERER_SPELLCASTING</requirements>
 		<description>
 			<p>Drawing from your innate magic, you can cast spells.</p>
@@ -124,8 +124,8 @@
 			<p class="indent">When you reach Sorcerer levels 4 and 10, you learn another Sorcerer cantrip of your choice, as shown in the Cantrips column of the Sorcerer Features table.</p>
 			<p class="indent"><b><i>Spell Slots.</i></b> The Sorcerer Features table shows how many spell slots you have to cast your level 1+ spells. You regain all expended slots when you finish a Long Rest.</p>
 			<p class="indent"><b><i>Prepared Spell of Level 1+.</i></b> You prepare the list of level 1+ spells that are available for you to cast with this feature. To start, choose two level 1 Sorcerer spells. <i>Burning Hands</i> and <i>Detect Magic</i> are recommended.</p>
-			<p class="indent">The number of spells on your list increases as you gain Sorcerer levels, as shown in the Prepared Spells column of the Sorcerer Features table. Whenever that number increases, choose additional Sorcerer spells until the number of spells on your list matches the number in the Sorcerer Features table. The chosen spells must be of a level for which you have spell slots. For example, if you’re a level 3 Sorcerer, your list of prepared spells can include six Sorcerer spells of level 1 or 2 in any combination.</p>
-			<p class="indent">If another Sorcerer feature gives you spells that you always have prepared, those spells don’t count against the number of spells you can prepare with this feature, but those spells otherwise count as Sorcerer spells for you.</p>
+			<p class="indent">The number of spells on your list increases as you gain Sorcerer levels, as shown in the Prepared Spells column of the Sorcerer Features table. Whenever that number increases, choose additional Sorcerer spells until the number of spells on your list matches the number in the Sorcerer Features table. The chosen spells must be of a level for which you have spell slots. For example, if youâ€™re a level 3 Sorcerer, your list of prepared spells can include six Sorcerer spells of level 1 or 2 in any combination.</p>
+			<p class="indent">If another Sorcerer feature gives you spells that you always have prepared, those spells donâ€™t count against the number of spells you can prepare with this feature, but those spells otherwise count as Sorcerer spells for you.</p>
 			<p class="indent"><b><i>Changing Your Prepared Spells.</i></b> Whenever you gain a Sorcerer level, you can replace one spell on your list with another Sorcerer spell for which you have spell slots.</p>
 			<p class="indent"><b><i>Spellcasting Ability.</i></b> Charisma is your spellcasting ability for your Sorcerer spells.</p>
 			<p class="indent"><b><i>Spellcasting Focus.</i></b> You can use an Arcane Focus as a Spellcasting Focus for your Sorcerer spells.</p>
@@ -189,7 +189,7 @@
 		</rules>
 	</element>
 
-	<element name="Level 1: Innate Sorcery" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_SORCERER_INNATE_SORCERY">
+	<element name="Level 1: Innate Sorcery" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_SORCERER_INNATE_SORCERY">
 		<requirements>!(ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_SORCERER_INNATE_SORCERY||ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_SORCERER_SORCERY_INCARNATE)</requirements>
 		<description>
 			<p>An event in your past left an indelible mark on you, infusing you with simmering magic. As a Bonus Action, you can unleash that magic for 1 minute, during which you gain the following benefits:</p>
@@ -206,13 +206,13 @@
 		</sheet>
 	</element>
 
-	<element name="Level 2: Font of Magic" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_SORCERER_FONT_OF_MAGIC">
+	<element name="Level 2: Font of Magic" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_SORCERER_FONT_OF_MAGIC">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_SORCERER_FONT_OF_MAGIC</requirements>
 		<description>
 			<p>You can tap into the wellspring of magic within yourself. This wellspring is represented by Sorcery Points, which allow you to create a variety of magical effects.</p>
-			<p class="indent">You have 2 Sorcery Points, and you gain more as you reach higher levels, as shown in the Sorcery Points column of the Sorcerer Features table. You can’t have more Sorcery Points than the number shown in the table for your level. You regain all expended Sorcery Points when you finish a Long Rest.</p>
+			<p class="indent">You have 2 Sorcery Points, and you gain more as you reach higher levels, as shown in the Sorcery Points column of the Sorcerer Features table. You canâ€™t have more Sorcery Points than the number shown in the table for your level. You regain all expended Sorcery Points when you finish a Long Rest.</p>
 			<p class="indent">You can use your Sorcery Points to fuel the options below, along with other features, such as Metamagic, that use those points.</p>
-			<p class="indent"><strong><em>Converting Spell Slots to Sorcery Points.</em></strong> You can expend a spell slot to gain a number of Sorcery Points equal to the slot’s level (no action required).</p>
+			<p class="indent"><strong><em>Converting Spell Slots to Sorcery Points.</em></strong> You can expend a spell slot to gain a number of Sorcery Points equal to the slotâ€™s level (no action required).</p>
 			<p class="indent"><strong><em>Creating Spell Slots.</em></strong> As a Bonus Action, you can transform unexpended Sorcery Points into one spell slot. The Creating Spell Slots table shows the cost of creating a spell slot of a given level, and it lists the minimum Sorcerer level you must be to create a slot. You can create a spell slot no higher than level 5.</p>
 			<p class="indent">Any spell slot you create with this feature vanishes when you finish a Long Rest.</p>
 			<h5>CREATING SPELLSLOTS</h5>
@@ -228,23 +228,23 @@
 			</table>
 		</description>
 		<sheet alt="Font of Magic" action="Bonus Action">
-			<description>You have {{sorcery points:amount}} Sorcery Points. You can transform unexpended sorcery points into one spell slot (2 > 1st) on your turn. Alternatively, you can expend one spell slot and gain a number of sorcery points equal to the slot’s level (no action required).</description>
-			<description level="3">You have {{sorcery points:amount}} Sorcery Points. You can transform unexpended sorcery points into one spell slot (2 > 1st, 3 > 2nd) on your turn. Alternatively, you can expend one spell slot and gain a number of sorcery points equal to the slot’s level (no action required).</description>
-			<description level="5">You have {{sorcery points:amount}} Sorcery Points. You can transform unexpended sorcery points into one spell slot (2 > 1st, 3 > 2nd, 5 > 3rd) on your turn. Alternatively, you can expend one spell slot and gain a number of sorcery points equal to the slot’s level (no action required).</description>
-			<description level="7">You have {{sorcery points:amount}} Sorcery Points. You can transform unexpended sorcery points into one spell slot (2 > 1st, 3 > 2nd, 5 > 3rd, 6 > 4th) on your turn. Alternatively, you can expend one spell slot and gain a number of sorcery points equal to the slot’s level (no action required).</description>
-			<description level="9">You have {{sorcery points:amount}} Sorcery Points. You can transform unexpended sorcery points into one spell slot (2 > 1st, 3 > 2nd, 5 > 3rd, 6 > 4th, 7 > 5th) on your turn. Alternatively, you can expend one spell slot and gain a number of sorcery points equal to the slot’s level (no action required).</description>
+			<description>You have {{sorcery points:amount}} Sorcery Points. You can transform unexpended sorcery points into one spell slot (2 > 1st) on your turn. Alternatively, you can expend one spell slot and gain a number of sorcery points equal to the slotâ€™s level (no action required).</description>
+			<description level="3">You have {{sorcery points:amount}} Sorcery Points. You can transform unexpended sorcery points into one spell slot (2 > 1st, 3 > 2nd) on your turn. Alternatively, you can expend one spell slot and gain a number of sorcery points equal to the slotâ€™s level (no action required).</description>
+			<description level="5">You have {{sorcery points:amount}} Sorcery Points. You can transform unexpended sorcery points into one spell slot (2 > 1st, 3 > 2nd, 5 > 3rd) on your turn. Alternatively, you can expend one spell slot and gain a number of sorcery points equal to the slotâ€™s level (no action required).</description>
+			<description level="7">You have {{sorcery points:amount}} Sorcery Points. You can transform unexpended sorcery points into one spell slot (2 > 1st, 3 > 2nd, 5 > 3rd, 6 > 4th) on your turn. Alternatively, you can expend one spell slot and gain a number of sorcery points equal to the slotâ€™s level (no action required).</description>
+			<description level="9">You have {{sorcery points:amount}} Sorcery Points. You can transform unexpended sorcery points into one spell slot (2 > 1st, 3 > 2nd, 5 > 3rd, 6 > 4th, 7 > 5th) on your turn. Alternatively, you can expend one spell slot and gain a number of sorcery points equal to the slotâ€™s level (no action required).</description>
 		</sheet>
 		<rules>
 			<stat name="sorcery points:amount" value="level:sorcerer" bonus="base" />
 		</rules>
 	</element>
 
-	<element name="Level 2: Metamagic" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_SORCERER_METAMAGIC">
+	<element name="Level 2: Metamagic" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_SORCERER_METAMAGIC">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_SORCERER_METAMAGIC</requirements>
 		<description>
 			<p>Because your magic flows from within, you can alter your spells to suit your needs; you gain two Metamagic options of your choice. You use the chosen options to temporarily modify spells you cast. To use an option, you must spend the number of Sorcery Points that it costs.</p>
 			<p class="indent">You can use only one Metamagic option on a spell when you cast it unless otherwise noted in one of those options.</p>
-			<p class="indent">Whenever you gain a Sorcerer level, you can replace one of your Metamagic options with one you don’t know. You gain two more options at Sorcerer level 10 and two more at Sorcerer level 17.</p>
+			<p class="indent">Whenever you gain a Sorcerer level, you can replace one of your Metamagic options with one you donâ€™t know. You gain two more options at Sorcerer level 10 and two more at Sorcerer level 17.</p>
 		</description>
 		<sheet alt="Metamagic">
 			<description>You can use only one Metamagic option on a spell when you cast it, unless otherwise noted. You can replace one of your Metamagic options whenever you gain a Sorcerer level.</description>
@@ -256,10 +256,10 @@
 		</rules>
 	</element>
 
-	<element name="Level 3: Sorcerer Subclass" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_SORCERER_SORCERER_SUBCLASS">
+	<element name="Level 3: Sorcerer Subclass" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_SORCERER_SORCERER_SUBCLASS">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_SORCERER_SORCERER_SUBCLASS</requirements>
 		<description>
-			<p>You gain a Sorcerer subclass of your choice. A subclass is a specialization that grants you features at certain Sorcerer levels. For the rest of your career, you gain each of your subclass’s features that are of your Sorcerer level or lower.</p>
+			<p>You gain a Sorcerer subclass of your choice. A subclass is a specialization that grants you features at certain Sorcerer levels. For the rest of your career, you gain each of your subclassâ€™s features that are of your Sorcerer level or lower.</p>
 		</description>
 		<sheet display="false"/>
 		<rules>
@@ -267,7 +267,7 @@
 		</rules>
 	</element>
 
-	<element name="Level 4: Ability Score Improvement" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_SORCERER_ABILITY_SCORE_IMPROVEMENT">
+	<element name="Level 4: Ability Score Improvement" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_SORCERER_ABILITY_SCORE_IMPROVEMENT">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_SORCERER_ABILITY_SCORE_IMPROVEMENT</requirements>
 		<compendium display="false" />
 		<description>
@@ -282,17 +282,17 @@
 		</rules>
 	</element>
 
-	<element name="Level 5: Sorcerous Restoration" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_SORCERER_SORCEROUS_RESTORATION">
+	<element name="Level 5: Sorcerous Restoration" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_SORCERER_SORCEROUS_RESTORATION">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_SORCERER_SORCEROUS_RESTORATION</requirements>
 		<description>
-			<p>When you finish a Short Rest, you can regain expended Sorcery Points, but no more than a number equal to half your Sorcerer level (round down). Once you use this feature, you can’t do so again until you finish a Long Rest.</p>
+			<p>When you finish a Short Rest, you can regain expended Sorcery Points, but no more than a number equal to half your Sorcerer level (round down). Once you use this feature, you canâ€™t do so again until you finish a Long Rest.</p>
 		</description>
 		<sheet alt="Sorcerous Restoration" usage="1/Long Rest">
 			<description>When you finish a Short Rest, you can regain up to {{level:sorcerer:half}} expended Sorcery points.</description>
 		</sheet>
 	</element>
 
-	<element name="Level 7: Sorcery Incarnate" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_SORCERER_SORCERY_INCARNATE">
+	<element name="Level 7: Sorcery Incarnate" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_SORCERER_SORCERY_INCARNATE">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_SORCERER_SORCERY_INCARNATE</requirements>
 		<description>
 			<p>If you have no uses of Innate Sorcery left, you can use it if you spend 2 Sorcery Points when you take the Bonus Action to activate it.</p>
@@ -301,7 +301,7 @@
 		<sheet display="false" />
 	</element>
 
-	<element name="Level 19: Epic Boon" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_SORCERER_EPIC_BOON">
+	<element name="Level 19: Epic Boon" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_SORCERER_EPIC_BOON">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_SORCERER_EPIC_BOON</requirements>
 		<description>
 			<p>You gain an Epic Boon feat or another feat of your choice for which you qualify. Boon of Dimensional Travel is recommended.</p>
@@ -314,7 +314,7 @@
 		</rules>
 	</element>
 
-	<element name="Level 20: Arcane Apotheosis" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_SORCERER_ARCANE_APOTHEOSIS">
+	<element name="Level 20: Arcane Apotheosis" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_SORCERER_ARCANE_APOTHEOSIS">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_SORCERER_ARCANE_APOTHEOSIS</requirements>
 		<description>
 			<p>While your Innate Sorcery feature is active, you can use one Metamagic option on each of your turns without spending Sorcery Points on it.</p>
@@ -325,12 +325,12 @@
 	</element>
 
 	<!-- Metamagic Options -->
-	<element name="Careful Spell" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_SORCERER_METAMAGIC_CAREFUL_SPELL">
+	<element name="Careful Spell" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_SORCERER_METAMAGIC_CAREFUL_SPELL">
 		<supports>PHB24 Metamagic</supports>
 		<requirements>!ID_WOTC_PHB_CLASS_FEATURE_SORCERER_METAMAGIC_CAREFUL_SPELL</requirements>
 		<description>
 			<p><em>Cost: 1 Sorcery Point</em></p>
-			<p>When you cast a spell that forces other creatures to make a saving throw, you can protect some of those creatures from the spell’s full force. To do so, spend 1 Sorcery Point and choose a number of those creatures up to your Charisma modifier (minimum of one creature). A chosen creature automatically succeeds on its saving throw against the spell, and it takes no damage if it would normally take half damage on a successful save.</p>
+			<p>When you cast a spell that forces other creatures to make a saving throw, you can protect some of those creatures from the spellâ€™s full force. To do so, spend 1 Sorcery Point and choose a number of those creatures up to your Charisma modifier (minimum of one creature). A chosen creature automatically succeeds on its saving throw against the spell, and it takes no damage if it would normally take half damage on a successful save.</p>
 		</description>
 		<sheet usage="Sorcery Point">
 			<description>When you cast a spell that forces other creatures to make a saving throw, choose up to {{metamagic:careful spell:creatures}} of those creatures. A chosen creature automatically succeeds on its saving throw against the spell, and it takes no damage if it would normally take half damage on a successful save.</description>
@@ -341,25 +341,25 @@
 		</rules>
 	</element>
 
-	<element name="Distant Spell" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_SORCERER_METAMAGIC_DISTANT_SPELL">
+	<element name="Distant Spell" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_SORCERER_METAMAGIC_DISTANT_SPELL">
 		<supports>PHB24 Metamagic</supports>
 		<requirements>!ID_WOTC_PHB_CLASS_FEATURE_SORCERER_METAMAGIC_DISTANT_SPELL</requirements>
 		<description>
 			<p><em>Cost: 1 Sorcery Point</em></p>
-			<p>When you cast a spell that has a range of at least 5 feet, you can spend 1 Sorcery Point to double the spell’s range. Or when you cast a spell that has a range of Touch, you can spend 1 Sorcery Point to make the spell’s range 30 feet.</p>
+			<p>When you cast a spell that has a range of at least 5 feet, you can spend 1 Sorcery Point to double the spellâ€™s range. Or when you cast a spell that has a range of Touch, you can spend 1 Sorcery Point to make the spellâ€™s range 30 feet.</p>
 		</description>
 		<sheet usage="Sorcery Point">
-			<description>When you cast a spell that has a range of at least 5 ft., you can double the spell’s range. Or when you cast a spell that has a range of Touch, you can make the spell’s range 30 ft.</description>
+			<description>When you cast a spell that has a range of at least 5 ft., you can double the spellâ€™s range. Or when you cast a spell that has a range of Touch, you can make the spellâ€™s range 30 ft.</description>
 		</sheet>
 	</element>
 
-	<element name="Empowered Spell" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_SORCERER_METAMAGIC_EMPOWERED_SPELL">
+	<element name="Empowered Spell" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_SORCERER_METAMAGIC_EMPOWERED_SPELL">
 		<supports>PHB24 Metamagic</supports>
 		<requirements>!ID_WOTC_PHB_CLASS_FEATURE_SORCERER_METAMAGIC_EMPOWERED_SPELL</requirements>
 		<description>
 			<p><em>Cost: 1 Sorcery Point</em></p>
 			<p>When you roll damage for a spell, you can spend 1 Sorcery Point to reroll a number of the damage dice up to your Charisma modifier (minimum of one), and you must use the new rolls.</p>
-			<p class="indent">You can use Empowered Spell even if you’ve already used a different Metamagic option during the casting of the spell.</p>
+			<p class="indent">You can use Empowered Spell even if youâ€™ve already used a different Metamagic option during the casting of the spell.</p>
 		</description>
 		<sheet usage="Sorcery Point">
 			<description>When you roll damage for a spell, you can reroll up to {{metamagic:empowered spell:amount}} damage dice, and you must use the new rolls. You can use Empowered Spell even if you have already used a different Metamagic during the casting of the spell.</description>
@@ -370,7 +370,7 @@
 		</rules>
 	</element>
 
-	<element name="Extended Spell" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_SORCERER_METAMAGIC_EXTENDED_SPELL">
+	<element name="Extended Spell" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_SORCERER_METAMAGIC_EXTENDED_SPELL">
 		<supports>PHB24 Metamagic</supports>
 		<requirements>!ID_WOTC_PHB_CLASS_FEATURE_SORCERER_METAMAGIC_EXTENDED_SPELL</requirements>
 		<description>
@@ -383,7 +383,7 @@
 		</sheet>
 	</element>
 
-	<element name="Heightened Spell" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_SORCERER_METAMAGIC_HEIGHTENED_SPELL">
+	<element name="Heightened Spell" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_SORCERER_METAMAGIC_HEIGHTENED_SPELL">
 		<supports>PHB24 Metamagic</supports>
 		<requirements>!ID_WOTC_PHB_CLASS_FEATURE_SORCERER_METAMAGIC_HEIGHTENED_SPELL</requirements>
 		<description>
@@ -395,32 +395,32 @@
 		</sheet>
 	</element>
 
-	<element name="Quickened Spell" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_SORCERER_METAMAGIC_QUICKEND_SPELL">
+	<element name="Quickened Spell" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_SORCERER_METAMAGIC_QUICKEND_SPELL">
 		<supports>PHB24 Metamagic</supports>
 		<requirements>!ID_WOTC_PHB_CLASS_FEATURE_SORCERER_METAMAGIC_QUICKEND_SPELL</requirements>
 		<description>
 			<p><em>Cost: 2 Sorcery Points</em></p>
-			<p>When you cast a spell that has a casting time of an action, you can spend 2 Sorcery Points to change the casting time to a Bonus Action for this casting. You can’t modify a spell in this way if you’ve already cast a level 1+ spell on the current turn, nor can you cast a level 1+ spell on this turn after modifying a spell in this way.</p>
+			<p>When you cast a spell that has a casting time of an action, you can spend 2 Sorcery Points to change the casting time to a Bonus Action for this casting. You canâ€™t modify a spell in this way if youâ€™ve already cast a level 1+ spell on the current turn, nor can you cast a level 1+ spell on this turn after modifying a spell in this way.</p>
 		</description>
 		<sheet usage="2 Sorcery Points">
-			<description>When you cast a spell that has a casting time of an action, you can change the casting time to a Bonus Action for this casting. You can’t modify a spell in this way if you’ve already cast a level 1+ spell on the current turn, nor can you cast a level 1+ spell on this turn after modifying a spell in this way.</description>
+			<description>When you cast a spell that has a casting time of an action, you can change the casting time to a Bonus Action for this casting. You canâ€™t modify a spell in this way if youâ€™ve already cast a level 1+ spell on the current turn, nor can you cast a level 1+ spell on this turn after modifying a spell in this way.</description>
 		</sheet>
 	</element>
 
-	<element name="Seeking Spell" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_SORCERER_METAMAGIC_SEEKING_SPELL">
+	<element name="Seeking Spell" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_SORCERER_METAMAGIC_SEEKING_SPELL">
 		<supports>PHB24 Metamagic</supports>
 		<requirements>!ID_WOTC_TCOE_CLASS_FEATURE_SORCERER_METAMAGIC_SEEKING_SPELL</requirements>
 		<description>
 			<p><em>Cost: 1 Sorcery Point</em></p>
 			<p>If you make an attack roll for a spell and miss, you can spend 1 Sorcery Point to reroll the d20, and you must use the new roll.</p>
-			<p class="indent">You can use Seeking Spell even if you’ve already used a different Metamagic option during the casting of the spell.</p>
+			<p class="indent">You can use Seeking Spell even if youâ€™ve already used a different Metamagic option during the casting of the spell.</p>
 		</description>
 		<sheet usage="Sorcery Point">
-			<description>If you make an attack roll for a spell and miss, you reroll the d20 and use the new roll. You can use Seeking Spell even if you’ve already used a different Metamagic option during the casting of the spell.</description>
+			<description>If you make an attack roll for a spell and miss, you reroll the d20 and use the new roll. You can use Seeking Spell even if youâ€™ve already used a different Metamagic option during the casting of the spell.</description>
 		</sheet>
 	</element>
 
-	<element name="Subtle Spell" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_SORCERER_METAMAGIC_SUBTLE_SPELL">
+	<element name="Subtle Spell" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_SORCERER_METAMAGIC_SUBTLE_SPELL">
 		<supports>PHB24 Metamagic</supports>
 		<requirements>!ID_WOTC_PHB_CLASS_FEATURE_SORCERER_METAMAGIC_SUBTLE_SPELL</requirements>
 		<description>
@@ -432,7 +432,7 @@
 		</sheet>
 	</element>
 
-	<element name="Transmuted Spell" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_SORCERER_METAMAGIC_TRANSMUTED_SPELL">
+	<element name="Transmuted Spell" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_SORCERER_METAMAGIC_TRANSMUTED_SPELL">
 		<supports>PHB24 Metamagic</supports>
 		<requirements>!ID_WOTC_TCOE_CLASS_FEATURE_SORCERER_METAMAGIC_TRANSMUTED_SPELL</requirements>
 		<description>
@@ -444,15 +444,15 @@
 		</sheet>
 	</element>
 
-	<element name="Twinned Spell" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_SORCERER_METAMAGIC_TWINNED_SPELL">
+	<element name="Twinned Spell" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_SORCERER_METAMAGIC_TWINNED_SPELL">
 		<supports>PHB24 Metamagic</supports>
 		<requirements>!ID_WOTC_PHB_CLASS_FEATURE_SORCERER_METAMAGIC_TWINNED_SPELL</requirements>
 		<description>
 			<p><em>Cost: 1 Sorcery Point</em></p>
-			<p>When you cast a spell, such as <em>Charm Person</em>, that can be cast with a higher-level spell slot to target an additional creature, you can spend 1 Sorcery Point to increase the spell’s effective level by 1.</p>
+			<p>When you cast a spell, such as <em>Charm Person</em>, that can be cast with a higher-level spell slot to target an additional creature, you can spend 1 Sorcery Point to increase the spellâ€™s effective level by 1.</p>
 		</description>
 		<sheet usage="Sorcery Point">
-			<description>When you cast a spell that can be cast with a higher-level spell slot to target an additional creature, you can increase the spell’s effective level by 1.</description>
+			<description>When you cast a spell that can be cast with a higher-level spell slot to target an additional creature, you can increase the spellâ€™s effective level by 1.</description>
 		</sheet>
 	</element>
 
@@ -468,3 +468,4 @@
 	<element name="Sorcerer Epic Boon Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_SORCERER_EPIC_BOON" />
 	<element name="Arcane Apotheosis Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_SORCERER_ARCANE_APOTHEOSIS" />
 </elements>
+

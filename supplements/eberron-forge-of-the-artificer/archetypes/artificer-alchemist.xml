@@ -1,11 +1,11 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Alchemist</name>
 		<description>The Alchemist subclass from Eberron: Forge of the Artificer.</description>
 		<author url="https://marketplace.dndbeyond.com/category/5147000?pid=D5147000">Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="artificer-alchemist.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/eberron-forge-of-the-artificer/archetypes/artificer-alchemist.xml" />
+			<file name="artificer-alchemist.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/eberron-forge-of-the-artificer/archetypes/artificer-alchemist.xml" />
 		</update>
 	</info>
 
@@ -36,8 +36,8 @@
 		<requirements>!ID_INTERNAL_EFOTA_FEATURE_REPLACEMENT_ARTIFICER_ALCHEMIST_TOOLS_OF_THE_TRADE</requirements>
 		<description>
 			<p>You gain the following benefits.</p>
-			<p class="indent"><b><i>Tool Proficiency.</i></b> You gain proficiency with Alchemist’s Supplies and the Herbalism Kit. If you already have one of these proficiencies, you gain proficiency with one other type of Artisan’s Tools of your choice (or with two other types if you have both).</p>
-			<p class="indent"><b><i>Potion Crafting.</i></b> When you brew a potion using the crafting rules in the Dungeon Master’s Guide, the amount of time required to craft it is halved.</p>
+			<p class="indent"><b><i>Tool Proficiency.</i></b> You gain proficiency with Alchemistâ€™s Supplies and the Herbalism Kit. If you already have one of these proficiencies, you gain proficiency with one other type of Artisanâ€™s Tools of your choice (or with two other types if you have both).</p>
+			<p class="indent"><b><i>Potion Crafting.</i></b> When you brew a potion using the crafting rules in the Dungeon Masterâ€™s Guide, the amount of time required to craft it is halved.</p>
 		</description>
 		<sheet alt="Tools of the Trade">
 			<description>When you brew a potion using the crafting rules, the amount of time required to craft it is halved.</description>
@@ -57,7 +57,7 @@
 					<tr><td class="col-15" style="text-align:center">Artificer Level</td><td>Spells</td></tr>
 				</thead>
 				<tr><td style="text-align:center">3</td><td><i>Healing Word, Ray of Sickness</i></td></tr>
-				<tr><td style="text-align:center">5</td><td><i>Flaming Sphere, Melf’s Acid Arrow</i></td></tr>
+				<tr><td style="text-align:center">5</td><td><i>Flaming Sphere, Melfâ€™s Acid Arrow</i></td></tr>
 				<tr><td style="text-align:center">9</td><td><i>Gaseous Form, Mass Healing Word</i></td></tr>
 				<tr><td style="text-align:center">13</td><td><i>Death Ward, Vitriolic Sphere</i></td></tr>
 				<tr><td style="text-align:center">17</td><td><i>Cloudkill, Raise Dead</i></td></tr>
@@ -80,9 +80,9 @@
 	<element name="Level 3: Experimental Elixir" type="Archetype Feature" source="Eberron: Forge of the Artificer" id="ID_WOTC_EFOTA_ARCHETYPE_FEATURE_ARTIFICER_ALCHEMIST_EXPERIMENTAL_ELIXIR">
 		<requirements>!ID_INTERNAL_EFOTA_FEATURE_REPLACEMENT_ARTIFICER_ALCHEMIST_EXPERIMENTAL_ELIXIR</requirements>
 		<description>
-			<p>Whenever you finish a Long Rest while holding Alchemist’s Supplies, you can use that tool to magically produce two elixirs. For each elixir, roll on the Experimental Elixir table for the elixir’s effect, which is triggered when someone drinks the elixir. The elixir appears in a vial, and the vial vanishes when the elixir is drunk or poured out. If any elixir remains when you finish a Long Rest, the elixir and its vial vanish.</p>
+			<p>Whenever you finish a Long Rest while holding Alchemistâ€™s Supplies, you can use that tool to magically produce two elixirs. For each elixir, roll on the Experimental Elixir table for the elixirâ€™s effect, which is triggered when someone drinks the elixir. The elixir appears in a vial, and the vial vanishes when the elixir is drunk or poured out. If any elixir remains when you finish a Long Rest, the elixir and its vial vanish.</p>
 			<p class="indent"><b><i>Drinking an Elixir.</i></b> As a Bonus Action, a creature can drink the elixir or administer it to another creature within 5 feet of itself.</p>
-			<p class="indent"><b><i>Creating Additional Elixirs.</i></b> As a Magic action while holding Alchemist’s Supplies, you can expend one spell slot to create another elixir. When you do so, you choose its effect from the Experimental Elixir table rather than rolling.</p>
+			<p class="indent"><b><i>Creating Additional Elixirs.</i></b> As a Magic action while holding Alchemistâ€™s Supplies, you can expend one spell slot to create another elixir. When you do so, you choose its effect from the Experimental Elixir table rather than rolling.</p>
 			<p class="indent">When you reach certain Artificer levels, you can make an additional elixir at the end of each Long Rest: a total of three at level 5, four at level 9, and five at level 15.</p>
 			<h5 class="caption">EXPERIMENTAL ELIXIR</h5>
 			<table class="class-features">
@@ -90,15 +90,15 @@
 					<tr><td class="col-10">1d6</td><td class="left">Effect</td></tr>
 				</thead>
 				<tr><td>1</td><td class="left"><b><i>Healing.</i></b> The drinker regains a number of Hit Points equal to 2d8 plus your Intelligence modifier. The number of Hit Points restored increases by 1d8 when you reach Artificer levels 9 (3d8) and 15 (4d8).</td></tr>
-				<tr><td>2</td><td class="left"><b><i>Swiftness.</i></b> The drinker’s Speed increases by 10 feet for 1 hour. This bonus increases when you reach Artificer levels 9 (15 feet) and 15 (20 feet).</td></tr>
+				<tr><td>2</td><td class="left"><b><i>Swiftness.</i></b> The drinkerâ€™s Speed increases by 10 feet for 1 hour. This bonus increases when you reach Artificer levels 9 (15 feet) and 15 (20 feet).</td></tr>
 				<tr><td>1</td><td class="left"><b><i>Resilience.</i></b> The drinker gains a +1 bonus to AC for 10 minutes. The duration increases when you reach Artificer levels 9 (1 hour) and 15 (8 hours).</td></tr>
 				<tr><td>1</td><td class="left"><b><i>Boldness.</i></b> The drinker can roll 1d4 and add the number rolled to every attack roll and saving throw it makes for the next minute. The duration increases when you reach Artificer levels 9 (10 minutes) and 15 (1 hour).</td></tr>
 				<tr><td>1</td><td class="left"><b><i>Flight.</i></b> The drinker gains a Fly Speed of 10 feet for 10 minutes. The Fly Speed increases when you reach Artificer levels 9 (20 feet) and 15 (30 feet).</td></tr>
-				<tr><td>1</td><td class="left">You determine the elixir’s effect by choosing one of the other rows in this table.</td></tr>
+				<tr><td>1</td><td class="left">You determine the elixirâ€™s effect by choosing one of the other rows in this table.</td></tr>
 			</table>
 		</description>
 		<sheet alt="Experimental Elixir">
-			<description>Whenever you finish a Long Rest while holding Alchemist’s Supplies, you can magically produce up to {{experimental elixir:count}} Elixirs. Roll on the Experimental Elixirs table for each, after which each appears in its own vial. A vial vanishes when the elixir is drunk, poured out, or you finish a Long Rest. &#13;
+			<description>Whenever you finish a Long Rest while holding Alchemistâ€™s Supplies, you can magically produce up to {{experimental elixir:count}} Elixirs. Roll on the Experimental Elixirs table for each, after which each appears in its own vial. A vial vanishes when the elixir is drunk, poured out, or you finish a Long Rest. &#13;
 			You can create additional Elixirs by expending a spell slot for each one. When you do so, you choose its effect instead of rolling on the table. &#13;
 			As a Bonus Action, a creature can drink the elixir or administer it to another creature within 5 feet of itself.</description>
 		</sheet>
@@ -113,10 +113,10 @@
 	<element name="Level 5: Alchemical Savant" type="Archetype Feature" source="Eberron: Forge of the Artificer" id="ID_WOTC_EFOTA_ARCHETYPE_FEATURE_ARTIFICER_ALCHEMIST_ALCHEMICAL_SAVANT">
 		<requirements>!ID_INTERNAL_EFOTA_FEATURE_REPLACEMENT_ARTIFICER_ALCHEMIST_ALCHEMICAL_SAVANT</requirements>
 		<description>
-			<p>Whenever you cast a spell using your Alchemist’s Supplies as the Spellcasting Focus, you gain a bonus to one roll of the spell. That roll must restore Hit Points or be a damage roll that deals Acid, Fire, or Poison damage. The bonus equals your Intelligence modifier (minimum bonus of +1).</p>
+			<p>Whenever you cast a spell using your Alchemistâ€™s Supplies as the Spellcasting Focus, you gain a bonus to one roll of the spell. That roll must restore Hit Points or be a damage roll that deals Acid, Fire, or Poison damage. The bonus equals your Intelligence modifier (minimum bonus of +1).</p>
 		</description>
 		<sheet alt="Alchemical Savant">
-			<description>Whenever you cast a spell using your Alchemist’s Supplies that restores Hit Points or deals Acid, Fire, or Poison damage, you gain a +{{alchemical savant:bonus}} bonus to one roll of the spell.</description>
+			<description>Whenever you cast a spell using your Alchemistâ€™s Supplies that restores Hit Points or deals Acid, Fire, or Poison damage, you gain a +{{alchemical savant:bonus}} bonus to one roll of the spell.</description>
 		</sheet>
 		<rules>
 			<stat name="alchemical savant:bonus" value="1" bonus="base" />
@@ -127,10 +127,10 @@
 	<element name="Level 9: Restorative Reagents" type="Archetype Feature" source="Eberron: Forge of the Artificer" id="ID_WOTC_EFOTA_ARCHETYPE_FEATURE_ARTIFICER_ALCHEMIST_RESTORATIVE_REAGENTS">
 		<requirements>!ID_INTERNAL_EFOTA_FEATURE_REPLACEMENT_ARTIFICER_ALCHEMIST_RESTORATIVE_REAGENTS</requirements>
 		<description>
-			<p>You can cast <i>Lesser Restoration</i> without expending a spell slot and without preparing the spell, provided you use Alchemist’s Supplies as the Spellcasting Focus. You can do so a number of times equal to your Intelligence modifier (minimum of once), and you regain all expended uses when you finish a Long Rest.</p>
+			<p>You can cast <i>Lesser Restoration</i> without expending a spell slot and without preparing the spell, provided you use Alchemistâ€™s Supplies as the Spellcasting Focus. You can do so a number of times equal to your Intelligence modifier (minimum of once), and you regain all expended uses when you finish a Long Rest.</p>
 		</description>
 		<sheet alt="Restorative Reagents" usage="{{restorative reagents:usage}}/Long Rest">
-			<description>You can cast Lesser Restoration without expending a spell slot and without preparing the spell, provided you use Alchemist’s Supplies as the Spellcasting Focus.</description>
+			<description>You can cast Lesser Restoration without expending a spell slot and without preparing the spell, provided you use Alchemistâ€™s Supplies as the Spellcasting Focus.</description>
 		</sheet>
 		<rules>
 			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LESSER_RESTORATION" spellcasting="Artificer" alt="Restorative Reagents" />
@@ -145,7 +145,7 @@
 			<p>You gain the following benefits.</p>
 			<p class="indent"><b><i>Alchemical Eruption.</i></b> When you cast an Artificer spell that deals Acid, Fire, or Poison damage to a target, you can also deal 2d8 Force damage to that target. You can use this benefit only once on each of your turns.</p>
 			<p class="indent"><b><i>Chemical Resistance.</i></b> You gain Resistance to Acid damage and Poison damage. You also gain Immunity to the Poisoned condition.</p>
-			<p class="indent"><b><i>Conjured Cauldron.</i></b> You can cast <i>Tasha’s Bubbling Cauldron</i> without expending a spell slot, without preparing the spell, and without Material components, provided you use Alchemist’s Supplies as the Spellcasting Focus. Once you use this feature, you can’t use it again until you finish a Long Rest.</p>
+			<p class="indent"><b><i>Conjured Cauldron.</i></b> You can cast <i>Tashaâ€™s Bubbling Cauldron</i> without expending a spell slot, without preparing the spell, and without Material components, provided you use Alchemistâ€™s Supplies as the Spellcasting Focus. Once you use this feature, you canâ€™t use it again until you finish a Long Rest.</p>
 			<div class="reference">
 				<div element="ID_WOTC_PHB24_SPELL_TASHAS_BUBBLING_CAULDRON" />
 			</div>
@@ -175,10 +175,10 @@
 		<compendium display="false" />
 		<supports>Conjured Cauldron</supports>
 		<description>
-			<p>You can cast <i>Tasha’s Bubbling Cauldron</i> without expending a spell slot, without preparing the spell, and without Material components, provided you use Alchemist’s Supplies as the Spellcasting Focus. Once you use this feature, you can’t use it again until you finish a Long Rest.</p>
+			<p>You can cast <i>Tashaâ€™s Bubbling Cauldron</i> without expending a spell slot, without preparing the spell, and without Material components, provided you use Alchemistâ€™s Supplies as the Spellcasting Focus. Once you use this feature, you canâ€™t use it again until you finish a Long Rest.</p>
 		</description>
 		<sheet usage="1/Long Rest">
-			<description>You can cast Tasha’s Bubbling Cauldron without expending a spell slot, without preparing the spell, and without Material components, provided you use Alchemist’s Supplies as the Spellcasting Focus.</description>
+			<description>You can cast Tashaâ€™s Bubbling Cauldron without expending a spell slot, without preparing the spell, and without Material components, provided you use Alchemistâ€™s Supplies as the Spellcasting Focus.</description>
 		</sheet>
 	</element>
 
@@ -190,3 +190,4 @@
 	<element name="Restorative Reagents Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_EFOTA_FEATURE_REPLACEMENT_ARTIFICER_ALCHEMIST_RESTORATIVE_REAGENTS" />
 	<element name="Chemical Mastery Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_EFOTA_FEATURE_REPLACEMENT_ARTIFICER_ALCHEMIST_CHEMICAL_MASTERY" />
 </elements>
+

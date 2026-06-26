@@ -1,9 +1,9 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Githzerai from Monsters of the Multiverse</name>
 		<update version="0.0.2">
-			<file name="race-githzerai.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/monsters-of-the-multiverse/race-githzerai.xml" />
+			<file name="race-githzerai.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/monsters-of-the-multiverse/race-githzerai.xml" />
 		</update>
 	</info>
 
@@ -122,3 +122,4 @@
 		</rules>
 	</element>
 </elements>
+

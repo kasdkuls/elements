@@ -1,12 +1,13 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name></name>
 		<update version="0.0.2">
-			<file name="backgrounds.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/van-richtens-guide-to-ravenloft/backgrounds.xml" />
+			<file name="backgrounds.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/van-richtens-guide-to-ravenloft/backgrounds.xml" />
 		</update>
 	</info>
         
 	<!-- removed with SAC v2.7 merge. todo: delete this file at a later date -->
 
 </elements>
+

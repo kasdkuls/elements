@@ -1,11 +1,11 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Origin Feats</name>
 		<description>Origin Feats from Eberron: Forge of the Artificer.</description>
 		<author url="https://marketplace.dndbeyond.com/category/5147000?pid=DB5147000/">Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="feats-origin.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/eberron-forge-of-the-artificer/feats/feats-origin.xml" />
+			<file name="feats-origin.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/eberron-forge-of-the-artificer/feats/feats-origin.xml" />
 		</update>
 	</info>
 		
@@ -16,7 +16,7 @@
 		<description>
 			<p class="flavor">Dragonmark Feat (Prerequisite: Eberron Campaign, Can't Have Another Dragonmark Feat)</p>
 			<p>You gain the following benefits.</p>
-			<p class="indent"><b><i>Aberrant Fortitude.</i></b> When you fail a Constitution saving throw, you can take a Reaction to roll 1d4 and add the number rolled to the save, potentially turning the failure into a success. Once you’ve used this benefit, you can’t use it again until you finish a Long Rest.</p>
+			<p class="indent"><b><i>Aberrant Fortitude.</i></b> When you fail a Constitution saving throw, you can take a Reaction to roll 1d4 and add the number rolled to the save, potentially turning the failure into a success. Once youâ€™ve used this benefit, you canâ€™t use it again until you finish a Long Rest.</p>
 			<p class="indent"><b><i>Aberrant Magic.</i></b> You know one cantrip of your choice from the Sorcerer spell list. Also, choose a level 1 spell from that spell list. You always have that spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Short or Long Rest. You can also cast this spell using any spell slots you have. Constitution is your spellcasting ability for this spell.</p>
 			<p class="indent"><b><i>Aberrant Surge.</i></b> When you cast the level 1 spell from this feat, you can expend one of your Hit Point Dice and roll it. If you roll an even number, you gain a number of Temporary Hit Points equal to the number rolled. If you roll an odd number, one creature within 30 feet of you (not including you) takes Force damage equal to the number rolled. If no other creatures are in range, you take the damage.</p>
 		</description>
@@ -35,7 +35,7 @@
 		<compendium display="false" />
 		<supports>Aberrant Fortitude</supports>
 		<description>
-			<p>When you fail a Constitution saving throw, you can take a Reaction to roll 1d4 and add the number rolled to the save, potentially turning the failure into a success. Once you’ve used this benefit, you can’t use it again until you finish a Long Rest.</p>
+			<p>When you fail a Constitution saving throw, you can take a Reaction to roll 1d4 and add the number rolled to the save, potentially turning the failure into a success. Once youâ€™ve used this benefit, you canâ€™t use it again until you finish a Long Rest.</p>
 		</description>
 		<sheet action="Reaction" usage="1/Long Rest">
 			<description>When you fail a Constitution saving throw, you can roll 1d4 and add the number rolled to the save, potentially turning the failure into a success.</description>
@@ -75,7 +75,7 @@
 			<p class="indent"><b><i>Deductive Intuition.</i></b> When you make an Intelligence (Investigation) or Wisdom (Insight) check, you can roll 1d4 and add the number rolled to the ability check.</p>
 			<p class="indent"><b><i>Magical Detection.</i></b> You always have the <i>Detect Magic</i> and <i>Detect Poison and Disease</i> spells prepared. You can cast each spell once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast these spells using any spell slots you have of the appropriate level. Intelligence, Wisdom, or Charisma is your spellcasting ability for these spells (choose when you select this feat).</p>
 			<p class="indent">When you reach character level 3, you also always have the <i>See Invisibility</i> spell prepared and can cast it the same way.</p>
-			<p class="indent"><b><i>Spells of the Mark.</i></b> If you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Detection Spells table are added to that feature’s spell list.</p>
+			<p class="indent"><b><i>Spells of the Mark.</i></b> If you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Detection Spells table are added to that featureâ€™s spell list.</p>
 			<h5>MARK OF DETECTION SPELLS</h5>
 			<table>
 				<thead>
@@ -152,7 +152,7 @@
 	<element name="Spells of the Mark" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_WOTC_EFOTA_FEAT_MARK_OF_DETECTION_SPELLS_OF_THE_MARK">
 		<compendium display="false" />
 		<description>
-			<p>If you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Detection Spells table are added to that feature’s spell list.</p>
+			<p>If you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Detection Spells table are added to that featureâ€™s spell list.</p>
 			<h5>MARK OF DETECTION SPELLS</h5>
 			<table>
 				<thead>
@@ -186,9 +186,9 @@
 			<p class="flavor">Dragonmark Feat (Prerequisite: Eberron Campaign, Can't Have Another Dragonmark Feat)</p>
 			<p>You gain the following benefits.</p>
 			<p class="indent"><b><i>Hunter's Intuition.</i></b> When you make a Wisdom (Perception or Survival) check, you can roll 1d4 and add the number rolled to the ability check.</p>
-			<p class="indent"><b><i>Finder's Magic.</i></b> You always have the <i>Hunter’s Mark</i> spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast it using any spell slots you have of the appropriate level. Intelligence, Wisdom, or Charisma is your spellcasting ability for this spell (choose when you select this feat).</p>
+			<p class="indent"><b><i>Finder's Magic.</i></b> You always have the <i>Hunterâ€™s Mark</i> spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast it using any spell slots you have of the appropriate level. Intelligence, Wisdom, or Charisma is your spellcasting ability for this spell (choose when you select this feat).</p>
 			<p class="indent">When you reach character level 3, you also always have the <i>Locate Object</i> spell prepared and can cast it the same way.</p>
-			<p class="indent"><b><i>Spells of the Mark.</i></b> If you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Finding Spells table are added to that feature’s spell list.</p>
+			<p class="indent"><b><i>Spells of the Mark.</i></b> If you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Finding Spells table are added to that featureâ€™s spell list.</p>
 			<h5>MARK OF FINDING SPELLS</h5>
 			<table>
 				<thead>
@@ -262,7 +262,7 @@
 	<element name="Spells of the Mark" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_WOTC_EFOTA_FEAT_MARK_OF_FINDING_SPELLS_OF_THE_MARK">
 		<compendium display="false" />
 		<description>
-			<p>If you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Finding Spells table are added to that feature’s spell list.</p>
+			<p>If you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Finding Spells table are added to that featureâ€™s spell list.</p>
 			<h5>MARK OF FINDING SPELLS</h5>
 			<table>
 				<thead>
@@ -297,8 +297,8 @@
 			<p>You gain the following benefits.</p>
 			<p class="indent"><b><i>Wild Intuition.</i></b> When you make an Intelligence (Nature) or Wisdom (Animal Handling) check, you can roll 1d4 and add the number rolled to the ability check.</p>
 			<p class="indent"><b><i>Primal Connection.</i></b> You always have the <i>Animal Friendship</i> and <i>Speak with Animals</i> spells prepared. You can cast each spell once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast these spells using any spell slots you have. Intelligence, Wisdom, or Charisma is your spellcasting ability for these spells (choose when you select this feat).</p>
-			<p class="indent"><b><i>Monstrous Connections.</i></b> When you reach character level 3, you can target a Monstrosity when you cast <i>Animal Friendship</i> or <i>Speak with Animals</i> if the creature’s Intelligence score is 3 or lower.</p>
-			<p class="indent"><b><i>Spells of the Mark.</i></b> If you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Handling Spells table are added to that feature’s spell list.</p>
+			<p class="indent"><b><i>Monstrous Connections.</i></b> When you reach character level 3, you can target a Monstrosity when you cast <i>Animal Friendship</i> or <i>Speak with Animals</i> if the creatureâ€™s Intelligence score is 3 or lower.</p>
+			<p class="indent"><b><i>Spells of the Mark.</i></b> If you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Handling Spells table are added to that featureâ€™s spell list.</p>
 			<h5>MARK OF HANDLING SPELLS</h5>
 			<table>
 				<thead>
@@ -326,7 +326,7 @@
 		<supports>Primal Connection</supports>
 		<description>
 			<p>You always have the <i>Animal Friendship</i> and <i>Speak with Animals</i> spells prepared. You can cast each spell once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast these spells using any spell slots you have. Intelligenceis your spellcasting ability for these spells.</p>
-			<p class="indent"> When you reach character level 3, you can target a Monstrosity when you cast <i>Animal Friendship</i> or <i>Speak with Animals</i> if the creature’s Intelligence score is 3 or lower.</p>
+			<p class="indent"> When you reach character level 3, you can target a Monstrosity when you cast <i>Animal Friendship</i> or <i>Speak with Animals</i> if the creatureâ€™s Intelligence score is 3 or lower.</p>
 		</description>
 		<sheet alt="Primal Connection" usage="1/Long Rest">
 			<description>You always have the Animal Friendship and Speak with Animals spells prepared. You can cast each spell once without a spell slot. You can also cast these spells using any spell slots you have of the appropriate level. Intelligence is your spellcasting ability for these spells.</description>
@@ -342,7 +342,7 @@
 		<supports>Primal Connection</supports>
 		<description>
 			<p>You always have the <i>Animal Friendship</i> and <i>Speak with Animals</i> spells prepared. You can cast each spell once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast these spells using any spell slots you have. Wisdom is your spellcasting ability for these spells.</p>
-			<p class="indent"> When you reach character level 3, you can target a Monstrosity when you cast <i>Animal Friendship</i> or <i>Speak with Animals</i> if the creature’s Intelligence score is 3 or lower.</p>
+			<p class="indent"> When you reach character level 3, you can target a Monstrosity when you cast <i>Animal Friendship</i> or <i>Speak with Animals</i> if the creatureâ€™s Intelligence score is 3 or lower.</p>
 		</description>
 		<sheet alt="Primal Connection" usage="1/Long Rest">
 			<description>You always have the Animal Friendship and Speak with Animals spells prepared. You can cast each spell once without a spell slot. You can also cast these spells using any spell slots you have of the appropriate level. Wisdom is your spellcasting ability for these spells.</description>
@@ -358,7 +358,7 @@
 		<supports>Primal Connection</supports>
 		<description>
 			<p>You always have the <i>Animal Friendship</i> and <i>Speak with Animals</i> spells prepared. You can cast each spell once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast these spells using any spell slots you have. Charisma is your spellcasting ability for these spells.</p>
-			<p class="indent"> When you reach character level 3, you can target a Monstrosity when you cast <i>Animal Friendship</i> or <i>Speak with Animals</i> if the creature’s Intelligence score is 3 or lower.</p>
+			<p class="indent"> When you reach character level 3, you can target a Monstrosity when you cast <i>Animal Friendship</i> or <i>Speak with Animals</i> if the creatureâ€™s Intelligence score is 3 or lower.</p>
 		</description>
 		<sheet alt="Primal Connection" usage="1/Long Rest">
 			<description>You always have the Animal Friendship and Speak with Animals spells prepared. You can cast each spell once without a spell slot. You can also cast these spells using any spell slots you have of the appropriate level. Charisma is your spellcasting ability for these spells.</description>
@@ -372,7 +372,7 @@
 	<element name="Spells of the Mark" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_WOTC_EFOTA_FEAT_MARK_OF_HANDLING_SPELLS_OF_THE_MARK">
 		<compendium display="false" />
 		<description>
-			<p>If you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Handling Spells table are added to that feature’s spell list.</p>
+			<p>If you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Handling Spells table are added to that featureâ€™s spell list.</p>
 			<h5>MARK OF HANDLING SPELLS</h5>
 			<table>
 				<thead>
@@ -408,7 +408,7 @@
 			<p class="indent"><b><i>Medical Intuition.</i></b> When you make a Wisdom (Medicine) check or an ability check using a Herbalism Kit, you can roll 1d4 and add the number rolled to the ability check.</p>
 			<p class="indent"><b><i>Healing Touch.</i></b> You always have the <i>Cure Wounds</i> spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast it using any spell slots you have of the appropriate level. Intelligence, Wisdom, or Charisma is your spellcasting ability for this spell (choose when you select this feat).</p>
 			<p class="indent">When you reach character level 3, you also always have the <i>Lesser Restoration</i> spell prepared and can cast it the same way.</p>
-			<p class="indent"><b><i>Spells of the Mark.</i></b> If you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Healing Spells table are added to that feature’s spell list.</p>
+			<p class="indent"><b><i>Spells of the Mark.</i></b> If you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Healing Spells table are added to that featureâ€™s spell list.</p>
 			<h5>MARK OF HEALING SPELLS</h5>
 			<table>
 				<thead>
@@ -482,7 +482,7 @@
 	<element name="Spells of the Mark" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_WOTC_EFOTA_FEAT_MARK_OF_HEALING_SPELLS_OF_THE_MARK">
 		<compendium display="false" />
 		<description>
-			<p>If you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Healing Spells table are added to that feature’s spell list.</p>
+			<p>If you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Healing Spells table are added to that featureâ€™s spell list.</p>
 			<h5>MARK OF HEALING SPELLS</h5>
 			<table>
 				<thead>
@@ -515,10 +515,10 @@
 		<description>
 			<p class="flavor">Dragonmark Feat (Prerequisite: Eberron Campaign, Can't Have Another Dragonmark Feat)</p>
 			<p>You gain the following benefits.</p>
-			<p class="indent"><b><i>Ever Hospitable.</i></b> When you make a Charisma (Persuasion) check or an ability check using Brewer’s Supplies or Cook’s Utensils, you can roll 1d4 and add the number rolled to the ability check.</p>
+			<p class="indent"><b><i>Ever Hospitable.</i></b> When you make a Charisma (Persuasion) check or an ability check using Brewerâ€™s Supplies or Cookâ€™s Utensils, you can roll 1d4 and add the number rolled to the ability check.</p>
 			<p class="indent"><b><i>Innkeeper's Magic.</i></b> You always have the <i>Purify Food and Drink</i> and <i>Unseen Servant</i> spells prepared. You can cast each spell once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast these spells using any spell slots you have of the appropriate level. Intelligence, Wisdom, or Charisma is your spellcasting ability for these spells (choose when you select this feat).</p>
 			<p class="indent">When you reach character level 3, you also always have the <i>Calm Emotions</i> spell prepared and can cast it the same way.</p>
-			<p class="indent"><b><i>Spells of the Mark.</i></b> If you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Hospitality Spells table are added to that feature’s spell list.</p>
+			<p class="indent"><b><i>Spells of the Mark.</i></b> If you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Hospitality Spells table are added to that featureâ€™s spell list.</p>
 			<h5>MARK OF HOSPITALITY SPELLS</h5>
 			<table>
 				<thead>
@@ -526,13 +526,13 @@
 				</thead>
 				<tr><td>1</td><td><i>Goodberry, Sleep</i></td></tr>
 				<tr><td>2</td><td><i>Aid, Enhance Ability</i></td></tr>
-				<tr><td>3</td><td><i>Create Food and Water, Leomund’s Tiny Hut</i></td></tr>
-				<tr><td>4</td><td><i>Aura of Purity, Mordenkainen’s Private Sanctum</i></td></tr>
+				<tr><td>3</td><td><i>Create Food and Water, Leomundâ€™s Tiny Hut</i></td></tr>
+				<tr><td>4</td><td><i>Aura of Purity, Mordenkainenâ€™s Private Sanctum</i></td></tr>
 				<tr><td>5</td><td><i>Hallow</i></td></tr>
 			</table>
 		</description>
 		<sheet>
-			<description>When you make a Charisma (Persuasion) check or an ability check using Brewer’s Supplies or Cook’s Utensils, you can roll {{ever hospitable:die}} and add the number rolled to the ability check.</description>
+			<description>When you make a Charisma (Persuasion) check or an ability check using Brewerâ€™s Supplies or Cookâ€™s Utensils, you can roll {{ever hospitable:die}} and add the number rolled to the ability check.</description>
 		</sheet>
 		<rules>
 			<stat name="ever hospitable:die" value="1d4" inline="true" />
@@ -595,7 +595,7 @@
 	<element name="Spells of the Mark" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_WOTC_EFOTA_FEAT_MARK_OF_HOSPITALITY_SPELLS_OF_THE_MARK">
 		<compendium display="false" />
 		<description>
-			<p>If you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Hospitality Spells table are added to that feature’s spell list.</p>
+			<p>If you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Hospitality Spells table are added to that featureâ€™s spell list.</p>
 			<h5>MARK OF HOSPITALITY SPELLS</h5>
 			<table>
 				<thead>
@@ -603,8 +603,8 @@
 				</thead>
 				<tr><td>1</td><td><i>Goodberry, Sleep</i></td></tr>
 				<tr><td>2</td><td><i>Aid, Enhance Ability</i></td></tr>
-				<tr><td>3</td><td><i>Create Food and Water, Leomund’s Tiny Hut</i></td></tr>
-				<tr><td>4</td><td><i>Aura of Purity, Mordenkainen’s Private Sanctum</i></td></tr>
+				<tr><td>3</td><td><i>Create Food and Water, Leomundâ€™s Tiny Hut</i></td></tr>
+				<tr><td>4</td><td><i>Aura of Purity, Mordenkainenâ€™s Private Sanctum</i></td></tr>
 				<tr><td>5</td><td><i>Hallow</i></td></tr>
 			</table>
 		</description>
@@ -628,15 +628,15 @@
 		<description>
 			<p class="flavor">Dragonmark Feat (Prerequisite: Eberron Campaign, Can't Have Another Dragonmark Feat)</p>
 			<p>You gain the following benefits.</p>
-			<p class="indent"><b><i>Artisan's Intuition.</i></b> When you make an Intelligence (Arcana) check or an ability check using Artisan’s Tools, you can roll 1d4 and add the number rolled to the ability check.</p>
+			<p class="indent"><b><i>Artisan's Intuition.</i></b> When you make an Intelligence (Arcana) check or an ability check using Artisanâ€™s Tools, you can roll 1d4 and add the number rolled to the ability check.</p>
 			<p class="indent"><b><i>Spellsmith.</i></b> You know the <i>Mending</i> cantrip. You also always have the <i>Magic Weapon</i> spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast it using any spell slots you have. Intelligence, Wisdom, or Charisma is your spellcasting ability for these spells (choose when you select this feat).</p>
-			<p class="indent"><b><i>Spells of the Mark.</i></b> If you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Making Spells table are added to that feature’s spell list.</p>
+			<p class="indent"><b><i>Spells of the Mark.</i></b> If you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Making Spells table are added to that featureâ€™s spell list.</p>
 			<h5>MARK OF MAKING SPELLS</h5>
 			<table>
 				<thead>
 					<tr><td>Spell Level</td><td>Spells</td></tr>
 				</thead>
-				<tr><td>1</td><td><i>Identify, Tenser’s Floating Disk</i></td></tr>
+				<tr><td>1</td><td><i>Identify, Tenserâ€™s Floating Disk</i></td></tr>
 				<tr><td>2</td><td><i>Continual Flame, Spiritual Weapon</i></td></tr>
 				<tr><td>3</td><td><i>Conjure Barrage, Elemental Weapon</i></td></tr>
 				<tr><td>4</td><td><i>Fabricate, Stone Shape</i></td></tr>
@@ -644,7 +644,7 @@
 			</table>
 		</description>
 		<sheet>
-			<description>When you make an Intelligence (Arcana) check or an ability check using Artisan’s Tools, you can roll {{artisans intuition:die}} and add the number rolled to the ability check.</description>
+			<description>When you make an Intelligence (Arcana) check or an ability check using Artisanâ€™s Tools, you can roll {{artisans intuition:die}} and add the number rolled to the ability check.</description>
 		</sheet>
 		<rules>
 			<stat name="artisans intuition:die" value="1d4" inline="true" />
@@ -698,13 +698,13 @@
 	<element name="Spells of the Mark" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_WOTC_EFOTA_FEAT_MARK_OF_MAKING_SPELLS_OF_THE_MARK">
 		<compendium display="false" />
 		<description>
-			<p>If you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Making Spells table are added to that feature’s spell list.</p>
+			<p>If you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Making Spells table are added to that featureâ€™s spell list.</p>
 			<h5>MARK OF MAKING SPELLS</h5>
 			<table>
 				<thead>
 					<tr><td>Spell Level</td><td>Spells</td></tr>
 				</thead>
-				<tr><td>1</td><td><i>Identify, Tenser’s Floating Disk</i></td></tr>
+				<tr><td>1</td><td><i>Identify, Tenserâ€™s Floating Disk</i></td></tr>
 				<tr><td>2</td><td><i>Continual Flame, Spiritual Weapon</i></td></tr>
 				<tr><td>3</td><td><i>Conjure Barrage, Elemental Weapon</i></td></tr>
 				<tr><td>4</td><td><i>Fabricate, Stone Shape</i></td></tr>
@@ -734,7 +734,7 @@
 			<p class="indent"><b><i>Courier's Speed.</i></b> Your Speed increases by 5 feet.</p>
 			<p class="indent"><b><i>Intuitive Motion.</i></b> When you make a Strength (Athletics) or Dexterity (Acrobatics) check, you can roll 1d4 and add the number rolled to the ability check.</p>
 			<p class="indent"><b><i>Magical Passage.</i></b> You always have the <i>Misty Step</i> spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast it using any spell slots you have. Intelligence, Wisdom, or Charisma is your spellcasting ability for this spell (choose when you select this feat).</p>
-			<p class="indent"><b><i>Spells of the Mark.</i></b> If you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Passage Spells table are added to that feature’s spell list.</p>
+			<p class="indent"><b><i>Spells of the Mark.</i></b> If you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Passage Spells table are added to that featureâ€™s spell list.</p>
 			<h5>MARK OF PASSAGE SPELLS</h5>
 			<table>
 				<thead>
@@ -800,7 +800,7 @@
 	<element name="Spells of the Mark" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_WOTC_EFOTA_FEAT_MARK_OF_PASSAGE_SPELLS_OF_THE_MARK">
 		<compendium display="false" />
 		<description>
-			<p>If you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Passage Spells table are added to that feature’s spell list.</p>
+			<p>If you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Passage Spells table are added to that featureâ€™s spell list.</p>
 			<h5>MARK OF PASSAGE SPELLS</h5>
 			<table>
 				<thead>
@@ -833,10 +833,10 @@
 		<description>
 			<p class="flavor">Dragonmark Feat (Prerequisite: Eberron Campaign, Can't Have Another Dragonmark Feat)</p>
 			<p>You gain the following benefits.</p>
-			<p class="indent"><b><i>Gifted Scribe.</i></b> When you make an Intelligence (History) check or an ability check using Calligrapher’s Supplies, you can roll 1d4 and add the number rolled to the ability check.</p>
+			<p class="indent"><b><i>Gifted Scribe.</i></b> When you make an Intelligence (History) check or an ability check using Calligrapherâ€™s Supplies, you can roll 1d4 and add the number rolled to the ability check.</p>
 			<p class="indent"><b><i>Scribe's Insight.</i></b> You know the <i>Message</i> cantrip. You also always have the <i>Comprehend Languages</i> spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast it using any spell slots you have of the appropriate level. Intelligence, Wisdom, or Charisma is your spellcasting ability for this spell (choose when you select this feat).</p>
 			<p class="indent">When you reach character level 3, you also always have the <i>Magic Mouth</i> spell prepared and can cast it the same way.</p>
-			<p class="indent"><b><i>Spells of the Mark.</i></b> If you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Scribing Spells table are added to that feature’s spell list.</p>
+			<p class="indent"><b><i>Spells of the Mark.</i></b> If you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Scribing Spells table are added to that featureâ€™s spell list.</p>
 			<h5>MARK OF SCRIBING SPELLS</h5>
 			<table>
 				<thead>
@@ -850,7 +850,7 @@
 			</table>
 		</description>
 		<sheet>
-			<description>When you make an Intelligence (History) check or an ability check using Calligrapher’s Supplies, you can roll {{gifted scribe:die}} and add the number rolled to the ability check.</description>
+			<description>When you make an Intelligence (History) check or an ability check using Calligrapherâ€™s Supplies, you can roll {{gifted scribe:die}} and add the number rolled to the ability check.</description>
 		</sheet>
 		<rules>
 			<stat name="gifted scribe:die" value="1d4" inline="true" />
@@ -913,7 +913,7 @@
 	<element name="Spells of the Mark" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_WOTC_EFOTA_FEAT_MARK_OF_SCRIBING_SPELLS_OF_THE_MARK">
 		<compendium display="false" />
 		<description>
-			<p>If you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Scribing Spells table are added to that feature’s spell list.</p>
+			<p>If you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Scribing Spells table are added to that featureâ€™s spell list.</p>
 			<h5>MARK OF SCRIBING SPELLS</h5>
 			<table>
 				<thead>
@@ -949,7 +949,7 @@
 			<p class="indent"><b><i>Sentinel's Intuition.</i></b> When you make a Wisdom (Insight or Perception) check, you can roll 1d4 and add the number rolled to the ability check.</p>
 			<p class="indent"><b><i>Guardian's Shield.</i></b> You always have the <i>Shield</i> spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast it using any spell slots you have. Intelligence, Wisdom, or Charisma is your spellcasting ability for this spell (choose when you select this feat).</p>
 			<p class="indent"><b><i>Vigilant Guardian.</i></b> When a creature you can see within 5 feet of you is hit by an attack roll, you can take a Reaction to swap places with that creature, and you are hit by the attack instead. You can use this feature a number of times equal to your Proficiency Bonus and regain all expended uses when you finish a Long Rest.</p>
-			<p class="indent"><b><i>Spells of the Mark.</i></b> If you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Sentinel Spells table are added to that feature’s spell list.</p>
+			<p class="indent"><b><i>Spells of the Mark.</i></b> If you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Sentinel Spells table are added to that featureâ€™s spell list.</p>
 			<h5>MARK OF SENTINEL SPELLS</h5>
 			<table>
 				<thead>
@@ -959,7 +959,7 @@
 				<tr><td>2</td><td><i>Warding Bond, Zone of Truth</i></td></tr>
 				<tr><td>3</td><td><i>Counterspell, Protection from Energy</i></td></tr>
 				<tr><td>4</td><td><i>Death Ward, Guardian of Faith</i></td></tr>
-				<tr><td>5</td><td><i>Bigby’s Hand</i></td></tr>
+				<tr><td>5</td><td><i>Bigbyâ€™s Hand</i></td></tr>
 			</table>
 		</description>
 		<sheet>
@@ -1026,7 +1026,7 @@
 	<element name="Spells of the Mark" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_WOTC_EFOTA_FEAT_MARK_OF_SENTINEL_SPELLS_OF_THE_MARK">
 		<compendium display="false" />
 		<description>
-			<p>If you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Sentinel Spells table are added to that feature’s spell list.</p>
+			<p>If you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Sentinel Spells table are added to that featureâ€™s spell list.</p>
 			<h5>MARK OF SENTINEL SPELLS</h5>
 			<table>
 				<thead>
@@ -1036,7 +1036,7 @@
 				<tr><td>2</td><td><i>Warding Bond, Zone of Truth</i></td></tr>
 				<tr><td>3</td><td><i>Counterspell, Protection from Energy</i></td></tr>
 				<tr><td>4</td><td><i>Death Ward, Guardian of Faith</i></td></tr>
-				<tr><td>5</td><td><i>Bigby’s Hand</i></td></tr>
+				<tr><td>5</td><td><i>Bigbyâ€™s Hand</i></td></tr>
 			</table>
 		</description>
 		<sheet display="false"/>
@@ -1061,7 +1061,7 @@
 			<p>You gain the following benefits.</p>
 			<p class="indent"><b><i>Cunning Intuition.</i></b> When you make a Dexterity (Stealth) or Charisma (Performance) check, you can roll 1d4 and add the number rolled to the ability check.</p>
 			<p class="indent"><b><i>Shape Shadows.</i></b> You know the <i>Minor Illusion</i> cantrip. You also always have the <i>Invisibility</i> spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast it using any spell slots you have of the appropriate level. Intelligence, Wisdom, or Charisma is your spellcasting ability for these spells (choose when you select this feat).</p>
-			<p class="indent"><b><i>Spells of the Mark.</i></b> If you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Shadow Spells table are added to that feature’s spell list.</p>
+			<p class="indent"><b><i>Spells of the Mark.</i></b> If you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Shadow Spells table are added to that featureâ€™s spell list.</p>
 			<h5>MARK OF SHADOW SPELLS</h5>
 			<table>
 				<thead>
@@ -1129,7 +1129,7 @@
 	<element name="Spells of the Mark" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_WOTC_EFOTA_FEAT_MARK_OF_SHADOW_SPELLS_OF_THE_MARK">
 		<compendium display="false" />
 		<description>
-			<p>If you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Shadow Spells table are added to that feature’s spell list.</p>
+			<p>If you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Shadow Spells table are added to that featureâ€™s spell list.</p>
 			<h5>MARK OF SHADOW SPELLS</h5>
 			<table>
 				<thead>
@@ -1162,10 +1162,10 @@
 		<description>
 			<p class="flavor">Dragonmark Feat (Prerequisite: Eberron Campaign, Can't Have Another Dragonmark Feat)</p>
 			<p>You gain the following benefits.</p>
-			<p class="indent"><b><i>Windwright's Intuition.</i></b> When you make a Dexterity (Acrobatics) check or an ability check using Navigator’s Tools, you can roll 1d4 and add the number rolled to the ability check.</p>
+			<p class="indent"><b><i>Windwright's Intuition.</i></b> When you make a Dexterity (Acrobatics) check or an ability check using Navigatorâ€™s Tools, you can roll 1d4 and add the number rolled to the ability check.</p>
 			<p class="indent"><b><i>Storm's Boon.</i></b> You have Resistance to Lightning damage.</p>
 			<p class="indent"><b><i>Storm Magic.</i></b> You know the <i>Thunderclap</i> cantrip. You also always have the <i>Gust of Wind</i> spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast it using any spell slots you have of the appropriate level. Intelligence, Wisdom, or Charisma is your spellcasting ability for these spells (choose when you select this feat).</p>
-			<p class="indent"><b><i>Spells of the Mark.</i></b> If you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Storm Spells table are added to that feature’s spell list.</p>
+			<p class="indent"><b><i>Spells of the Mark.</i></b> If you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Storm Spells table are added to that featureâ€™s spell list.</p>
 			<h5>MARK OF STORM SPELLS</h5>
 			<table>
 				<thead>
@@ -1179,7 +1179,7 @@
 			</table>
 		</description>
 		<sheet>
-			<description>When you make a Dexterity (Acrobatics) check or an ability check using Navigator’s Tools, you can roll {{windwrights intuition:die}} and add the number rolled to the ability check.</description>
+			<description>When you make a Dexterity (Acrobatics) check or an ability check using Navigatorâ€™s Tools, you can roll {{windwrights intuition:die}} and add the number rolled to the ability check.</description>
 		</sheet>
 		<rules>
 			<stat name="windwrights intuition:die" value="1d4" inline="true" />
@@ -1234,7 +1234,7 @@
 	<element name="Spells of the Mark" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_WOTC_EFOTA_FEAT_MARK_OF_STORM_SPELLS_OF_THE_MARK">
 		<compendium display="false" />
 		<description>
-			<p>If you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Storm Spells table are added to that feature’s spell list.</p>
+			<p>If you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Storm Spells table are added to that featureâ€™s spell list.</p>
 			<h5>MARK OF STORM SPELLS</h5>
 			<table>
 				<thead>
@@ -1267,24 +1267,24 @@
 		<description>
 			<p class="flavor">Dragonmark Feat (Prerequisite: Eberron Campaign, Can't Have Another Dragonmark Feat)</p>
 			<p>You gain the following benefits.</p>
-			<p class="indent"><b><i>Warder's Intuition.</i></b> When you make an Intelligence (Investigation) check or an ability check using Thieves’ Tools, you can roll 1d4 and add the number rolled to the ability check.</p>
+			<p class="indent"><b><i>Warder's Intuition.</i></b> When you make an Intelligence (Investigation) check or an ability check using Thievesâ€™ Tools, you can roll 1d4 and add the number rolled to the ability check.</p>
 			<p class="indent"><b><i>Wards and Seals.</i></b> You always have the <i>Alarm</i> and <i>Mage Armor</i> spells prepared. You can cast each spell once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast these spells using any spell slots you have of the appropriate level. Intelligence, Wisdom, or Charisma is your spellcasting ability for these spells (choose when you select this feat).</p>
 			<p class="indent">When you reach character level 3, you also always have the <i>Arcane Lock</i> spell prepared and can cast it the same way.</p>
-			<p class="indent"><b><i>Spells of the Mark.</i></b> If you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Warding Spells table are added to that feature’s spell list.</p>
+			<p class="indent"><b><i>Spells of the Mark.</i></b> If you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Warding Spells table are added to that featureâ€™s spell list.</p>
 			<h5>MARK OF WARDING SPELLS</h5>
 			<table>
 				<thead>
 					<tr><td>Spell Level</td><td>Spells</td></tr>
 				</thead>
 				<tr><td>1</td><td><i>Armor of Agathys, Sanctuary</i></td></tr>
-				<tr><td>2</td><td><i>Knock, Nystul’s Magic Aura</i></td></tr>
+				<tr><td>2</td><td><i>Knock, Nystulâ€™s Magic Aura</i></td></tr>
 				<tr><td>3</td><td><i>Glyph of Warding, Magic Circle</i></td></tr>
-				<tr><td>4</td><td><i>Leomund’s Secret Chest, Mordenkainen’s Faithful Hound</i></td></tr>
+				<tr><td>4</td><td><i>Leomundâ€™s Secret Chest, Mordenkainenâ€™s Faithful Hound</i></td></tr>
 				<tr><td>5</td><td><i>Antilife Shell</i></td></tr>
 			</table>
 		</description>
 		<sheet>
-			<description>When you make an Intelligence (Investigation) check or an ability check using Thieves’ Tools, you can roll {{warders intuition:die}} and add the number rolled to the ability check.</description>
+			<description>When you make an Intelligence (Investigation) check or an ability check using Thievesâ€™ Tools, you can roll {{warders intuition:die}} and add the number rolled to the ability check.</description>
 		</sheet>
 		<rules>
 			<stat name="warders intuition:die" value="1d4" inline="true" />
@@ -1347,16 +1347,16 @@
 	<element name="Spells of the Mark" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_WOTC_EFOTA_FEAT_MARK_OF_WARDING_SPELLS_OF_THE_MARK">
 		<compendium display="false" />
 		<description>
-			<p>If you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Warding Spells table are added to that feature’s spell list.</p>
+			<p>If you have the Spellcasting or Pact Magic class feature, the spells on the Mark of Warding Spells table are added to that featureâ€™s spell list.</p>
 			<h5>MARK OF WARDING SPELLS</h5>
 			<table>
 				<thead>
 					<tr><td>Spell Level</td><td>Spells</td></tr>
 				</thead>
 				<tr><td>1</td><td><i>Armor of Agathys, Sanctuary</i></td></tr>
-				<tr><td>2</td><td><i>Knock, Nystul’s Magic Aura</i></td></tr>
+				<tr><td>2</td><td><i>Knock, Nystulâ€™s Magic Aura</i></td></tr>
 				<tr><td>3</td><td><i>Glyph of Warding, Magic Circle</i></td></tr>
-				<tr><td>4</td><td><i>Leomund’s Secret Chest, Mordenkainen’s Faithful Hound</i></td></tr>
+				<tr><td>4</td><td><i>Leomundâ€™s Secret Chest, Mordenkainenâ€™s Faithful Hound</i></td></tr>
 				<tr><td>5</td><td><i>Antilife Shell</i></td></tr>
 			</table>
 		</description>
@@ -1376,14 +1376,14 @@
 
 	<element name="Aberrant Mark" type="Dragonmark" source="Eberron: Forge of the Artificer" id="ID_WOTC_EFOTA_DRAGONMARK_ABERRANT_MARK">
 		<description>
-			<p>You bear an aberrant dragonmark. These rare marks appear on members of all species. Aberrant dragonmarks disturb the houses—you would be wise to avoid their attention.</p>
+			<p>You bear an aberrant dragonmark. These rare marks appear on members of all species. Aberrant dragonmarks disturb the housesâ€”you would be wise to avoid their attention.</p>
 		</description>
 		<rules>
 			<grant type="Grants" id="ID_INTERNAL_GRANTS_DRAGONMARK" />
 		</rules>
 	</element>	<element name="Mark of Detection" type="Dragonmark" source="Eberron: Forge of the Artificer" id="ID_WOTC_EFOTA_DRAGONMARK_MARK_OF_DETECTION">
 		<description>
-			<p>The Mark of Detection is an inquisitive’s dream. It sharpens powers of observation and intuition, allowing the bearer to draw connections and interpret clues others might miss. By actively drawing on its powers, the bearer can detect poisons and study the energies of magic.</p>
+			<p>The Mark of Detection is an inquisitiveâ€™s dream. It sharpens powers of observation and intuition, allowing the bearer to draw connections and interpret clues others might miss. By actively drawing on its powers, the bearer can detect poisons and study the energies of magic.</p>
 		</description>
 		<rules>
 			<grant type="Grants" id="ID_INTERNAL_GRANTS_DRAGONMARK" />
@@ -1423,7 +1423,7 @@
 	</element>
 	<element name="Mark of Making" type="Dragonmark" source="Eberron: Forge of the Artificer" id="ID_WOTC_EFOTA_DRAGONMARK_MARK_OF_MAKING">
 		<description>
-			<p>The Mark of Making guides its bearer through any act of creation. The bearer of the mark can mend broken things with a touch, and always has a minor magic item they’ve been working on. An artificer or a wizard will get the most out of the mark, but anyone can find a use for an enchanted blade.</p>
+			<p>The Mark of Making guides its bearer through any act of creation. The bearer of the mark can mend broken things with a touch, and always has a minor magic item theyâ€™ve been working on. An artificer or a wizard will get the most out of the mark, but anyone can find a use for an enchanted blade.</p>
 		</description>
 		<rules>
 			<grant type="Grants" id="ID_INTERNAL_GRANTS_DRAGONMARK" />
@@ -1478,3 +1478,4 @@
 		</rules>
 	</element>
 </elements>
+

@@ -1,15 +1,15 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>General Category Feats</name>
-		<description>The General Category Feats from the Player’s Handbook 2024.</description>
+		<description>The General Category Feats from the Playerâ€™s Handbook 2024.</description>
 		<author url="https://dndstore.wizards.com/us/en/product/1001494/2024-player-s-handbook-digital-plus-physical-bundle">Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="feats-general.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/core/players-handbook-2024/feats/feats-general.xml" />
+			<file name="feats-general.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/core/players-handbook-2024/feats/feats-general.xml" />
 		</update>
 	</info>
 
-	<element name="Ability Score Improvement" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_ABILITY_SCORE_IMPROVEMENT">
+	<element name="Ability Score Improvement" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_ABILITY_SCORE_IMPROVEMENT">
 		<requirements>[character:4]||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 4+</prerequisite>
 		<supports>General</supports>
@@ -23,7 +23,7 @@
 			<select type="Ability Score Improvement" name="Ability Score Improvement Feat" supports="Feat Ability Score Increase" number="2" />
 		</rules>
 	</element>
-	<element name="Ability Score Improvement" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_ABILITY_SCORE_IMPROVEMENT_2">
+	<element name="Ability Score Improvement" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_ABILITY_SCORE_IMPROVEMENT_2">
 		<requirements>ID_WOTC_PHB24_FEAT_ABILITY_SCORE_IMPROVEMENT</requirements>
 		<prerequisite>Level 4+</prerequisite>
 		<supports>General</supports>
@@ -38,7 +38,7 @@
 			<select type="Ability Score Improvement" name="Ability Score Improvement Feat" supports="Feat Ability Score Increase" number="2" />
 		</rules>
 	</element>
-	<element name="Ability Score Improvement" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_ABILITY_SCORE_IMPROVEMENT_3">
+	<element name="Ability Score Improvement" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_ABILITY_SCORE_IMPROVEMENT_3">
 		<requirements>ID_WOTC_PHB24_FEAT_ABILITY_SCORE_IMPROVEMENT_2</requirements>
 		<prerequisite>Level 4+</prerequisite>
 		<supports>General</supports>
@@ -53,7 +53,7 @@
 			<select type="Ability Score Improvement" name="Ability Score Improvement Feat" supports="Feat Ability Score Increase" number="2" />
 		</rules>
 	</element>
-	<element name="Ability Score Improvement" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_ABILITY_SCORE_IMPROVEMENT_4">
+	<element name="Ability Score Improvement" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_ABILITY_SCORE_IMPROVEMENT_4">
 		<requirements>ID_WOTC_PHB24_FEAT_ABILITY_SCORE_IMPROVEMENT_3</requirements>
 		<prerequisite>Level 4+</prerequisite>
 		<supports>General</supports>
@@ -68,7 +68,7 @@
 			<select type="Ability Score Improvement" name="Ability Score Improvement Feat" supports="Feat Ability Score Increase" number="2" />
 		</rules>
 	</element>
-	<element name="Ability Score Improvement" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_ABILITY_SCORE_IMPROVEMENT_5">
+	<element name="Ability Score Improvement" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_ABILITY_SCORE_IMPROVEMENT_5">
 		<requirements>ID_WOTC_PHB24_FEAT_ABILITY_SCORE_IMPROVEMENT_4</requirements>
 		<prerequisite>Level 4+</prerequisite>
 		<supports>General</supports>
@@ -83,7 +83,7 @@
 			<select type="Ability Score Improvement" name="Ability Score Improvement Feat" supports="Feat Ability Score Increase" number="2" />
 		</rules>
 	</element>
-	<element name="Ability Score Improvement" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_ABILITY_SCORE_IMPROVEMENT_6">
+	<element name="Ability Score Improvement" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_ABILITY_SCORE_IMPROVEMENT_6">
 		<requirements>ID_WOTC_PHB24_FEAT_ABILITY_SCORE_IMPROVEMENT_5</requirements>
 		<prerequisite>Level 4+</prerequisite>
 		<supports>General</supports>
@@ -98,7 +98,7 @@
 			<select type="Ability Score Improvement" name="Ability Score Improvement Feat" supports="Feat Ability Score Increase" number="2" />
 		</rules>
 	</element>
-	<element name="Ability Score Improvement" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_ABILITY_SCORE_IMPROVEMENT_7">
+	<element name="Ability Score Improvement" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_ABILITY_SCORE_IMPROVEMENT_7">
 		<requirements>ID_WOTC_PHB24_FEAT_ABILITY_SCORE_IMPROVEMENT_6</requirements>
 		<prerequisite>Level 4+</prerequisite>
 		<supports>General</supports>
@@ -113,7 +113,7 @@
 			<select type="Ability Score Improvement" name="Ability Score Improvement Feat" supports="Feat Ability Score Increase" number="2" />
 		</rules>
 	</element>
-	<element name="Ability Score Improvement" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_ABILITY_SCORE_IMPROVEMENT_8">
+	<element name="Ability Score Improvement" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_ABILITY_SCORE_IMPROVEMENT_8">
 		<requirements>ID_WOTC_PHB24_FEAT_ABILITY_SCORE_IMPROVEMENT_7</requirements>
 		<prerequisite>Level 4+</prerequisite>
 		<supports>General</supports>
@@ -129,7 +129,7 @@
 		</rules>
 	</element>
  	 
-	<element name="Actor" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_ACTOR">
+	<element name="Actor" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_ACTOR">
 		<supports>General</supports>
 		<requirements>([character:4],[cha:13],!ID_PHB_FEAT_ACTOR)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 4+, Charisma 13+</prerequisite>
@@ -152,7 +152,7 @@
 		</rules>
 	</element>
 
-	<element name="Athlete" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_ATHLETE">
+	<element name="Athlete" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_ATHLETE">
 		<supports>General</supports>
 		<requirements>([character:4],([str:13]||[dex:13]),!ID_PHB_FEAT_ATHLETE)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 4+, Strength or Dexterity 13+</prerequisite>
@@ -173,7 +173,7 @@
 		</rules>
 	</element>
 
-	<element name="Charger" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_CHARGER">
+	<element name="Charger" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_CHARGER">
 		<supports>General</supports>
 		<requirements>([character:4],([str:13]||[dex:13]),!ID_PHB_FEAT_CHARGER)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 4+, Strength or Dexterity 13+</prerequisite>
@@ -193,7 +193,7 @@
 		</rules>
 	</element>
 
-	<element name="Chef" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_CHEF">
+	<element name="Chef" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_CHEF">
 		<supports>General</supports>
 		<requirements>([character:4],!(ID_WOTC_TCOE_FEAT_CHEF||ID_WOTC_UA20200713_FEAT_CHEF))||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 4+</prerequisite>
@@ -217,7 +217,7 @@
 		</rules>
 	</element>
 
-	<element name="Crossbow Expert" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_CROSSBOW_EXPERT">
+	<element name="Crossbow Expert" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_CROSSBOW_EXPERT">
 		<supports>General</supports>
 		<requirements>([character:4],[dex:13],!ID_PHB_FEAT_CROSSBOWEXPERT)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 4+, Dexterity 13+</prerequisite>
@@ -237,7 +237,7 @@
 		</rules>
 	</element>
 
-	<element name="Crusher" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_CRUSHER">
+	<element name="Crusher" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_CRUSHER">
 		<supports>General</supports>
 		<requirements>([character:4],!(ID_WOTC_UA20200713_FEAT_CRUSHER||ID_WOTC_TCOE_FEAT_CRUSHER))||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 4+</prerequisite>
@@ -257,7 +257,7 @@
 		</rules>
 	</element>
 
-	<element name="Defensive Duelist" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_DEFENSIVE_DUELIST">
+	<element name="Defensive Duelist" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_DEFENSIVE_DUELIST">
 		<supports>General</supports>
 		<requirements>([character:4],[dex:13],!ID_PHB_FEAT_DEFENSIVE_DUELIST)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 4+, Dexterity 13+</prerequisite>
@@ -275,7 +275,7 @@
 		</rules>
 	</element>
 
-	<element name="Dual Wielder" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_DUAL_WIELDER">
+	<element name="Dual Wielder" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_DUAL_WIELDER">
 		<supports>General</supports>
 		<requirements>([character:4],([str:13]||[dex:13]),!ID_PHB_FEAT_DUALWIELDER)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 4+, Strength or Dexterity 13+</prerequisite>
@@ -295,7 +295,7 @@
 		</rules>
 	</element>
 
-	<element name="Durable" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_DURABLE">
+	<element name="Durable" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_DURABLE">
 		<supports>General</supports>
 		<requirements>([character:4],!ID_PHB_FEAT_DURABLE)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 4+</prerequisite>
@@ -315,7 +315,7 @@
 		</rules>
 	</element>
 
-	<element name="Elemental Adept" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_ELEMENTAL_ADEPT">
+	<element name="Elemental Adept" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_ELEMENTAL_ADEPT">
 		<supports>General</supports>
 		<requirements>([character:4],(ID_INTERNAL_GRANTS_SPELLCASTING_FEATURE||ID_INTERNAL_GRANTS_PACT_MAGIC_FEATURE),!ID_PHB_FEAT_ELEMENTAL_ADEPT)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 4+, Spellcasting or Pact Magic Feature</prerequisite>
@@ -332,7 +332,7 @@
 			<select type="Feat Feature" name="Damage Type (Elemental Adept)" supports="Elemental Adept 24" />
 		</rules>
 	</element>
-	<element name="Acid" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_ELEMENTAL_ADEPT_ACID">
+	<element name="Acid" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_ELEMENTAL_ADEPT_ACID">
 		<supports>Elemental Adept 24</supports>
 		<compendium display="false" />
 		<description>
@@ -342,7 +342,7 @@
 			<description>Spells you cast ignore Acid Resistance. Treat any 1 on a damage die as a 2 when using spells that deal Acid damage.</description>
 		</sheet>
 	</element>
-	<element name="Cold" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_ELEMENTAL_ADEPT_COLD">
+	<element name="Cold" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_ELEMENTAL_ADEPT_COLD">
 		<supports>Elemental Adept 24</supports>
 		<compendium display="false" />
 		<description>
@@ -352,7 +352,7 @@
 			<description>Spells you cast ignore Cold Resistance. Treat any 1 on a damage die as a 2 when using spells that deal Cold damage.</description>
 		</sheet>
 	</element>
-	<element name="Fire" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_ELEMENTAL_ADEPT_FIRE">
+	<element name="Fire" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_ELEMENTAL_ADEPT_FIRE">
 		<supports>Elemental Adept 24</supports>
 		<compendium display="false" />
 		<description>
@@ -362,7 +362,7 @@
 			<description>Spells you cast ignore Fire Resistance. Treat any 1 on a damage die as a 2 when using spells that deal Fire damage.</description>
 		</sheet>
 	</element>
-	<element name="Lightning" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_ELEMENTAL_ADEPT_LIGHTNING">
+	<element name="Lightning" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_ELEMENTAL_ADEPT_LIGHTNING">
 		<supports>Elemental Adept 24</supports>
 		<compendium display="false" />
 		<description>
@@ -372,7 +372,7 @@
 			<description>Spells you cast ignore Lightning Resistance. Treat any 1 on a damage die as a 2 when using spells that deal Lightning damage.</description>
 		</sheet>
 	</element>
-	<element name="Thunder" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_ELEMENTAL_ADEPT_THUNDER">
+	<element name="Thunder" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_ELEMENTAL_ADEPT_THUNDER">
 		<supports>Elemental Adept 24</supports>
 		<compendium display="false" />
 		<description>
@@ -382,7 +382,7 @@
 			<description>Spells you cast ignore Thunder Resistance. Treat any 1 on a damage die as a 2 when using spells that deal Thunder damage.</description>
 		</sheet>
 	</element>
-	<element name="Elemental Adept" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_ELEMENTAL_ADEPT_2">
+	<element name="Elemental Adept" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_ELEMENTAL_ADEPT_2">
 		<compendium display="false" />
 		<requirements>ID_WOTC_PHB24_FEAT_ELEMENTAL_ADEPT</requirements>
 		<prerequisite>Level 4+, Spellcasting or Pact Magic Feature</prerequisite>
@@ -399,7 +399,7 @@
 			<select type="Feat Feature" name="Damage Type (Elemental Adept)" supports="Elemental Adept 24" />
 		</rules>
 	</element>
-	<element name="Elemental Adept" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_ELEMENTAL_ADEPT_3">
+	<element name="Elemental Adept" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_ELEMENTAL_ADEPT_3">
 		<compendium display="false" />
 		<requirements>ID_WOTC_PHB24_FEAT_ELEMENTAL_ADEPT_2</requirements>
 		<prerequisite>Level 4+, Spellcasting or Pact Magic Feature</prerequisite>
@@ -416,7 +416,7 @@
 			<select type="Feat Feature" name="Damage Type (Elemental Adept)" supports="Elemental Adept 24" />
 		</rules>
 	</element>
-	<element name="Elemental Adept" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_ELEMENTAL_ADEPT_4">
+	<element name="Elemental Adept" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_ELEMENTAL_ADEPT_4">
 		<compendium display="false" />
 		<requirements>ID_WOTC_PHB24_FEAT_ELEMENTAL_ADEPT_3</requirements>
 		<prerequisite>Level 4+, Spellcasting or Pact Magic Feature</prerequisite>
@@ -433,7 +433,7 @@
 			<select type="Feat Feature" name="Damage Type (Elemental Adept)" supports="Elemental Adept 24" />
 		</rules>
 	</element>
-	<element name="Elemental Adept" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_ELEMENTAL_ADEPT_5">
+	<element name="Elemental Adept" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_ELEMENTAL_ADEPT_5">
 		<compendium display="false" />
 		<requirements>ID_WOTC_PHB24_FEAT_ELEMENTAL_ADEPT_4</requirements>
 		<prerequisite>Level 4+, Spellcasting or Pact Magic Feature</prerequisite>
@@ -451,7 +451,7 @@
 		</rules>
 	</element>
 
-	<element name="Fey-Touched" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEYTOUCHED">
+	<element name="Fey-Touched" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEYTOUCHED">
 		<supports>General</supports>
 		<requirements>([character:4],!(ID_WOTC_UA20200713_FEAT_FEY_TOUCHED||ID_WOTC_TCOE_FEAT_FEY_TOUCHED))||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 4+</prerequisite>
@@ -471,47 +471,47 @@
 			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MISTY_STEP" />
 		</rules>
 	</element>
-	<element name="Intelligence" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_FEYTOUCHED_INTELLIGENCE">
+	<element name="Intelligence" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_FEYTOUCHED_INTELLIGENCE">
 		<supports>Fey-Touched 24</supports>
 		<compendium display="false" />
 		<description>
 			<p>Increase your Intelligence by 1, to a maximum of 20.</p>
 		</description>
 		<sheet alt="Fey-Touched">
-			<description>You can cast each of this feat’s spells without a spell slot once per Long Rest. You can also cast these spells using spell slots you have of the appropriate level. Your spellcasting ability for these spells is Intelligence.</description>
+			<description>You can cast each of this featâ€™s spells without a spell slot once per Long Rest. You can also cast these spells using spell slots you have of the appropriate level. Your spellcasting ability for these spells is Intelligence.</description>
 		</sheet>
 		<rules>
 			<stat name="intelligence" value="1" alt="Fey-Touched" />
 		</rules>
 	</element>
-	<element name="Wisdom" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_FEYTOUCHED_WISDOM">
+	<element name="Wisdom" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_FEYTOUCHED_WISDOM">
 		<supports>Fey-Touched 24</supports>
 		<compendium display="false" />
 		<description>
 			<p>Increase your Wisdom by 1, to a maximum of 20.</p>
 		</description>
 		<sheet alt="Fey-Touched">
-			<description>You can cast each of this feat’s spells without a spell slot once per Long Rest. You can also cast these spells using spell slots you have of the appropriate level. Your spellcasting ability for these spells is Wisdom.</description>
+			<description>You can cast each of this featâ€™s spells without a spell slot once per Long Rest. You can also cast these spells using spell slots you have of the appropriate level. Your spellcasting ability for these spells is Wisdom.</description>
 		</sheet>
 		<rules>
 			<stat name="wisdom" value="1" alt="Fey-Touched" />
 		</rules>
 	</element>
-	<element name="Charisma" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_FEYTOUCHED_CHARISMA">
+	<element name="Charisma" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_FEYTOUCHED_CHARISMA">
 		<supports>Fey-Touched 24</supports>
 		<compendium display="false" />
 		<description>
 			<p>Increase your Charisma by 1, to a maximum of 20.</p>
 		</description>
 		<sheet alt="Fey-Touched">
-			<description>You can cast each of this feat’s spells without a spell slot once per Long Rest. You can also cast these spells using spell slots you have of the appropriate level. Your spellcasting ability for these spells is Charisma.</description>
+			<description>You can cast each of this featâ€™s spells without a spell slot once per Long Rest. You can also cast these spells using spell slots you have of the appropriate level. Your spellcasting ability for these spells is Charisma.</description>
 		</sheet>
 		<rules>
 			<stat name="charisma" value="1" alt="Fey-Touched" />
 		</rules>
 	</element>
 
-	<element name="Grappler" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_GRAPPLER">
+	<element name="Grappler" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_GRAPPLER">
 		<supports>General</supports>
 		<requirements>([character:4],([str:13]||[dex:13]),!ID_PHB_FEAT_GRAPPLER)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 4+, Strength or Dexterity 13+</prerequisite>
@@ -521,20 +521,20 @@
 			<p class="indent"><b><i>Ability Score Increase.</i></b> Increase your Strength or Dexterity score by 1, to a maximum of 20.</p>
 			<p class="indent"><b><i>Punch and Grab.</i></b> When you hit a creature with an Unarmed Strike as part of the Attack action on your turn, you can use both the Damage and the Grapple option. You can use this benefit only once per turn.</p>
 			<p class="indent"><b><i>Attack Advantage.</i></b> You have Advantage on attack rolls against a creature Grappled by you.</p>
-			<p class="indent"><b><i>Fast Wrestler.</i></b> You don’t have to spend extra movement to move a creature Grappled by you if the creature is your size or smaller.</p>
+			<p class="indent"><b><i>Fast Wrestler.</i></b> You donâ€™t have to spend extra movement to move a creature Grappled by you if the creature is your size or smaller.</p>
 		</description>
 		<sheet>
 			<description>You gain following benefits: &#13;
-			• Once per turn, when you hit a creature with an Unarmed Strike as part of the Attack action on your turn, you can use both the Damage and the Grapple option. &#13;
-			• You have Advantage on attack rolls against a creature Grappled by you. &#13;
-			• You don’t have to spend extra movement to move a creature Grappled by you if the creature is your size or smaller.</description>
+			â€¢ Once per turn, when you hit a creature with an Unarmed Strike as part of the Attack action on your turn, you can use both the Damage and the Grapple option. &#13;
+			â€¢ You have Advantage on attack rolls against a creature Grappled by you. &#13;
+			â€¢ You donâ€™t have to spend extra movement to move a creature Grappled by you if the creature is your size or smaller.</description>
 		</sheet>
 		<rules>
 			<select type="Ability Score Improvement" name="Ability Score Increase (Grappler)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_STRENGTH|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_DEXTERITY" />
 		</rules>
 	</element>
 
-	<element name="Great Weapon Master" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_GREAT_WEAPON_MASTER">
+	<element name="Great Weapon Master" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_GREAT_WEAPON_MASTER">
 		<supports>General</supports>
 		<requirements>([character:4],[str:13],!ID_PHB_FEAT_GREATWEAPONMASTER)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 4+, Strength 13+</prerequisite>
@@ -554,7 +554,7 @@
 		</rules>
 	</element>
 
-	<element name="Heavily Armored" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_HEAVILY_ARMORED">
+	<element name="Heavily Armored" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_HEAVILY_ARMORED">
 		<supports>General</supports>
 		<requirements>([character:4],ID_PROFICIENCY_ARMOR_PROFICIENCY_MEDIUM_ARMOR,!ID_PHB_FEAT_HEAVILYARMORED)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 4+, Medium Armor Training</prerequisite>
@@ -571,7 +571,7 @@
 		</rules>
 	</element>
 
-	<element name="Heavy Armor Master" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_HEAVY_ARMOR_MASTER">
+	<element name="Heavy Armor Master" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_HEAVY_ARMOR_MASTER">
 		<supports>General</supports>
 		<requirements>([character:4],ID_PROFICIENCY_ARMOR_PROFICIENCY_HEAVY_ARMOR,!ID_PHB_FEAT_HEAVYARMORMASTER)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 4+, Heavy Armor Training</prerequisite>
@@ -589,7 +589,7 @@
 		</rules>
 	</element>
 
-	<element name="Inspiring Leader" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_INSPIRING_LEADER">
+	<element name="Inspiring Leader" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_INSPIRING_LEADER">
 		<supports>General</supports>
 		<requirements>([character:4],([wis:13]||[cha:13]),!ID_PHB_FEAT_INSPIRINGLEADER)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 4+, Wisdom or Charisma 13+</prerequisite>
@@ -605,7 +605,7 @@
 			<stat name="inspiring leader:thp" value="level" bonus="base" />
 		</rules>
 	</element>
-	<element name="Wisdom" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_INSPIRING_LEADER_WISDOM">
+	<element name="Wisdom" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_INSPIRING_LEADER_WISDOM">
 		<supports>PHB24 Inspiring Leader</supports>
 		<compendium display="false" />
 		<description>
@@ -619,7 +619,7 @@
 			<stat name="inspiring leader:thp" value="wisdom:modifier" bonus="ability" />
 		</rules>
 	</element>
-	<element name="Charisma" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_INSPIRING_LEADER_CHARISMA">
+	<element name="Charisma" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_INSPIRING_LEADER_CHARISMA">
 		<supports>PHB24 Inspiring Leader</supports>
 		<compendium display="false" />
 		<description>
@@ -634,7 +634,7 @@
 		</rules>
 	</element>
 
-	<element name="Keen Mind" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_KEEN_MIND">
+	<element name="Keen Mind" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_KEEN_MIND">
 		<supports>General</supports>
 		<requirements>([character:4],[int:13],!ID_PHB_FEAT_KEENMIND)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 4+, Intelligence 13+</prerequisite>
@@ -653,7 +653,7 @@
 			<select type="Feat Feature" name="Skill Proficiency or Expertise (Keen Mind)" supports="PHB24 Keen Mind" />
 		</rules>
 	</element>
-	<element name="Arcana" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_KEEN_MIND_ARCANA">
+	<element name="Arcana" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_KEEN_MIND_ARCANA">
 		<supports>PHB24 Keen Mind</supports>
 		<compendium display="false" />
 		<description />
@@ -662,7 +662,7 @@
 			<grant type="Grants" id="ID_INTERNAL_GRANTS_PROFICIENCY_SKILL_OR_DOUBLE_ARCANA" />
 		</rules>
 	</element>
-	<element name="History" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_KEEN_MIND_HISTORY">
+	<element name="History" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_KEEN_MIND_HISTORY">
 		<supports>PHB24 Keen Mind</supports>
 		<compendium display="false" />
 		<description />
@@ -671,7 +671,7 @@
 			<grant type="Grants" id="ID_INTERNAL_GRANTS_PROFICIENCY_SKILL_OR_DOUBLE_HISTORY" />
 		</rules>
 	</element>
-	<element name="Investigation" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_KEEN_MIND_INVESTIGATION">
+	<element name="Investigation" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_KEEN_MIND_INVESTIGATION">
 		<supports>PHB24 Keen Mind</supports>
 		<compendium display="false" />
 		<description />
@@ -680,7 +680,7 @@
 			<grant type="Grants" id="ID_INTERNAL_GRANTS_PROFICIENCY_SKILL_OR_DOUBLE_INVESTIGATION" />
 		</rules>
 	</element>
-	<element name="Nature" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_KEEN_MIND_NATURE">
+	<element name="Nature" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_KEEN_MIND_NATURE">
 		<supports>PHB24 Keen Mind</supports>
 		<compendium display="false" />
 		<description />
@@ -689,7 +689,7 @@
 			<grant type="Grants" id="ID_INTERNAL_GRANTS_PROFICIENCY_SKILL_OR_DOUBLE_NATURE" />
 		</rules>
 	</element>
-	<element name="Religion" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_KEEN_MIND_RELIGION">
+	<element name="Religion" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_KEEN_MIND_RELIGION">
 		<supports>PHB24 Keen Mind</supports>
 		<compendium display="false" />
 		<description />
@@ -699,7 +699,7 @@
 		</rules>
 	</element>
 
-	<element name="Lightly Armored" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_LIGHTLY_ARMORED">
+	<element name="Lightly Armored" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_LIGHTLY_ARMORED">
 		<supports>General</supports>
 		<requirements>([character:4],!ID_PHB_FEAT_LIGHTLYARMORED)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 4+</prerequisite>
@@ -717,7 +717,7 @@
 		</rules>
 	</element>
 
-	<element name="Mage Slayer" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_MAGE_SLAYER">
+	<element name="Mage Slayer" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_MAGE_SLAYER">
 		<supports>General</supports>
 		<requirements>([character:4],!ID_PHB_FEAT_MAGESLAYER)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 4+</prerequisite>
@@ -737,7 +737,7 @@
 		</rules>
 	</element>
 
-	<element name="Martial Weapon Training" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_MARTIAL_WEAPON_TRAINING">
+	<element name="Martial Weapon Training" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_MARTIAL_WEAPON_TRAINING">
 		<supports>General</supports>
 		<requirements>[character:4]||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 4+</prerequisite>
@@ -754,7 +754,7 @@
 		</rules>
 	</element>
 
-	<element name="Medium Armor Master" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_MEDIUM_ARMOR_MASTER">
+	<element name="Medium Armor Master" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_MEDIUM_ARMOR_MASTER">
 		<supports>General</supports>
 		<requirements>([character:4],ID_PROFICIENCY_ARMOR_PROFICIENCY_MEDIUM_ARMOR,!ID_PHB_FEAT_MEDIUMARMORMASTER)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 4+, Medium Armor Training</prerequisite>
@@ -771,7 +771,7 @@
 		</rules>
 	</element>
 
-	<element name="Moderately Armored" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_MODERATELY_ARMORED">
+	<element name="Moderately Armored" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_MODERATELY_ARMORED">
 		<supports>General</supports>
 		<requirements>([character:4],ID_PROFICIENCY_ARMOR_PROFICIENCY_LIGHT_ARMOR,!ID_PHB_FEAT_MODERATELYARMORED)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 4+, Light Armor Training</prerequisite>
@@ -788,7 +788,7 @@
 		</rules>
 	</element>
 
-	<element name="Mounted Combatant" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_MOUNTED_COMBATANT">
+	<element name="Mounted Combatant" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_MOUNTED_COMBATANT">
 		<supports>General</supports>
 		<requirements>([character:4],!ID_PHB_FEAT_MOUNTEDCOMBATANT)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 4+</prerequisite>
@@ -810,7 +810,7 @@
 		</rules>
 	</element>
 
-	<element name="Observant" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_OBSERVANT">
+	<element name="Observant" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_OBSERVANT">
 		<supports>General</supports>
 		<requirements>([character:4],([int:13]||[wis:13]),!ID_PHB_FEAT_OBSERVANT)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 4+, Intelligence or Wisdom 13+</prerequisite>
@@ -829,7 +829,7 @@
 			<select type="Feat Feature" name="Skill Proficiency or Expertise (Observant)" supports="PHB24 Observant" />
 		</rules>
 	</element>
-	<element name="Insight" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_OBSERVANT_INSIGHT">
+	<element name="Insight" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_OBSERVANT_INSIGHT">
 		<supports>PHB24 Observant</supports>
 		<compendium display="false" />
 		<description />
@@ -838,7 +838,7 @@
 			<grant type="Grants" id="ID_INTERNAL_GRANTS_PROFICIENCY_SKILL_OR_DOUBLE_INSIGHT" />
 		</rules>
 	</element>
-	<element name="Investigation" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_OBSERVANT_INVESTIGATION">
+	<element name="Investigation" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_OBSERVANT_INVESTIGATION">
 		<supports>PHB24 Observant</supports>
 		<compendium display="false" />
 		<description />
@@ -847,7 +847,7 @@
 			<grant type="Grants" id="ID_INTERNAL_GRANTS_PROFICIENCY_SKILL_OR_DOUBLE_INVESTIGATION" />
 		</rules>
 	</element>
-	<element name="Perception" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_OBSERVANT_PERCEPTION">
+	<element name="Perception" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_OBSERVANT_PERCEPTION">
 		<supports>PHB24 Observant</supports>
 		<compendium display="false" />
 		<description />
@@ -857,7 +857,7 @@
 		</rules>
 	</element>
 
-	<element name="Piercer" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_PIERCER">
+	<element name="Piercer" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_PIERCER">
 		<supports>General</supports>
 		<requirements>([character:4],!(ID_WOTC_UA20200713_FEAT_PIERCER||ID_WOTC_TCOE_FEAT_PIERCER))||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 4+</prerequisite>
@@ -877,7 +877,7 @@
 		</rules>
 	</element>
 
-	<element name="Poisoner" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_POISONER">
+	<element name="Poisoner" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_POISONER">
 		<supports>General</supports>
 		<requirements>([character:4],!(ID_WOTC_UA20200713_FEAT_POISONER||ID_WOTC_TCOE_FEAT_POISONER))||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 4+</prerequisite>
@@ -896,7 +896,7 @@
 			<stat name="poisoner:dc" value="proficiency" bonus="proficiency" />
 		</rules>
 	</element>
-	<element name="Dexterity" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_POISONER_DEXTERITY">
+	<element name="Dexterity" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_POISONER_DEXTERITY">
 		<supports>Poisoner</supports>
 		<compendium display="false" />
 		<description>
@@ -911,7 +911,7 @@
 			<stat name="poisoner:dc" value="dexterity:modifier" bonus="ability" />
 		</rules>
 	</element>
-	<element name="Intelligence" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_POISONER_INTELLIGENCE">
+	<element name="Intelligence" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_POISONER_INTELLIGENCE">
 		<supports>Poisoner</supports>
 		<compendium display="false" />
 		<description>
@@ -927,7 +927,7 @@
 		</rules>
 	</element>
 
-	<element name="Polearm Master" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_POLEARM_MASTER">
+	<element name="Polearm Master" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_POLEARM_MASTER">
 		<supports>General</supports>
 		<requirements>([character:4],([str:13]||[dex:13]),!ID_PHB_FEAT_POLEARMMASTER)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 4+, Strength or Dexterity 13+</prerequisite>
@@ -947,7 +947,7 @@
 		</rules>
 	</element>
 
-	<element name="Resilient" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_RESILIENT">
+	<element name="Resilient" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_RESILIENT">
 		<supports>General</supports>
 		<requirements>([character:4],!ID_PHB_FEAT_RESILIENT)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 4+</prerequisite>
@@ -963,7 +963,7 @@
 		</rules>
 	</element>
 	<!-- Note: due to how this feat is implemented, any element that requires Saving Throw Proficiency through their relevant IDs won't count proficiency that comes from Resilient Feat. For requirements of such elements you should use "[ability:save:proficiency:1]" stat instead of IDs. -->
-	<element name="Strength" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_RESILIENT_STRENGTH">
+	<element name="Strength" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_RESILIENT_STRENGTH">
 		<supports>PHB24 Resilient</supports>
 		<requirements>!ID_PROFICIENCY_SAVINGTHROW_STRENGTH</requirements>
 		<compendium display="false" />
@@ -976,7 +976,7 @@
 			<stat name="strength:save:proficiency" value="proficiency" bonus="proficiency" alt="Proficiency" />
 		</rules>
 	</element>
-	<element name="Dexterity" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_RESILIENT_DEXTERITY">
+	<element name="Dexterity" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_RESILIENT_DEXTERITY">
 		<supports>PHB24 Resilient</supports>
 		<requirements>!ID_PROFICIENCY_SAVINGTHROW_DEXTERITY</requirements>
 		<compendium display="false" />
@@ -989,7 +989,7 @@
 			<stat name="dexterity:save:proficiency" value="proficiency" bonus="proficiency" alt="Proficiency" />
 		</rules>
 	</element>
-	<element name="Constitution" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_RESILIENT_CONSTITUTION">
+	<element name="Constitution" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_RESILIENT_CONSTITUTION">
 		<supports>PHB24 Resilient</supports>
 		<requirements>!ID_PROFICIENCY_SAVINGTHROW_CONSTITUTION</requirements>
 		<compendium display="false" />
@@ -1002,7 +1002,7 @@
 			<stat name="constitution:save:proficiency" value="proficiency" bonus="proficiency" alt="Proficiency" />
 		</rules>
 	</element>
-	<element name="Intelligence" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_RESILIENT_INTELLIGENCE">
+	<element name="Intelligence" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_RESILIENT_INTELLIGENCE">
 		<supports>PHB24 Resilient</supports>
 		<requirements>!ID_PROFICIENCY_SAVINGTHROW_INTELLIGENCE</requirements>
 		<compendium display="false" />
@@ -1015,7 +1015,7 @@
 			<stat name="intelligence:save:proficiency" value="proficiency" bonus="proficiency" alt="Proficiency" />
 		</rules>
 	</element>
-	<element name="Wisdom" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_RESILIENT_WISDOM">
+	<element name="Wisdom" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_RESILIENT_WISDOM">
 		<supports>PHB24 Resilient</supports>
 		<requirements>!ID_PROFICIENCY_SAVINGTHROW_WISDOM</requirements>
 		<compendium display="false" />
@@ -1028,7 +1028,7 @@
 			<stat name="wisdom:save:proficiency" value="proficiency" bonus="proficiency" alt="Proficiency" />
 		</rules>
 	</element>
-	<element name="Charisma" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_RESILIENT_CHARISMA">
+	<element name="Charisma" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_RESILIENT_CHARISMA">
 		<supports>PHB24 Resilient</supports>
 		<requirements>!ID_PROFICIENCY_SAVINGTHROW_CHARISMA</requirements>
 		<compendium display="false" />
@@ -1042,7 +1042,7 @@
 		</rules>
 	</element>
 
-	<element name="Ritual Caster" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_RITUAL_CASTER">
+	<element name="Ritual Caster" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_RITUAL_CASTER">
 		<supports>General</supports>
 		<requirements>([character:4],([int:13]||[wis:13]||[cha:13]),!ID_PHB_FEAT_RITUALCASTER)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 4+, Intelligence, Wisdom, or Charisma 13+</prerequisite>
@@ -1067,7 +1067,7 @@
 			<select type="Spell" name="8th Ritual Spell (Ritual Caster)" supports="Ritual,1" requirements="[proficiency:8]" />
 		</rules>
 	</element>
-	<element name="Intelligence" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_RITUAL_CASTER_INTELLIGENCE">
+	<element name="Intelligence" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_RITUAL_CASTER_INTELLIGENCE">
 		<supports>PHB24 Ritual Caster</supports>
 		<compendium display="false" />
 		<description>
@@ -1081,7 +1081,7 @@
 			<stat name="intelligence" value="1" alt="Ritual Caster" />
 		</rules>
 	</element>
-	<element name="Wisdom" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_RITUAL_CASTER_WISDOM">
+	<element name="Wisdom" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_RITUAL_CASTER_WISDOM">
 		<supports>PHB24 Ritual Caster</supports>
 		<compendium display="false" />
 		<description>
@@ -1095,7 +1095,7 @@
 			<stat name="wisdom" value="1" alt="Ritual Caster" />
 		</rules>
 	</element>
-	<element name="Charisma" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_RITUAL_CASTER_CHARISMA">
+	<element name="Charisma" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_RITUAL_CASTER_CHARISMA">
 		<supports>PHB24 Ritual Caster</supports>
 		<compendium display="false" />
 		<description>
@@ -1110,7 +1110,7 @@
 		</rules>
 	</element>
 
-	<element name="Sentinel" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_SENTINEL">
+	<element name="Sentinel" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_SENTINEL">
 		<supports>General</supports>
 		<requirements>([character:4],([str:13]||[dex:13]),!ID_PHB_FEAT_SENTINEL)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 4+, Strength or Dexterity 13+</prerequisite>
@@ -1130,7 +1130,7 @@
 		</rules>
 	</element>
 
-	<element name="Shadow-Touched" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_SHADOWTOUCHED">
+	<element name="Shadow-Touched" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_SHADOWTOUCHED">
 		<supports>General</supports>
 		<requirements>([character:4],!(ID_WOTC_UA20200713_FEAT_SHADOW_TOUCHED||ID_WOTC_TCOE_FEAT_SHADOW_TOUCHED))||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 4+</prerequisite>
@@ -1150,47 +1150,47 @@
 			<select type="Spell" name="Spell (Shadow-Touched)" supports="1,(Illusion||Necromancy)" />
 		</rules>
 	</element>
-	<element name="Intelligence" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_SHADOWTOUCHED_INTELLIGENCE">
+	<element name="Intelligence" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_SHADOWTOUCHED_INTELLIGENCE">
 		<supports>PHB24 Shadow-Touched</supports>
 		<compendium display="false" />
 		<description>
 			<p>Increase your Intelligence by 1, to a maximum of 20.</p>
 		</description>
 		<sheet alt="Shadow-Touched">
-			<description>You can cast each of this feat’s spells without a spell slot once per Long Rest. You can also cast these spells using spell slots you have of the appropriate level. Your spellcasting ability for these spells is Intelligence.</description>
+			<description>You can cast each of this featâ€™s spells without a spell slot once per Long Rest. You can also cast these spells using spell slots you have of the appropriate level. Your spellcasting ability for these spells is Intelligence.</description>
 		</sheet>
 		<rules>
 			<stat name="intelligence" value="1" alt="Shadow-Touched" />
 		</rules>
 	</element>
-	<element name="Wisdom" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_SHADOWTOUCHED_WISDOM">
+	<element name="Wisdom" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_SHADOWTOUCHED_WISDOM">
 		<supports>PHB24 Shadow-Touched</supports>
 		<compendium display="false" />
 		<description>
 			<p>Increase your Wisdom by 1, to a maximum of 20.</p>
 		</description>
 		<sheet alt="Shadow-Touched">
-			<description>You can cast each of this feat’s spells without a spell slot once per Long Rest. You can also cast these spells using spell slots you have of the appropriate level. Your spellcasting ability for these spells is Wisdom.</description>
+			<description>You can cast each of this featâ€™s spells without a spell slot once per Long Rest. You can also cast these spells using spell slots you have of the appropriate level. Your spellcasting ability for these spells is Wisdom.</description>
 		</sheet>
 		<rules>
 			<stat name="wisdom" value="1" alt="Shadow-Touched" />
 		</rules>
 	</element>
-	<element name="Charisma" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_SHADOWTOUCHED_CHARISMA">
+	<element name="Charisma" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_SHADOWTOUCHED_CHARISMA">
 		<supports>PHB24 Shadow-Touched</supports>
 		<compendium display="false" />
 		<description>
 			<p>Increase your Charisma by 1, to a maximum of 20.</p>
 		</description>
 		<sheet alt="Shadow-Touched">
-			<description>You can cast each of this feat’s spells without a spell slot once per Long Rest. You can also cast these spells using spell slots you have of the appropriate level. Your spellcasting ability for these spells is Charisma.</description>
+			<description>You can cast each of this featâ€™s spells without a spell slot once per Long Rest. You can also cast these spells using spell slots you have of the appropriate level. Your spellcasting ability for these spells is Charisma.</description>
 		</sheet>
 		<rules>
 			<stat name="charisma" value="1" alt="Shadow-Touched" />
 		</rules>
 	</element>
 
-	<element name="Sharpshooter" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_SHARPSHOOTER">
+	<element name="Sharpshooter" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_SHARPSHOOTER">
 		<supports>General</supports>
 		<requirements>([character:4],[dex:13],!ID_PHB_FEAT_SHARPSHOOTER)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 4+, Dexterity 13+</prerequisite>
@@ -1210,7 +1210,7 @@
 		</rules>
 	</element>
 
-	<element name="Shield Master" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_SHIELD_MASTER">
+	<element name="Shield Master" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_SHIELD_MASTER">
 		<supports>General</supports>
 		<requirements>([character:4],ID_PROFICIENCY_ARMOR_PROFICIENCY_SHIELDS,!ID_PHB_FEAT_SHIELDMASTER)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 4+, Shield Training</prerequisite>
@@ -1233,7 +1233,7 @@
 		</rules>
 	</element>
 
-	<element name="Skill Expert" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_SKILL_EXPERT">
+	<element name="Skill Expert" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_SKILL_EXPERT">
 		<supports>General</supports>
 		<requirements>([character:4],!(ID_WOTC_UA20200713_FEAT_PRACTICED_EXPERT||ID_WOTC_TCOE_FEAT_SKILL_EXPERT))||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 4+</prerequisite>
@@ -1252,7 +1252,7 @@
 		</rules>
 	</element>
 
-	<element name="Skulker" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_SKULKER">
+	<element name="Skulker" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_SKULKER">
 		<supports>General</supports>
 		<requirements>([character:4],[dex:13],!ID_PHB_FEAT_SKULKER)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 4+, Dexterity 13+</prerequisite>
@@ -1274,7 +1274,7 @@
 		</rules>
 	</element>
 
-	<element name="Slasher" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_SLASHER">
+	<element name="Slasher" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_SLASHER">
 		<supports>General</supports>
 		<requirements>([character:4],!(ID_WOTC_UA20200713_FEAT_SLASHER||ID_WOTC_TCOE_FEAT_SLASHER))||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 4+</prerequisite>
@@ -1294,7 +1294,7 @@
 		</rules>
 	</element>
 
-	<element name="Speedy" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_SPEEDY">
+	<element name="Speedy" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_SPEEDY">
 		<supports>General</supports>
 		<requirements>([character:4],([dex:13]||[con:13]))||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 4+, Dexterity or Constitution 13+</prerequisite>
@@ -1315,7 +1315,7 @@
 		</rules>
 	</element>
 
-	<element name="Spell Sniper" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_SPELLSNIPER">
+	<element name="Spell Sniper" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_SPELLSNIPER">
 		<supports>General</supports>
 		<requirements>([character:4],(ID_INTERNAL_GRANTS_SPELLCASTING_FEATURE||ID_INTERNAL_GRANTS_PACT_MAGIC_FEATURE),!ID_PHB_FEAT_SPELLSNIPER)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 4+, Spellcasting or Pact Magic Feature</prerequisite>
@@ -1337,7 +1337,7 @@
 		</rules>
 	</element>
 
-	<element name="Telekinetic" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_TELEKINETIC">
+	<element name="Telekinetic" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_TELEKINETIC">
 		<supports>General</supports>
 		<requirements>([character:4],!(ID_WOTC_UA20191125_FEAT_TELEKINETIC||ID_WOTC_UA20200414_FEAT_TELEKINETIC||ID_WOTC_TCOE_FEAT_TELEKINETIC))||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 4+</prerequisite>
@@ -1359,7 +1359,7 @@
 			<stat name="telekinetic:dc" value="proficiency" bonus="proficiency" />
 		</rules>
 	</element>
-	<element name="Intelligence" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_TELEKINETIC_INTELLIGENCE">
+	<element name="Intelligence" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_TELEKINETIC_INTELLIGENCE">
 		<supports>PHB24 Telekinetic</supports>
 		<compendium display="false" />
 		<description>
@@ -1374,7 +1374,7 @@
 			<stat name="telekinetic:dc" value="intelligence:modifier" bonus="ability" />
 		</rules>
 	</element>
-	<element name="Wisdom" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_TELEKINETIC_WISDOM">
+	<element name="Wisdom" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_TELEKINETIC_WISDOM">
 		<supports>PHB24 Telekinetic</supports>
 		<compendium display="false" />
 		<description>
@@ -1389,7 +1389,7 @@
 			<stat name="telekinetic:dc" value="wisdom:modifier" bonus="ability" />
 		</rules>
 	</element>
-	<element name="Charisma" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_TELEKINETIC_CHARISMA">
+	<element name="Charisma" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_TELEKINETIC_CHARISMA">
 		<supports>PHB24 Telekinetic</supports>
 		<compendium display="false" />
 		<description>
@@ -1405,7 +1405,7 @@
 		</rules>
 	</element>
 
-	<element name="Telepathic" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_TELEPATHIC">
+	<element name="Telepathic" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_TELEPATHIC">
 		<supports>General</supports>
 		<requirements>([character:4],!(ID_WOTC_UA20191125_FEAT_TELEPATHIC||ID_WOTC_UA20200414_FEAT_TELEPATHIC||ID_WOTC_TCOE_FEAT_TELEPATHIC))||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 4+</prerequisite>
@@ -1425,7 +1425,7 @@
 			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DETECT_THOUGHTS" />
 		</rules>
 	</element>
-	<element name="Intelligence" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_TELEPATHIC_INTELLIGENCE">
+	<element name="Intelligence" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_TELEPATHIC_INTELLIGENCE">
 		<supports>PHB24 Telepathic</supports>
 		<compendium display="false" />
 		<description>
@@ -1439,7 +1439,7 @@
 			<stat name="intelligence" value="1" alt="Telepathic" />
 		</rules>
 	</element>
-	<element name="Wisdom" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_TELEPATHIC_WISDOM">
+	<element name="Wisdom" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_TELEPATHIC_WISDOM">
 		<supports>PHB24 Telepathic</supports>
 		<compendium display="false" />
 		<description>
@@ -1453,7 +1453,7 @@
 			<stat name="wisdom" value="1" alt="Telepathic" />
 		</rules>
 	</element>
-	<element name="Charisma" type="Feat Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_TELEPATHIC_CHARISMA">
+	<element name="Charisma" type="Feat Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_FEATURE_TELEPATHIC_CHARISMA">
 		<supports>PHB24 Telepathic</supports>
 		<compendium display="false" />
 		<description>
@@ -1468,7 +1468,7 @@
 		</rules>
 	</element>
 
-	<element name="War Caster" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_WAR_CASTER">
+	<element name="War Caster" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_WAR_CASTER">
 		<supports>General</supports>
 		<requirements>([character:4],(ID_INTERNAL_GRANTS_SPELLCASTING_FEATURE||ID_INTERNAL_GRANTS_PACT_MAGIC_FEATURE),!ID_PHB_FEAT_WARCASTER)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 4+, Spellcasting or Pact Magic Feature</prerequisite>
@@ -1490,7 +1490,7 @@
 		</rules>
 	</element>
 
-	<element name="Weapon Master" type="Feat" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_WEAPON_MASTER">
+	<element name="Weapon Master" type="Feat" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_FEAT_WEAPON_MASTER">
 		<supports>General</supports>
 		<requirements>([character:4],!ID_PHB_FEAT_WEAPONMASTER)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>Level 4+</prerequisite>
@@ -1508,7 +1508,7 @@
 		</rules>
 	</element>
 	<!-- sub-feature for the Feat, which allows selected element to appear with the sheet description of the Feat -->
-	<element name="Weapon Master" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_WEAPON_MASTER">
+	<element name="Weapon Master" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_WEAPON_MASTER">
 		<compendium display="false" />
 		<sheet>
 			<description>You can use the mastery property of one kind of Simple or Martial weapon you are proficient with. Whenever you finish a Long Rest, you can change the kind of weapon to another eligible kind.</description>
@@ -1519,11 +1519,11 @@
 	</element>
 
 	<!-- Feat Unlocker -->
-	<element name="Feat Unlocker" type="Item" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_FEAT_UNLOCKER">
+	<element name="Feat Unlocker" type="Item" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_FEAT_UNLOCKER">
 		<compendium display="false" />
 		<description>
-			<p>Once equipped, this item allows you to ignore prerequisites for all of the <i>Player’s Handbook (2024)</i> Feats, including level requirements.</p>
-			<p><u><b>Note.</b></u> This item in combination with the Feat Unlocker for the original <i>Player’s Handbook</i>, can be used to allow selection of duplicate Feats.</p>
+			<p>Once equipped, this item allows you to ignore prerequisites for all of the <i>Playerâ€™s Handbook (2024)</i> Feats, including level requirements.</p>
+			<p><u><b>Note.</b></u> This item in combination with the Feat Unlocker for the original <i>Playerâ€™s Handbook</i>, can be used to allow selection of duplicate Feats.</p>
 		</description>
 		<setters>
 			<set name="category">Additional Feature</set>
@@ -1535,5 +1535,6 @@
 		</rules>
 	</element>
 
-	<element name="Feat Unlocker" type="Grants" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER" />
+	<element name="Feat Unlocker" type="Grants" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER" />
 </elements>
+

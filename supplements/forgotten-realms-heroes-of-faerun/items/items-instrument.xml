@@ -1,15 +1,15 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Instruments</name>
-		<description>Instruments from Forgotten Realms: Heroes of Faerûn.</description>
+		<description>Instruments from Forgotten Realms: Heroes of FaerÃ»n.</description>
 		<author url="https://dndstore.wizards.com/us/en/product/1246485/heroes-of-faerun">Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="items-instruments.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/forgotten-realms-heroes-of-faerun/items/items-instruments.xml" />
+			<file name="items-instruments.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/forgotten-realms-heroes-of-faerun/items/items-instruments.xml" />
 		</update>
 	</info>
 
-	<element name="Bandore" type="Item" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_INSTRUMENT_BANDORE">
+	<element name="Bandore" type="Item" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_INSTRUMENT_BANDORE">
 		<supports>ID_INTERNAL_TOOL_MUSICAL_INSTRUMENT</supports>
 		<description>
 			<p class="flavor">The bandore is a complex bass instrument with additional sets of strings, perfect for accompanying tenor and alto instruments in an ensemble.</p>
@@ -28,7 +28,7 @@
 			<set name="proficiency">ID_WOTC_PHB24_PROFICIENCY_TOOL_PROFICIENCY_BANDORE</set>
 		</setters>
 	</element>
-	<element name="Cittern" type="Item" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_INSTRUMENT_CITTERN">
+	<element name="Cittern" type="Item" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_INSTRUMENT_CITTERN">
 		<supports>ID_INTERNAL_TOOL_MUSICAL_INSTRUMENT</supports>
 		<description>
 			<p class="flavor">A cittern, distinguished by its pear-shaped bowl, produces a pleasing, richer sound.</p>
@@ -47,10 +47,10 @@
 			<set name="proficiency">ID_WOTC_PHB24_PROFICIENCY_TOOL_PROFICIENCY_CITTERN</set>
 		</setters>
 	</element>
-	<element name="Yarting" type="Item" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_INSTRUMENT_YARTING">
+	<element name="Yarting" type="Item" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_INSTRUMENT_YARTING">
 		<supports>ID_INTERNAL_TOOL_MUSICAL_INSTRUMENT</supports>
 		<description>
-			<p class="flavor">The yarting is the staple stringed instrument of minstrels across Faerûn.</p>
+			<p class="flavor">The yarting is the staple stringed instrument of minstrels across FaerÃ»n.</p>
 			<h5>YARTING</h5>
 			<table>
 				<tr><td><b>Ability:</b> Charisma</td><td><b>Weight:</b> 2 lb.</td></tr>
@@ -67,7 +67,7 @@
 		</setters>
 	</element>
 
-	<element name="Tool Proficiency (Bandore)" type="Proficiency" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_PROFICIENCY_TOOL_PROFICIENCY_BANDORE">
+	<element name="Tool Proficiency (Bandore)" type="Proficiency" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_PROFICIENCY_TOOL_PROFICIENCY_BANDORE">
 		<supports>Tool, ID_PROFICIENCY_MUSICAL_INSTRUMENT, Musical Instrument</supports>
 		<requirements />
 		<description>
@@ -75,7 +75,7 @@
 		</description>
 		<rules />
 	</element>
-	<element name="Tool Proficiency (Cittern)" type="Proficiency" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_PROFICIENCY_TOOL_PROFICIENCY_CITTERN">
+	<element name="Tool Proficiency (Cittern)" type="Proficiency" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_PROFICIENCY_TOOL_PROFICIENCY_CITTERN">
 		<supports>Tool, ID_PROFICIENCY_MUSICAL_INSTRUMENT, Musical Instrument</supports>
 		<requirements />
 		<description>
@@ -83,7 +83,7 @@
 		</description>
 		<rules />
 	</element>
-	<element name="Tool Proficiency (Yarting)" type="Proficiency" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_PROFICIENCY_TOOL_PROFICIENCY_YARTING">
+	<element name="Tool Proficiency (Yarting)" type="Proficiency" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_PROFICIENCY_TOOL_PROFICIENCY_YARTING">
 		<supports>Tool, ID_PROFICIENCY_MUSICAL_INSTRUMENT, Musical Instrument</supports>
 		<requirements />
 		<description>
@@ -93,3 +93,4 @@
 	</element>
 
 </elements>
+

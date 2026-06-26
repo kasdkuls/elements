@@ -1,8 +1,8 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<update version="0.0.1">
-			<file name="items.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/quests-from-the-infinite-staircase/items.xml" />
+			<file name="items.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/quests-from-the-infinite-staircase/items.xml" />
 		</update>
 	</info>
 
@@ -203,3 +203,4 @@
 	</element>
 
 </elements>
+

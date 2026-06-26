@@ -1,12 +1,12 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<update version="0.0.1">
-			<file name="sorcerer-wild.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/core/players-handbook/archetypes/sorcerer-wild.xml" />
+			<file name="sorcerer-wild.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/core/players-handbook/archetypes/sorcerer-wild.xml" />
 		</update>
 	</info>
 
-	<element name="Wild Magic" type="Archetype" source="Player’s Handbook" id="ID_WOTC_PHB_ARCHETYPE_WILD_MAGIC">
+	<element name="Wild Magic" type="Archetype" source="Playerâ€™s Handbook" id="ID_WOTC_PHB_ARCHETYPE_WILD_MAGIC">
 		<supports>Sorcerous Origin</supports>
 		<description>
 			<p>Your innate magic comes from the wild forces of chaos that underlie the order of creation. You might have endured exposure to some form of raw magic, perhaps through a planar portal leading to Limbo, the Elemental Planes, or the mysterious Far Realm. Perhaps you were blessed by a powerful fey creature or marked by a demon. Or your magic could be a fluke of your birth, with no apparent cause or reason. However it came to be, this chaotic magic churns within you, waiting for any outlet.</p>
@@ -84,17 +84,17 @@
 			<grant type="Archetype Feature" id="ID_WOTC_PHB_ARCHETYPE_FEATURE_SPELL_BOMBARDMENT" level="18" />
 		</rules>
 	</element>
-	<element name="Wild Magic Surge" type="Archetype Feature" source="Player’s Handbook" id="ID_WOTC_PHB_ARCHETYPE_FEATURE_WILD_MAGIC_SURGE">
+	<element name="Wild Magic Surge" type="Archetype Feature" source="Playerâ€™s Handbook" id="ID_WOTC_PHB_ARCHETYPE_FEATURE_WILD_MAGIC_SURGE">
 		<requirements>!ID_INTERNAL_FEATURE_REPLACEMENT_SORCERER_WILD_WILD_MAGIC_SURGE</requirements>
 		<supports>Wild Magic</supports>
 		<description>
-			<p>Starting when you choose this origin at 1st level, your spellcasting can unleash surges of untamed magic. Once per turn, the DM can have you roll a d20 immediately after you cast a sorcerer spell of 1st level or higher. If you roll a 1, roll on the Wild Magic Surge table to create a magical effect. If that effect is a spell, it is too wild to be affected by your Metamagic, and if it normally requires concentration, it doesn’t require concentration in this case; the spell lasts for its full duration.</p>
+			<p>Starting when you choose this origin at 1st level, your spellcasting can unleash surges of untamed magic. Once per turn, the DM can have you roll a d20 immediately after you cast a sorcerer spell of 1st level or higher. If you roll a 1, roll on the Wild Magic Surge table to create a magical effect. If that effect is a spell, it is too wild to be affected by your Metamagic, and if it normally requires concentration, it doesnâ€™t require concentration in this case; the spell lasts for its full duration.</p>
 		</description>
 		<sheet>
-			<description>Once per turn, the DM can have you roll a d20 immediately after you cast a sorcerer spell of 1st level or higher. If you roll a 1, roll on the Wild Magic Surge table to create a magical effect. If that effect is a spell, it is too wild to be affected by your Metamagic, and if it normally requires concentration, it doesn’t require concentration in this case; the spell lasts for its full duration.</description>
+			<description>Once per turn, the DM can have you roll a d20 immediately after you cast a sorcerer spell of 1st level or higher. If you roll a 1, roll on the Wild Magic Surge table to create a magical effect. If that effect is a spell, it is too wild to be affected by your Metamagic, and if it normally requires concentration, it doesnâ€™t require concentration in this case; the spell lasts for its full duration.</description>
 		</sheet>
 	</element>
-	<element name="Tides of Chaos" type="Archetype Feature" source="Player’s Handbook" id="ID_WOTC_PHB_ARCHETYPE_FEATURE_TIDES_OF_CHAOS">
+	<element name="Tides of Chaos" type="Archetype Feature" source="Playerâ€™s Handbook" id="ID_WOTC_PHB_ARCHETYPE_FEATURE_TIDES_OF_CHAOS">
 		<requirements>!ID_INTERNAL_FEATURE_REPLACEMENT_SORCERER_WILD_TIDES_OF_CHAOS</requirements>
 		<supports>Wild Magic</supports>
 		<description>
@@ -106,17 +106,17 @@
 			Any time before you regain the use of this feature, the DM can have you roll on the Wild Magic Surge table immediately after you cast a sorcerer spell of 1st level or higher. You then regain the use of this feature.</description>
 		</sheet>
 	</element>
-	<element name="Bend Luck" type="Archetype Feature" source="Player’s Handbook" id="ID_WOTC_PHB_ARCHETYPE_FEATURE_BEND_LUCK">
+	<element name="Bend Luck" type="Archetype Feature" source="Playerâ€™s Handbook" id="ID_WOTC_PHB_ARCHETYPE_FEATURE_BEND_LUCK">
 		<requirements>!ID_INTERNAL_FEATURE_REPLACEMENT_SORCERER_WILD_BEND_LUCK</requirements>
 		<supports>Wild Magic</supports>
 		<description>
-			<p>Starting at 6th level, you have the ability to twist fate using your wild magic. When another creature you can see makes an attack roll, an ability check, or a saving throw, you can use your reaction and spend 2 sorcery points to roll 1d4 and apply the number rolled as a bonus or penalty (your choice) to the creature’s roll. You can do so after the creature rolls but before any effects of the roll occur.</p>
+			<p>Starting at 6th level, you have the ability to twist fate using your wild magic. When another creature you can see makes an attack roll, an ability check, or a saving throw, you can use your reaction and spend 2 sorcery points to roll 1d4 and apply the number rolled as a bonus or penalty (your choice) to the creatureâ€™s roll. You can do so after the creature rolls but before any effects of the roll occur.</p>
 		</description>
 		<sheet action="Reaction">
-			<description>When another creature you can see makes an attack roll, an ability check, or a saving throw, you can spend 2 sorcery points to roll 1d4 and apply the number rolled as a bonus or penalty to the creature’s roll. You can do so after the creature rolls but before any effects of the roll occur.</description>
+			<description>When another creature you can see makes an attack roll, an ability check, or a saving throw, you can spend 2 sorcery points to roll 1d4 and apply the number rolled as a bonus or penalty to the creatureâ€™s roll. You can do so after the creature rolls but before any effects of the roll occur.</description>
 		</sheet>
 	</element>
-	<element name="Controlled Chaos" type="Archetype Feature" source="Player’s Handbook" id="ID_WOTC_PHB_ARCHETYPE_FEATURE_CONTROLLED_CHAOS">
+	<element name="Controlled Chaos" type="Archetype Feature" source="Playerâ€™s Handbook" id="ID_WOTC_PHB_ARCHETYPE_FEATURE_CONTROLLED_CHAOS">
 		<requirements>!ID_INTERNAL_FEATURE_REPLACEMENT_SORCERER_WILD_CONTROLLED_CHAOS</requirements>
 		<supports>Wild Magic</supports>
 		<description>
@@ -126,7 +126,7 @@
 			<description>Whenever you roll on the Wild Magic Surge table, you can roll twice and use either number.</description>
 		</sheet>
 	</element>
-	<element name="Spell Bombardment" type="Archetype Feature" source="Player’s Handbook" id="ID_WOTC_PHB_ARCHETYPE_FEATURE_SPELL_BOMBARDMENT">
+	<element name="Spell Bombardment" type="Archetype Feature" source="Playerâ€™s Handbook" id="ID_WOTC_PHB_ARCHETYPE_FEATURE_SPELL_BOMBARDMENT">
 		<requirements>!ID_INTERNAL_FEATURE_REPLACEMENT_SORCERER_WILD_SPELL_BOMBARDMENT</requirements>
 		<supports>Wild Magic</supports>
 		<description>
@@ -144,3 +144,4 @@
 	<element name="Controlled Chaos Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_FEATURE_REPLACEMENT_SORCERER_WILD_CONTROLLED_CHAOS" />
 	<element name="Spell Bombardment Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_FEATURE_REPLACEMENT_SORCERER_WILD_SPELL_BOMBARDMENT" />
 </elements>
+

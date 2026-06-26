@@ -1,20 +1,20 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Spells</name>
 		<description>Spells from Eberron: Forge of the Artificer.</description>
 		<author url="https://marketplace.dndbeyond.com/category/5147000?pid=D5147000">Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="spells.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/eberron-forge-of-the-artificer/spells.xml" />
+			<file name="spells.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/eberron-forge-of-the-artificer/spells.xml" />
 		</update>
 	</info>
 
 	<element name="Homunculus Servant" type="Spell" source="Eberron: Forge of the Artificer" id="ID_WOTC_EFOTA_SPELL_HOMUNCULUS_SERVANT">
 		<supports>Artificer</supports>
 		<description>
-			<p>You summon a special homunculus in an unoccupied space within range. This creature uses the Homunculus Servant stat block. If you already have a homunculus from this spell, the homunculus is replaced by the new one. You determine the homunculus’s appearance, such as a mechanical-looking bird, winged vial, or miniature animate cauldron.</p>
-			<p class="indent"><b><i>Combat.</i></b> The homunculus is an ally to you and your allies. In combat, it shares your Initiative count, but it takes its turn immediately after yours. It obeys your commands (no action required by you). If you don’t issue any, it takes the Dodge action and uses its movement to avoid danger.</p>
-			<p><b><i>Using a Higher-Level Spell Slot.</i></b> Use the spell slot’s level for the spell’s level in the stat block.</p>
+			<p>You summon a special homunculus in an unoccupied space within range. This creature uses the Homunculus Servant stat block. If you already have a homunculus from this spell, the homunculus is replaced by the new one. You determine the homunculusâ€™s appearance, such as a mechanical-looking bird, winged vial, or miniature animate cauldron.</p>
+			<p class="indent"><b><i>Combat.</i></b> The homunculus is an ally to you and your allies. In combat, it shares your Initiative count, but it takes its turn immediately after yours. It obeys your commands (no action required by you). If you donâ€™t issue any, it takes the Dodge action and uses its movement to avoid danger.</p>
+			<p><b><i>Using a Higher-Level Spell Slot.</i></b> Use the spell slotâ€™s level for the spellâ€™s level in the stat block.</p>
 			<div class="reference">
 				<div element="ID_WOTC_EFOTA_INFORMATION_HOMUNCULUS_SERVANT_STATBLOCK" />
 			</div>
@@ -39,8 +39,8 @@
 	<element name="Homunculus Servant" type="Companion" source="Eberron: Forge of the Artificer" id="ID_WOTC_EFOTA_COMPANION_HOMUNCULUS_SERVANT">
 		<supports>Homunculus Servant EFOTA Version</supports>
 		<description>
-			<p>You summon a special homunculus in an unoccupied space within range. If you already have a homunculus from this spell, the homunculus is replaced by the new one. You determine the homunculus’s appearance, such as a mechanical-looking bird, winged vial, or miniature animate cauldron.</p>
-			<p class="indent">The homunculus is an ally to you and your allies. In combat, it shares your Initiative count, but it takes its turn immediately after yours. It obeys your commands (no action required by you). If you don’t issue any, it takes the Dodge action and uses its movement to avoid danger.</p>
+			<p>You summon a special homunculus in an unoccupied space within range. If you already have a homunculus from this spell, the homunculus is replaced by the new one. You determine the homunculusâ€™s appearance, such as a mechanical-looking bird, winged vial, or miniature animate cauldron.</p>
+			<p class="indent">The homunculus is an ally to you and your allies. In combat, it shares your Initiative count, but it takes its turn immediately after yours. It obeys your commands (no action required by you). If you donâ€™t issue any, it takes the Dodge action and uses its movement to avoid danger.</p>
 			<p><b>Proficiency Bonus (PB)</b> equals your bonus</p>
 		</description>
 		<setters>
@@ -48,7 +48,7 @@
 			<set name="type">Construct</set>
 			<set name="alignment">Neutral</set>
 			<set name="ac">13</set>
-			<set name="hp">5 + 5 per spell level (the homunculus has a number of Hit Dice [d4s] equal to the spell’s level)</set>
+			<set name="hp">5 + 5 per spell level (the homunculus has a number of Hit Dice [d4s] equal to the spellâ€™s level)</set>
 			<set name="speed">20 ft., Fly 30 ft.</set>
 			<set name="strength">4</set>
 			<set name="dexterity">15</set>
@@ -60,7 +60,7 @@
 			<set name="conditionImmunities">Exhaustion, Poisoned</set>
 			<set name="senses">Darkvision 60 ft.; Passive Perception 10</set>
 			<set name="languages">Telepathy 1 mile (works only with you)</set>
-			<set name="challenge">—</set>
+			<set name="challenge">â€”</set>
 			<set name="traits">ID_WOTC_EFOTA_COMPANION_TRAIT_HOMUNCULUS_SERVANT_EVASION,ID_WOTC_EFOTA_COMPANION_TRAIT_HOMUNCULUS_SERVANT_MAGIC_BOND</set>
 			<set name="actions">ID_WOTC_EFOTA_COMPANION_ACTION_HOMUNCULUS_SERVANT_FORCE_STRIKE</set>
 			<set name="reactions">ID_WOTC_EFOTA_COMPANION_REACTION_HOMUNCULUS_SERVANT_CHANNEL_MAGIC</set>
@@ -76,26 +76,26 @@
 	</element>
 	<element name="Evasion" type="Companion Trait" source="Eberron: Forge of the Artificer" id="ID_WOTC_EFOTA_COMPANION_TRAIT_HOMUNCULUS_SERVANT_EVASION">
 		<description>
-			<p>If the homunculus is subjected to an effect that allows it to make a Dexterity saving throw to take only half damage, the homunculus instead takes no damage if it succeeds on the save and only half damage if it fails. It can’t use this trait if it has the Incapacitated condition.</p>
+			<p>If the homunculus is subjected to an effect that allows it to make a Dexterity saving throw to take only half damage, the homunculus instead takes no damage if it succeeds on the save and only half damage if it fails. It canâ€™t use this trait if it has the Incapacitated condition.</p>
 		</description>
 		<sheet>
-			<description>If the homunculus is subjected to an effect that allows it to make a Dexterity saving throw to take only half damage, the homunculus instead takes no damage if it succeeds on the save and only half damage if it fails. It can’t use this trait if it has the Incapacitated condition.</description>
+			<description>If the homunculus is subjected to an effect that allows it to make a Dexterity saving throw to take only half damage, the homunculus instead takes no damage if it succeeds on the save and only half damage if it fails. It canâ€™t use this trait if it has the Incapacitated condition.</description>
 		</sheet>
 	</element>
 	<element name="Magic Bond" type="Companion Trait" source="Eberron: Forge of the Artificer" id="ID_WOTC_EFOTA_COMPANION_TRAIT_HOMUNCULUS_SERVANT_MAGIC_BOND">
 		<description>
-			<p>Add the spell’s level to any ability check or saving throw the homunculus makes.</p>
+			<p>Add the spellâ€™s level to any ability check or saving throw the homunculus makes.</p>
 		</description>
 		<sheet>
-			<description>Add the spell’s level to any ability check or saving throw the homunculus makes.</description>
+			<description>Add the spellâ€™s level to any ability check or saving throw the homunculus makes.</description>
 		</sheet>
 	</element>
 	<element name="Force Strike" type="Companion Action" source="Eberron: Forge of the Artificer" id="ID_WOTC_EFOTA_COMPANION_ACTION_HOMUNCULUS_SERVANT_FORCE_STRIKE">
 		<description>
-			<p><i>Melee or Ranged Attack Roll:</i> Bonus equals your spell attack modifier, reach 5 ft. or range 30 ft. <i>Hit:</i> 1d6 plus the spell’s level Force damage.</p>
+			<p><i>Melee or Ranged Attack Roll:</i> Bonus equals your spell attack modifier, reach 5 ft. or range 30 ft. <i>Hit:</i> 1d6 plus the spellâ€™s level Force damage.</p>
 		</description>
 		<sheet>
-			<description>Melee or Ranged Attack Roll: Bonus equals your spell attack modifier, reach 5 ft. or range 30 ft. Hit: 1d6 plus the spell’s level Force damage.</description>
+			<description>Melee or Ranged Attack Roll: Bonus equals your spell attack modifier, reach 5 ft. or range 30 ft. Hit: 1d6 plus the spellâ€™s level Force damage.</description>
 		</sheet>
 	</element>
 	<element name="Channel Magic" type="Companion Reaction" source="Eberron: Forge of the Artificer" id="ID_WOTC_EFOTA_COMPANION_REACTION_HOMUNCULUS_SERVANT_CHANNEL_MAGIC">
@@ -113,7 +113,7 @@
 			<h4 style="margin-top:5px" />
 			<ul class="unstyled">
 				<li><b>Armor Class</b> 13</li>
-				<li><b>Hit Points</b> 5 + 5 per spell level (the homunculus has a number of Hit Dice [d4s] equal to the spell’s level)</li>
+				<li><b>Hit Points</b> 5 + 5 per spell level (the homunculus has a number of Hit Dice [d4s] equal to the spellâ€™s level)</li>
 				<li><b>Speed</b> 20 ft., Fly 30 ft.</li>
 			</ul>
 			<table style="text-align:center;margin-top:10px;margin-bottom:10px">
@@ -125,17 +125,17 @@
 				<li><b>Condition Immunities</b> Exhaustion, Poisoned</li>
 				<li><b>Senses</b> Darkvision 60 ft.; Passive Perception 10</li>
 				<li><b>Languages</b> Telepathy 1 mile (works only with you)</li>
-				<li style="margin-bottom:-1em"><b>Challenge</b> —</li>
+				<li style="margin-bottom:-1em"><b>Challenge</b> â€”</li>
 				<li style="text-align:right; margin-top:-1em"><b>Proficiency Bonus (PB)</b> equals your bonus</li>
 			</ul>
 			<h4 style="margin-top:5px; margin-bottom:10px" />
 			<ul class="unstyled">
-				<li><b><i>Evasion.</i></b> If the homunculus is subjected to an effect that allows it to make a Dexterity saving throw to take only half damage, the homunculus instead takes no damage if it succeeds on the save and only half damage if it fails. It can’t use this trait if it has the Incapacitated condition.</li>
-				<li><b><i>Magic Bond.</i></b> Add the spell’s level to any ability check or saving throw the homunculus makes.</li>
+				<li><b><i>Evasion.</i></b> If the homunculus is subjected to an effect that allows it to make a Dexterity saving throw to take only half damage, the homunculus instead takes no damage if it succeeds on the save and only half damage if it fails. It canâ€™t use this trait if it has the Incapacitated condition.</li>
+				<li><b><i>Magic Bond.</i></b> Add the spellâ€™s level to any ability check or saving throw the homunculus makes.</li>
 			</ul>
 			<h4 style="margin-top:10px">Actions</h4>
 			<ul class="unstyled">
-				<li><i><b>Force Strike.</b> Melee or Ranged Attack Roll:</i> Bonus equals your spell attack modifier, reach 5 ft. or range 30 ft. <i>Hit:</i> 1d6 plus the spell’s level Force damage.</li>
+				<li><i><b>Force Strike.</b> Melee or Ranged Attack Roll:</i> Bonus equals your spell attack modifier, reach 5 ft. or range 30 ft. <i>Hit:</i> 1d6 plus the spellâ€™s level Force damage.</li>
 			</ul>
 			<h4 style="margin-top:10px">Reactions</h4>
 			<ul class="unstyled">
@@ -144,3 +144,4 @@
 		</description>
 	</element>
 </elements>
+

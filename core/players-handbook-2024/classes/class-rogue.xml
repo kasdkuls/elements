@@ -1,19 +1,19 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Rogue</name>
-		<description>The Rogue class from the Player’s Handbook 2024.</description>
+		<description>The Rogue class from the Playerâ€™s Handbook 2024.</description>
 		<author url="https://dndstore.wizards.com/us/en/product/1001494/2024-player-s-handbook-digital-plus-physical-bundle">Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="class-rogue.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/core/players-handbook-2024/classes/class-rogue.xml" />
+			<file name="class-rogue.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/core/players-handbook-2024/classes/class-rogue.xml" />
 		</update>
 	</info>
 
-	<element name="Rogue" type="Class" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_ROGUE">
+	<element name="Rogue" type="Class" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_ROGUE">
 		<description>
-			<p>Rogues rely on cunning, stealth, and their foes’ vulnerabilities to get the upper hand in any situation. They have a knack for finding the solution to just about any problem. A few even learn magical tricks to supplement their other abilities. Many Rogues focus on stealth and deception, while others refine skills that help them in a dungeon environment, such as climbing, finding and disarming traps, and opening locks.</p>
+			<p>Rogues rely on cunning, stealth, and their foesâ€™ vulnerabilities to get the upper hand in any situation. They have a knack for finding the solution to just about any problem. A few even learn magical tricks to supplement their other abilities. Many Rogues focus on stealth and deception, while others refine skills that help them in a dungeon environment, such as climbing, finding and disarming traps, and opening locks.</p>
 			<p class="indent">In combat, Rogues prioritize subtle strikes over brute strength. They would rather make one precise strike than wear an opponent down with a barrage of blows.</p>
-			<p class="indent">Some Rogues began their careers as criminals, while others used their cunning to fight crime. Whatever a Rogue’s relation to the law, no common criminal or officer of the law can match the subtle brilliance of the greatest Rogues.</p>
+			<p class="indent">Some Rogues began their careers as criminals, while others used their cunning to fight crime. Whatever a Rogueâ€™s relation to the law, no common criminal or officer of the law can match the subtle brilliance of the greatest Rogues.</p>
 			<div class="sidebar">
 				<h5>CORE ROGUE TRAITS</h5>
 				<table>
@@ -22,28 +22,28 @@
 					<tr><td><b>Saving Throw Proficiencies</b></td><td class="left">Dexterity and Intelligence</td></tr>
 					<tr><td><b>Skill Proficiencies</b></td><td class="left"><i>Choose 4:</i> Acrobatics, Athletics, Deception, Insight, Intimidation, Investigation, Perception, Persuasion, Sleight of Hand, Stealth</td></tr>
 					<tr><td><b>Weapon Proficiencies</b></td><td class="left">Simple weapons and Martial weapons that have the Finesse or Light property</td></tr>
-					<tr><td><b>Tool Proficiencies</b></td><td class="left">Thieves’ Tools</td></tr>
+					<tr><td><b>Tool Proficiencies</b></td><td class="left">Thievesâ€™ Tools</td></tr>
 					<tr><td><b>Armor Training</b></td><td class="left">Light armor</td></tr>
-					<tr><td><b>Starting Equipment</b></td><td class="left"><i> Choose A or B:</i> (A) Leather Armor, 2 Daggers, Shortsword, Shortbow, 20 Arrows, Quiver, Thieves’ Tools, Burglar’s Pack, and 8 GP; or (B) 100 GP</td></tr>
+					<tr><td><b>Starting Equipment</b></td><td class="left"><i> Choose A or B:</i> (A) Leather Armor, 2 Daggers, Shortsword, Shortbow, 20 Arrows, Quiver, Thievesâ€™ Tools, Burglarâ€™s Pack, and 8 GP; or (B) 100 GP</td></tr>
 				</table>
 			</div>
 			<h4>BECOMING A ROGUE ...</h4>
 			<h5 style="margin-top:-2em">AS A LEVEL 1 CHARACTER</h5>
 			<ul style="margin-top:-1em; margin-bottom: 0.5em">
 				<li>Gain all the traits in the Core Rogue Traits table.</li>
-				<li>Gain the Rogue’s level 1 features, which are listed in the Rogue Features table.</li>
+				<li>Gain the Rogueâ€™s level 1 features, which are listed in the Rogue Features table.</li>
 			</ul>
 			<h5 style="margin-top: 0px">AS A MULTICLASS CHARACTER</h5>
 			<ul style="margin-top:-1em">
 				<li>Gain the following traits from the Core Rogue Traits table: Hit Point Die, proficiency in one skill of your choice from the Rogue's skill list, proficiency with Thieves' Tools, and training with Light armor.</li>
-				<li>Gain the Rogue’s level 1 features, which are listed in the Rogue Features table.</li>
+				<li>Gain the Rogueâ€™s level 1 features, which are listed in the Rogue Features table.</li>
 			</ul>
 			<h5>ROGUE FEATURES</h5>
 			<table class="class-features">
 				<thead>
 					<tr><td class="col-10">Level</td><td>Proficiency Bonus</td><td class="col-50 left">Class Features</td><td>Sneak Attack</td></tr>
 				</thead>
-				<tr><td>1</td><td>+2</td><td class="left">Expertise, Sneak Attack, Thieves’ Cant, Weapon Mastery</td><td>1d6</td></tr>
+				<tr><td>1</td><td>+2</td><td class="left">Expertise, Sneak Attack, Thievesâ€™ Cant, Weapon Mastery</td><td>1d6</td></tr>
 				<tr><td>2</td><td>+2</td><td class="left">Cunning Action</td><td>1d6</td></tr>
 				<tr><td>3</td><td>+2</td><td class="left">Rogue Subclass, Steady Aim</td><td>2d6</td></tr>
 				<tr><td>4</td><td>+2</td><td class="left">Ability Score Improvement</td><td>2d6</td></tr>
@@ -126,7 +126,7 @@
 			<prerequisite>Dexterity 13</prerequisite>
 			<requirements>([dex:13],!(ID_WOTC_PHB_CLASS_ROGUE||ID_WOTC_PHB_MULTICLASS_ROGUE))||ID_INTERNAL_GRANTS_MULTICLASS_UNLOCKER</requirements>
 			<setters>
-				<set name="multiclass proficiencies">one skill from the Rogue's skill list, Thieves’ Tools, Light armor</set>
+				<set name="multiclass proficiencies">one skill from the Rogue's skill list, Thievesâ€™ Tools, Light armor</set>
 			</setters>
 			<rules>
 				<grant type="Grants" id="ID_INTERNAL_GRANT_MULTICLASS" />
@@ -135,7 +135,7 @@
 		</multiclass>
 	</element>
 
-	<element name="Level 1: Expertise" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_EXPERTISE">
+	<element name="Level 1: Expertise" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_EXPERTISE">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_ROGUE_EXPERTISE</requirements>
 		<description>
 			<p>You gain Expertise in two of your skill proficiencies of your choice. Sleight of Hand and Stealth are recommended if you have proficiency in them.</p>
@@ -148,11 +148,11 @@
 		</rules>
 	</element>
 
-	<element name="Level 1: Sneak Attack" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_SNEAK_ATTACK">
+	<element name="Level 1: Sneak Attack" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_SNEAK_ATTACK">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_ROGUE_SNEAK_ATTACK</requirements>
 		<description>
-			<p>You know how to strike subtly and exploit a foe’s distraction. Once per turn, you can deal an extra 1d6 damage to one creature you hit with an attack roll if you have Advantage on the roll and the attack uses a Finesse or a Ranged weapon. The extra damage’s type is the same as the weapon’s type.</p>
-			<p class="indent">You don’t need Advantage on the attack roll if at least one of your allies is within 5 feet of the target, the ally doesn’t have the Incapacitated condition, and you don’t have Disadvantage on the attack roll.</p>
+			<p>You know how to strike subtly and exploit a foeâ€™s distraction. Once per turn, you can deal an extra 1d6 damage to one creature you hit with an attack roll if you have Advantage on the roll and the attack uses a Finesse or a Ranged weapon. The extra damageâ€™s type is the same as the weaponâ€™s type.</p>
+			<p class="indent">You donâ€™t need Advantage on the attack roll if at least one of your allies is within 5 feet of the target, the ally doesnâ€™t have the Incapacitated condition, and you donâ€™t have Disadvantage on the attack roll.</p>
 			<p class="indent">The extra damage increases as you gain Rogue levels, as shown in the Sneak Attack column of the Rogue Features table.</p>
 		</description>
 		<sheet alt="Sneak Attack" usage="1/Turn">
@@ -173,19 +173,19 @@
 		</rules>
 	</element>
 
-	<element name="Level 1: Thieves’ Cant" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_THIEVES_CANT">
+	<element name="Level 1: Thievesâ€™ Cant" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_THIEVES_CANT">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_ROGUE_THIEVES_CANT</requirements>
 		<description>
-			<p>You picked up various languages in the communities where you plied your roguish talents. You know Thieves’ Cant and one other language of your choice.</p>
+			<p>You picked up various languages in the communities where you plied your roguish talents. You know Thievesâ€™ Cant and one other language of your choice.</p>
 		</description>
 		<sheet display="false" />
 		<rules>
 			<grant type="Language" id="ID_WOTC_PHB_LANGUAGE_THIEVES_CANT" />
-			<select type="Language" name="Language (Thieves’ Cant)" supports="Standard||Exotic" />
+			<select type="Language" name="Language (Thievesâ€™ Cant)" supports="Standard||Exotic" />
 		</rules>
 	</element>
 
-	<element name="Level 1: Weapon Mastery" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_WEAPON_MASTERY">
+	<element name="Level 1: Weapon Mastery" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_WEAPON_MASTERY">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_ROGUE_WEAPON_MASTERY</requirements>
 		<description>
 			<p>Your training with weapons allows you to use the mastery properties of two kinds of weapons of your choice with which you have proficiency, such as Daggers and Shortbows.</p>
@@ -199,7 +199,7 @@
 		</rules>
 	</element>
 
-	<element name="Level 2: Cunning Action" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_CUNNING_ACTION">
+	<element name="Level 2: Cunning Action" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_CUNNING_ACTION">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_ROGUE_CUNNING_ACTION</requirements>
 		<description>
 			<p>Your quick thinking and agility allow you to move and act quickly. On your turn, you can take one of the following actions as a Bonus Action: Dash, Disengage, or Hide.</p>
@@ -209,10 +209,10 @@
 		</sheet>
 	</element>
 
-	<element name="Level 3: Roguish Archetype" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_ROGUE_SUBCLASS">
+	<element name="Level 3: Roguish Archetype" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_ROGUE_SUBCLASS">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_ROGUE_ROGUE_SUBCLASS</requirements>
 		<description>
-			<p>You gain a Rogue subclass of your choice. A subclass is a specialization that grants you features at certain Rogue levels. For the rest of your career, you gain each of your subclass’s features that are of your Rogue level or lower.</p>
+			<p>You gain a Rogue subclass of your choice. A subclass is a specialization that grants you features at certain Rogue levels. For the rest of your career, you gain each of your subclassâ€™s features that are of your Rogue level or lower.</p>
 		</description>
 		<sheet display="false"/>
 		<rules>
@@ -220,17 +220,17 @@
 		</rules>
 	</element>
 
-	<element name="Level 3: Steady Aim" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_STEADY_AIM">
+	<element name="Level 3: Steady Aim" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_STEADY_AIM">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_ROGUE_STEADY_AIM</requirements>
 		<description>
-			<p>As a Bonus Action, you give yourself Advantage on your next attack roll on the current turn. You can use this feature only if you haven’t moved during this turn, and after you use it, your Speed is 0 until the end of the current turn.</p>
+			<p>As a Bonus Action, you give yourself Advantage on your next attack roll on the current turn. You can use this feature only if you havenâ€™t moved during this turn, and after you use it, your Speed is 0 until the end of the current turn.</p>
 		</description>
 		<sheet alt="Steady Aim" action="Bonus Action">
-			<description>You can give yourself Advantage on your next attack roll on the current turn. You can use this feature only if you haven’t moved during this turn, and after you use it, your Speed is 0 until the end of the current turn.</description>
+			<description>You can give yourself Advantage on your next attack roll on the current turn. You can use this feature only if you havenâ€™t moved during this turn, and after you use it, your Speed is 0 until the end of the current turn.</description>
 		</sheet>
 	</element>
 
-	<element name="Level 4: Ability Score Improvement" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_ABILITY_SCORE_IMPROVEMENT">
+	<element name="Level 4: Ability Score Improvement" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_ABILITY_SCORE_IMPROVEMENT">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_ROGUE_ABILITY_SCORE_IMPROVEMENT</requirements>
 		<compendium display="false" />
 		<description>
@@ -246,13 +246,13 @@
 		</rules>
 	</element>
 
-	<element name="Level 5: Cunning Strike" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_CUNNING_STRIKE">
+	<element name="Level 5: Cunning Strike" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_CUNNING_STRIKE">
 		<requirements>!(ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_ROGUE_CUNNING_STRIKE||ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_ROGUE_IMPROVED_CUNNING_STRIKE||ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_ROGUE_DEVIOUS_STRIKES)</requirements>
 		<description>
-			<p>You’ve developed cunning ways to use your Sneak Attack. When you deal Sneak Attack damage, you can add one of the following Cunning Strike effects. Each effect has a die cost, which is the number of Sneak Attack damage dice you must forgo to add the effect. You remove the die before rolling, and the effect occurs immediately after the attack’s damage is dealt. For example, if you add the Poison effect, remove 1d6 from the Sneak Attack’s damage before rolling.</p>
+			<p>Youâ€™ve developed cunning ways to use your Sneak Attack. When you deal Sneak Attack damage, you can add one of the following Cunning Strike effects. Each effect has a die cost, which is the number of Sneak Attack damage dice you must forgo to add the effect. You remove the die before rolling, and the effect occurs immediately after the attackâ€™s damage is dealt. For example, if you add the Poison effect, remove 1d6 from the Sneak Attackâ€™s damage before rolling.</p>
 			<p class="indent">If a Cunning Strike effect requires a saving throw, the DC equals 8 plus your Dexterity modifier and Proficiency Bonus.</p>
 			<p class="indent"><em><strong>Poison (Cost: 1d6).</strong></em> You add a toxin to your strike, forcing the target to make a Constitution saving throw. On a failed save, the target has the Poisoned condition for 1 minute. At the end of each of its turns, the Poisoned target repeats the save, ending the effect on itself on a success.</p>
-			<p class="indent">To use this effect, you must have a Poisoner’s Kit on your person.</p>
+			<p class="indent">To use this effect, you must have a Poisonerâ€™s Kit on your person.</p>
 			<p class="indent"><em><strong>Trip (Cost: 1d6).</strong></em> If the target is Large or smaller, it must succeed on a Dexterity saving throw or have the Prone condition.</p>
 			<p class="indent"><em><strong>Withdraw (Cost: 1d6).</strong></em> Immediately after the attack, you move up to half your Speed without provoking Opportunity Attacks.</p>
 		</description>
@@ -273,18 +273,18 @@
 			<select type="Class Feature" name="Obscure" supports="PHB24 Cunning Strike Obscure" default="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_DEVIOUS_STRIKES_OBSCURE" requirements="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_DEVIOUS_STRIKES,!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_ROGUE_DEVIOUS_STRIKES_OBSCURE" />
 		</rules>
 	</element>
-	<element name="Poison (Cost: 1d6)" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_CUNNING_STRIKE_POISON">
+	<element name="Poison (Cost: 1d6)" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_CUNNING_STRIKE_POISON">
 		<supports>PHB24 Cunning Strike Poison</supports>
 		<compendium display="false" />
 		<description>
 			<p>You add a toxin to your strike, forcing the target to make a Constitution saving throw. On a failed save, the target has the Poisoned condition for 1 minute. At the end of each of its turns, the Poisoned target repeats the save, ending the effect on itself on a success.</p>
-			<p class="indent">To use this effect, you must have a Poisoner’s Kit on your person.</p>
+			<p class="indent">To use this effect, you must have a Poisonerâ€™s Kit on your person.</p>
 		</description>
 		<sheet alt="Poison (1d6)">
-			<description>Target must succeed on a DC{{cunning strike:dc}} Constitution saving throw or become Poisoned for 1 minute. At the end of each of its turns, the Poisoned target repeats the save, ending the effect on itself on a success. To use this effect, you must have a Poisoner’s Kit on your person.</description>
+			<description>Target must succeed on a DC{{cunning strike:dc}} Constitution saving throw or become Poisoned for 1 minute. At the end of each of its turns, the Poisoned target repeats the save, ending the effect on itself on a success. To use this effect, you must have a Poisonerâ€™s Kit on your person.</description>
 		</sheet>
 	</element>
-	<element name="Trip (Cost: 1d6)" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_CUNNING_STRIKE_TRIP">
+	<element name="Trip (Cost: 1d6)" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_CUNNING_STRIKE_TRIP">
 		<supports>PHB24 Cunning Strike Trip</supports>
 		<compendium display="false" />
 		<description>
@@ -294,7 +294,7 @@
 			<description>If target is Large or smaller, it must succeed on a DC{{cunning strike:dc}} Dexterity saving throw or have the Prone condition.</description>
 		</sheet>
 	</element>
-	<element name="Withdraw (Cost: 1d6)" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_CUNNING_STRIKE_WITHDRAW">
+	<element name="Withdraw (Cost: 1d6)" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_CUNNING_STRIKE_WITHDRAW">
 		<supports>PHB24 Cunning Strike Withdraw</supports>
 		<compendium display="false" />
 		<description>
@@ -305,27 +305,27 @@
 		</sheet>
 	</element>
 
-	<element name="Level 5: Uncanny Dodge" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_UNCANNY_DODGE">
+	<element name="Level 5: Uncanny Dodge" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_UNCANNY_DODGE">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_ROGUE_UNCANNY_DODGE</requirements>
 		<description>
-			<p>When an attacker that you can see hits you with an attack roll, you can take a Reaction to halve the attack’s damage against you (round down).</p>
+			<p>When an attacker that you can see hits you with an attack roll, you can take a Reaction to halve the attackâ€™s damage against you (round down).</p>
 		</description>
 		<sheet alt="Uncanny Dodge" action="Reaction">
-			<description>When a creature you can see hits you with an attack, you can halve the attack’s damage.</description>
+			<description>When a creature you can see hits you with an attack, you can halve the attackâ€™s damage.</description>
 		</sheet>
 	</element>
 
-	<element name="Level 7: Evasion" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_EVASION">
+	<element name="Level 7: Evasion" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_EVASION">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_ROGUE_EVASION</requirements>
 		<description>
-			<p>You can nimbly dodge out of the way of certain dangers. When you’re subjected to an effect that allows you to make a Dexterity saving throw to take only half damage, you instead take no damage if you succeed on the saving throw and only half damage if you fail. You can’t use this feature if you have the Incapacitated condition.</p>
+			<p>You can nimbly dodge out of the way of certain dangers. When youâ€™re subjected to an effect that allows you to make a Dexterity saving throw to take only half damage, you instead take no damage if you succeed on the saving throw and only half damage if you fail. You canâ€™t use this feature if you have the Incapacitated condition.</p>
 		</description>
 		<sheet alt="Evasion">
 			<description>When you are forced to make a Dexterity saving throw to take only half damage and do not have the Incapacitated condition, you instead take no damage if you succeed on the saving throw, and only half damage if you fail.</description>
 		</sheet>
 	</element>
 
-	<element name="Level 7: Reliable Talent" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_RELIABLE_TALENT">
+	<element name="Level 7: Reliable Talent" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_RELIABLE_TALENT">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_ROGUE_RELIABLE_TALENT</requirements>
 		<description>
 			<p>Whenever you make an ability check that uses one of your skill or tool proficiencies, you can treat a d20 roll of 9 or lower as a 10.</p>
@@ -335,7 +335,7 @@
 		</sheet>
 	</element>
 
-	<element name="Level 11: Improved Cunning Strike" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_IMPROVED_CUNNING_STRIKE">
+	<element name="Level 11: Improved Cunning Strike" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_IMPROVED_CUNNING_STRIKE">
 		<requirements>!(ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_ROGUE_CUNNING_STRIKE||ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_ROGUE_IMPROVED_CUNNING_STRIKE||ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_ROGUE_DEVIOUS_STRIKES)</requirements>
 		<description>
 			<p>You can use up to two Cunning Strike effects when you deal Sneak Attack damage, paying the die cost for each effect.</p>
@@ -343,17 +343,17 @@
 		<sheet display="false" />
 	</element>
 
-	<element name="Level 14: Devious Strikes" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_DEVIOUS_STRIKES">
+	<element name="Level 14: Devious Strikes" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_DEVIOUS_STRIKES">
 		<requirements>!(ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_ROGUE_CUNNING_STRIKE||ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_ROGUE_IMPROVED_CUNNING_STRIKE||ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_ROGUE_DEVIOUS_STRIKES)</requirements>
 		<description>
-			<p>You’ve practiced new ways to use your Sneak Attack deviously. The following effects are now among your Cunning Strike options.</p>
+			<p>Youâ€™ve practiced new ways to use your Sneak Attack deviously. The following effects are now among your Cunning Strike options.</p>
 			<p class="indent"><em><strong>Daze (Cost: 2d6).</strong></em> The target must succeed on a Constitution saving throw, or on its next turn, it can do only one of the following: move or take an action or a Bonus Action.</p>
 			<p class="indent"><em><strong>Knock Out (Cost: 6d6).</strong></em> The target must succeed on a Constitution saving throw, or it has the Unconscious condition for 1 minute or until it takes any damage. The Unconscious target repeats the save at the end of each of its turns, ending the effect on itself on a success.</p>
 			<p class="indent"><em><strong>Obscure (Cost: 3d6).</strong></em> The target must succeed on a Dexterity saving throw, or it has the Blinded condition until the end of its next turn.</p>
 		</description>
 		<sheet display="false" />
 	</element>
-	<element name="Daze (Cost: 2d6)" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_DEVIOUS_STRIKES_DAZE">
+	<element name="Daze (Cost: 2d6)" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_DEVIOUS_STRIKES_DAZE">
 		<supports>PHB24 Cunning Strike Daze</supports>
 		<compendium display="false" />
 		<description>
@@ -363,7 +363,7 @@
 			<description>Target must succeed on a DC{{cunning strike:dc}} Constitution saving throw or can only move, take an action, or a Bonus Action on its next turn.</description>
 		</sheet>
 	</element>
-	<element name="Knock Out (Cost: 6d6)" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_DEVIOUS_STRIKES_KNOCK_OUT">
+	<element name="Knock Out (Cost: 6d6)" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_DEVIOUS_STRIKES_KNOCK_OUT">
 		<supports>PHB24 Cunning Strike Knock Out</supports>
 		<compendium display="false" />
 		<description>
@@ -373,7 +373,7 @@
 			<description>Target must succeed on a DC{{cunning strike:dc}} Constitution saving throw or become Unconscious for 1 minute or until it takes any damage.</description>
 		</sheet>
 	</element>
-	<element name="Obscure (Cost: 3d6)" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_DEVIOUS_STRIKES_OBSCURE">
+	<element name="Obscure (Cost: 3d6)" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_DEVIOUS_STRIKES_OBSCURE">
 		<supports>PHB24 Cunning Strike Obscure</supports>
 		<compendium display="false" />
 		<description>
@@ -384,7 +384,7 @@
 		</sheet>
 	</element>
 
-	<element name="Level 15: Slippery Mind" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_SLIPPERY_MIND">
+	<element name="Level 15: Slippery Mind" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_SLIPPERY_MIND">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_ROGUE_SLIPPERY_MIND</requirements>
 		<description>
 			<p>Your cunning mind is exceptionally difficult to control. You gain proficiency in Wisdom and Charisma saving throws.</p>
@@ -396,17 +396,17 @@
 		</rules>
 	</element>
 
-	<element name="Level 18: Elusive" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_ELUSIVE">
+	<element name="Level 18: Elusive" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_ELUSIVE">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_ROGUE_ELUSIVE</requirements>
 		<description>
-			<p>You’re so evasive that attackers rarely gain the upper hand against you. No attack roll can have Advantage against you unless you have the Incapacitated condition.</p>
+			<p>Youâ€™re so evasive that attackers rarely gain the upper hand against you. No attack roll can have Advantage against you unless you have the Incapacitated condition.</p>
 		</description>
 		<sheet alt="Elusive">
 			<description>No attack roll can have Advantage against you unless you have the Incapacitated condition.</description>
 		</sheet>
 	</element>
 
-	<element name="Level 19: Epic Boon" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_EPIC_BOON">
+	<element name="Level 19: Epic Boon" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_EPIC_BOON">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_ROGUE_EPIC_BOON</requirements>
 		<description>
 			<p>You gain an Epic Boon feat or another feat of your choice for which you qualify. Boon of the Night Spirit is recommended.</p>
@@ -417,11 +417,11 @@
 		</rules>
 	</element>
 
-	<element name="Level 20: Stroke of Luck" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_STROKE_OF_LUCK">
+	<element name="Level 20: Stroke of Luck" type="Class Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_STROKE_OF_LUCK">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_ROGUE_STROKE_OF_LUCK</requirements>
 		<description>
 			<p>You have a marvelous knack for succeeding when you need to. If you fail a D20 Test, you can turn the roll into a 20.</p>
-			<p>Once you use this feature, you can’t use it again until you finish a Short or Long Rest.</p>
+			<p>Once you use this feature, you canâ€™t use it again until you finish a Short or Long Rest.</p>
 		</description>
 		<sheet alt="Stroke of Luck" usage="1/Short Rest">
 			<description>If you fail a D20 Test, you can turn the roll into a 20.</description>
@@ -431,7 +431,7 @@
 	<!--Feature Replacement Grants-->
 	<element name="Expertise Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_ROGUE_EXPERTISE" />
 	<element name="Sneak Attack Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_ROGUE_SNEAK_ATTACK" />
-	<element name="Thieves’ Cant Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_ROGUE_THIEVES_CANT" />
+	<element name="Thievesâ€™ Cant Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_ROGUE_THIEVES_CANT" />
 	<element name="Weapon Mastery Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_ROGUE_WEAPON_MASTERY" />
 	<element name="Cunning Action Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_ROGUE_CUNNING_ACTION" />
 	<element name="Rogue Subclass Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_ROGUE_ROGUE_SUBCLASS" />
@@ -455,3 +455,4 @@
 	<element name="Stroke of Luck Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_ROGUE_STROKE_OF_LUCK" />
 
 </elements>
+

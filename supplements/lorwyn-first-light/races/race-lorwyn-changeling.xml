@@ -1,11 +1,11 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Lorwyn Changeling</name>
 		<description>The Lorwyn Changeling species from Lorwyn: First Light.</description>
 		<author url="https://marketplace.dndbeyond.com/category/DBU4HPAC7">Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="race-lorwyn-changeling.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/lorwyn-first-light/races/race-lorwyn-changeling.xml" />
+			<file name="race-lorwyn-changeling.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/lorwyn-first-light/races/race-lorwyn-changeling.xml" />
 		</update>
 	</info>
 	
@@ -17,7 +17,7 @@
 			<h5>LORWYN CHANGELING TRAITS</h5>
 			<ul class="unstyled" style="text-indent:-1em; margin-left:1em; margin-bottom:5px">
 				<li><strong>Creature Type:</strong> Fey</li>
-				<li><strong>Size:</strong> Medium (about 4–7 feet tall) or Small (about 2–4 feet tall), chosen when you select this species</li>
+				<li><strong>Size:</strong> Medium (about 4â€“7 feet tall) or Small (about 2â€“4 feet tall), chosen when you select this species</li>
 				<li><strong>Speed:</strong> 30 feet</li>
 			</ul>
 			<p>As an Lorwyn Changeling, you have these special traits.</p>
@@ -84,3 +84,4 @@
 	<element name="Unpredictable Movement Replacement" type="Grants" source="Internal" id="ID_INTERNAL_LFL_RACIAL_TRAIT_REPLACEMENT_LORWYN_CHANGELING_UNPREDICTABLE_MOVEMENT" />
 
 </elements>
+

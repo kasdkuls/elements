@@ -1,9 +1,9 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Wereraven Lycanthropy Option</name>
 		<update version="0.0.1">
-			<file name="lycanthropy-wereraven.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/van-richtens-guide-to-ravenloft/lycanthropy-wereraven.xml" />
+			<file name="lycanthropy-wereraven.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/van-richtens-guide-to-ravenloft/lycanthropy-wereraven.xml" />
 		</update>
 	</info>
 
@@ -133,3 +133,4 @@
 	</element>
 
 </elements>
+

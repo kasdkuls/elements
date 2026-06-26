@@ -1,17 +1,17 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Unearthed Arcana: Sidekicks</name>
-		<description>If you’ve ever wanted an animal, a town guard, or another creature to join you on your adventures, this month’s Unearthed Arcana is for you. It gives you a straightforward way to turn a creature into your sidekick and have that companion level up with you.</description>
+		<description>If youâ€™ve ever wanted an animal, a town guard, or another creature to join you on your adventures, this monthâ€™s Unearthed Arcana is for you. It gives you a straightforward way to turn a creature into your sidekick and have that companion level up with you.</description>
 		<author url="http://dnd.wizards.com/articles/unearthed-arcana/sidekicks">Wizards of the Coast</author>
 		<update version="0.0.4">
-			<file name="20181217.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/unearthed-arcana/2018/20181217.xml" />
+			<file name="20181217.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/unearthed-arcana/2018/20181217.xml" />
 		</update>
 	</info>
 
 	<element name="Unearthed Arcana: Sidekicks" type="Source" source="Core" id="ID_WOTC_SOURCE_UNEARTHED_ARCANA_20181217">
 		<description>
-			<p>If you’ve ever wanted an animal, a town guard, or another creature to join you on your adventures, this month’s Unearthed Arcana is for you. It gives you a straightforward way to turn a creature into your sidekick and have that companion level up with you.</p>
+			<p>If youâ€™ve ever wanted an animal, a town guard, or another creature to join you on your adventures, this monthâ€™s Unearthed Arcana is for you. It gives you a straightforward way to turn a creature into your sidekick and have that companion level up with you.</p>
 		</description>
 		<setters>
 			<set name="abbreviation">UA20181217</set>

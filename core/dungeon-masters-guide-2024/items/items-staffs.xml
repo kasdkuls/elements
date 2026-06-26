@@ -1,14 +1,14 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Staffs</name>
-		<description>Magical Staffs from the Dungeon Master’s Guide 2024</description>
+		<description>Magical Staffs from the Dungeon Masterâ€™s Guide 2024</description>
 		<author url="https://marketplace.dndbeyond.com/core-rules/3710000?pid=DB3710000">Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="items-staffs.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/core/dungeon-masters-guide-2024/items/items-staffs.xml" />
+			<file name="items-staffs.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/core/dungeon-masters-guide-2024/items/items-staffs.xml" />
 		</update>
 	</info>
-	<element name="Quarterstaff of the Acrobat" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_QUARTERSTAFF_OF_THE_ACROBAT">
+	<element name="Quarterstaff of the Acrobat" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_QUARTERSTAFF_OF_THE_ACROBAT">
 		<supports>ID_INTERNAL_WEAPON_PROPERTY_THROWN</supports>
 		<description>
 			<p>You have a +2 bonus to attack rolls and damage rolls made with this magic weapon.</p>
@@ -31,7 +31,7 @@
 			<set name="weapon">Quarterstaff</set>
 		</setters>
 	</element>
-	<element name="Staff of Adornment" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_STAFF_OF_ADORNMENT">		
+	<element name="Staff of Adornment" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_STAFF_OF_ADORNMENT">		
 		<description>
 			<p>If you place a Tiny object weighing no more than 1 pound (such as a shard of crystal, an egg, or a stone) above the tip of this staff while holding it, the object floats an inch from the staff's tip and remains there until it is removed or until the staff is no longer in your possession. The staff can have up to three such objects floating over its tip at any given time. While holding the staff, you can make one or more of the objects slowly spin or turn in place.</p>
 		</description>
@@ -45,7 +45,7 @@
 			<set name="weapon">Quarterstaff</set>
 		</setters>
 	</element>
-	<element name="Staff of Birdcalls" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_STAFF_OF_BIRDCALLS">		
+	<element name="Staff of Birdcalls" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_STAFF_OF_BIRDCALLS">		
 		<description>
 			<p>This wooden staff is decorated with bird carvings. It has 10 charges. While holding it, you can take a Magic action to expend 1 charge from the staff and cause it to create one of the following sounds, which can be heard out to 120 feet: a finch's chirp, a raven's caw, a duck's quack, a chicken's cluck, a goose's honk, a loon's call, a turkey's gobble, a seagull's cry, an owl's hoot, or an eagle's shriek.</p>
 			<p class="indent"><b><i>Regaining Charges.</i></b> The staff regains 1d6 + 4 expended charges daily at dawn. If you expend the last charge, roll 1d20. On a 1, the staff explodes in a harmless cloud of bird feathers and is lost forever.</p>
@@ -61,7 +61,7 @@
 			<set name="charges">10</set>
 		</setters>
 	</element>
-	<element name="Staff of Charming" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_STAFF_OF_CHARMING">
+	<element name="Staff of Charming" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_STAFF_OF_CHARMING">
 		<description>
 			<p>This staff has 10 charges. While holding the staff, you can use any of its properties:</p>
 			<p class="indent"><b><i>Cast Spell.</i></b> You can expend 1 of the staff's charges to cast <i>Charm Person</i>, <i>Command</i>, or <i>Comprehend Languages</i> from it using your spell save DC.</p>
@@ -90,7 +90,7 @@
 			<set name="charges">10</set>
 		</setters>
 	</element>
-	<element name="Staff of Fire" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_STAFF_OF_FIRE">
+	<element name="Staff of Fire" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_STAFF_OF_FIRE">
 		<description>
 			<p>You have Resistance to Fire damage while you hold this staff.</p>
 			<p><b><i>Spells.</i></b> The staff has 10 charges. While holding the staff, you can cast one of the spells on the following table from it, using your spell save DC. The table indicates how many charges you must expend to cast the spell.</p>
@@ -128,7 +128,7 @@
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FIRE" />
 		</rules>
 	</element>
-	<element name="Staff of Flowers" type="Magic Item" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_MAGIC_ITEM_STAFF_OF_FLOWERS">		
+	<element name="Staff of Flowers" type="Magic Item" source="Xanatharâ€™s Guide to Everything" id="ID_WOTC_XGTE_MAGIC_ITEM_STAFF_OF_FLOWERS">		
 		<description>
 			<p>This wooden staff has 10 charges. While holding it, you can take a Magic action to expend 1 charge from the staff and cause a flower to sprout from a patch of earth or soil within 5 feet of yourself, or from the staff itself. Unless you choose a specific kind of flower, the staff creates a mild-scented daisy. The flower is harmless and nonmagical, and it grows or withers as a normal flower would.</p>
 			<p><b><i>Regaining Charges.</i></b> The staff regains 1d6 + 4 expended charges daily at dawn. If you expend the last charge, roll 1d20. On a 1, the staff turns into flower petals and is lost forever.</p>
@@ -143,7 +143,7 @@
 			<set name="charges">10</set>
 		</setters>
 	</element>
-	<element name="Staff of Frost" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_STAFF_OF_FROST">
+	<element name="Staff of Frost" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_STAFF_OF_FROST">
 		<description>
 			<p>You have Resistance to Cold damage while you hold this staff.</p>
 			<p><b><i>Spells.</i></b> The staff has 10 charges. While holding the staff, you can cast one of the spells on the following table from it, using your spell save DC. The table indicates how many charges you must expend to cast the spell.</p>
@@ -185,7 +185,7 @@
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_COLD" />
 		</rules>
 	</element>
-	<element name="Staff of Healing" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_STAFF_OF_HEALING">
+	<element name="Staff of Healing" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_STAFF_OF_HEALING">
 		<description>
 			<p>This staff has 10 charges. While holding the staff, you can cast one of the spells on the following table from it, using your spellcasting ability modifier. The table indicates how many charges you must expend to cast the spell.</p>
 			<table>
@@ -219,7 +219,7 @@
 			<set name="charges">10</set>
 		</setters>
 	</element>
-	<element name="Staff of Power" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_STAFF_OF_POWER">
+	<element name="Staff of Power" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_STAFF_OF_POWER">
 		<description>
 			<p>This staff has 20 charges and can be wielded as a magic Quarterstaff that grants a +2 bonus to attack rolls and damage rolls made with it. While holding it, you gain a +2 bonus to Armor Class, saving throws, and spell attack rolls.</p>
 			<p><b><i>Spells.</i></b> While holding the staff , you can cast one of the spells on the following table from it, using your spell save DC. The table indicates how many charges you must expend to cast the spell.</p>
@@ -290,7 +290,7 @@
 			<stat name="spellcasting:attack" value="2" />
 		</rules>
 	</element>
-	<element name="Staff of Striking" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_STAFF_OF_STRIKING">
+	<element name="Staff of Striking" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_STAFF_OF_STRIKING">
 		<description>
 			<p>This staff can be wielded as a magic Quarterstaff that grants a +3 bonus to attack rolls and damage rolls made with it.</p>
 			<p class="indent">The staff has 10 charges. When you hit with a melee attack using it, you can expend up to 3 charges. For each charge you expend, the target takes an extra 1d6 Force damage.</p>
@@ -309,7 +309,7 @@
 			<set name="charges">10</set>
 		</setters>
 	</element>
-	<element name="Staff of Swarming Insects" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_STAFF_OF_SWARMING_INSECTS">
+	<element name="Staff of Swarming Insects" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_STAFF_OF_SWARMING_INSECTS">
 		<description>
 			<p>This staff has 10 charges.</p>
 			<p><b><i>Insect Cloud.</i></b> While holding the staff , you can take a Magic action and expend 1 charge to cause a swarm of harmless flying insects to fill a 30-foot Emanation originating from you. The insects remain for 10 minutes, making the area Heavily Obscured for creatures other than you. A strong wind (like that created by <i>Gust of Wind</i>) disperses the swarm and ends the effect.</p>
@@ -341,7 +341,7 @@
 			<set name="charges">10</set>
 		</setters>
 	</element>
-	<element name="Staff of the Adder" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_STAFF_OF_THE_ADDER">
+	<element name="Staff of the Adder" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_STAFF_OF_THE_ADDER">
 		<description>
 			<p>As a Bonus Action, you can turn the head of this staff into that of an animate, venomous snake for 1 minute or revert the staff to its inanimate form.</p>
 			<p class="indent">When you take the Attack action, you can make one of the attack rolls using the animated snake head, which has a reach of 5 feet. Apply your Proficiency Bonus and Wisdom modifier to the attack roll. On a hit, the target takes 1d6 Piercing damage and 3d6 Poison damage.</p>
@@ -358,7 +358,7 @@
 			<set name="weapon">Quarterstaff</set>
 		</setters>
 	</element>
-	<element name="Staff of the Magi" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_STAFF_OF_THE_MAGI">
+	<element name="Staff of the Magi" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_STAFF_OF_THE_MAGI">
 		<description>
 			<p>This staff has 50 charges and can be wielded as a magic Quarterstaff that grants a +2 bonus to attack rolls and damage rolls made with it. While you hold it, you gain a +2 bonus to spell attack rolls.</p>
 			<p class="indent"><b><i>Spell Absorption.</i></b> While holding the staff , you have Advantage on saving throws against spells. In addition, you can take a Reaction when another creature casts a spell that targets only you. If you do, the staff absorbs the magic of the spell, canceling its effect and gaining a number of charges equal to the absorbed spell's level. However, if doing so brings the staff's total number of charges above 50, the staff explodes as if you activated its Retributive Strike (see below).</p>
@@ -463,7 +463,7 @@
 			<stat name="spellcasting:attack" value="2" />
 		</rules>
 	</element>
-	<element name="Staff of the Python" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_STAFF_OF_THE_PYTHON">
+	<element name="Staff of the Python" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_STAFF_OF_THE_PYTHON">
 		<description>
 			<p>As a Magic action, you can throw this staff so that it lands in an unoccupied space within 10 feet of you, causing the staff to become a Giant Constrictor Snake in that space. The snake is under your control and shares your Initiative count, taking its turn immediately after yours.</p>
 			<p class="indent">On your turn, you can mentally command the snake (no action required) if it is within 60 feet of you and you don't have the Incapacitated condition. You decide what action the snake takes and where it moves during its turn, or you can issue it a general command, such as to attack your enemies or guard a location. Absent commands from you, the snake defends itself.</p>
@@ -480,7 +480,7 @@
 			<set name="rarity">Uncommon</set>
 		</setters>
 	</element>
-	<element name="Staff of the Woodlands" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_STAFF_OF_THE_WOODLANDS">
+	<element name="Staff of the Woodlands" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_STAFF_OF_THE_WOODLANDS">
 		<description>
 			<p>This staff has 6 charges and can be wielded as a magic Quarterstaff that grants a +2 bonus to attack rolls and damage rolls made with it. While holding it, you have a +2 bonus to spell attack rolls.</p>
 			<p><b><i>Spells.</i></b> While holding the staff, you can cast one of the spells on the following table from it, using your spell save DC. The table indicates how many charges you must expend to cast the spell.</p>
@@ -540,7 +540,7 @@
 			<stat name="spellcasting:attack" value="2" />
 			</rules>
 	</element>
-	<element name="Staff of Thunder and Lightning" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_STAFF_OF_THUNDER_AND_LIGHTNING">
+	<element name="Staff of Thunder and Lightning" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_STAFF_OF_THUNDER_AND_LIGHTNING">
 		<description>
 			<p>This staff can be wielded as a magic Quarterstaff that grants a +2 bonus to attack rolls and damage rolls made with it. It also has the following additional properties. Once one of these properties is used, it can't be used again until the next dawn.</p>
 			<p class="indent"><b><i>Lightning.</i></b> When you hit with a melee attack using the staff, you can cause the target to take an extra 2d6 Lightning damage (no action required).</p>
@@ -561,7 +561,7 @@
 			<set name="enhancement">2</set>
 		</setters>
 	</element>
-	<element name="Staff of Withering" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_STAFF_OF_WITHERING">
+	<element name="Staff of Withering" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_STAFF_OF_WITHERING">
 		<description>
 			<p>This staff has 3 charges and regains 1d3 expended charges daily at dawn.</p>
 			<p class="indent">The staff can be wielded as a magic Quarterstaff. On a hit, it deals damage as a normal Quarterstaff , and you can expend 1 charge to deal an extra 2d10 Necrotic damage to the target and force it to make a DC 15 Constitution saving throw. On a failed save, the target has Disadvantage for 1 hour on any ability check or saving throw that uses Strength or Constitution.</p>

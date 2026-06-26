@@ -1,15 +1,15 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Epic Boon Category Feats</name>
-		<description>Epic Boon Feats from Astarion’s Book of Hungers.</description>
+		<description>Epic Boon Feats from Astarionâ€™s Book of Hungers.</description>
 		<author url="https://marketplace.dndbeyond.com/adventures/DBRWE7DB3">Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="feats-epic-boons.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/astarions-book-of-hungers/feats/feats-epic-boons.xml" />
+			<file name="feats-epic-boons.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/astarions-book-of-hungers/feats/feats-epic-boons.xml" />
 		</update>
 	</info>
 		
-	<element name="Boon of Blazing Dawn" type="Feat" source="Astarion’s Book of Hungers" id="ID_WOTC_ABH_FEAT_BOON_OF_BLAZING_DAWN">
+	<element name="Boon of Blazing Dawn" type="Feat" source="Astarionâ€™s Book of Hungers" id="ID_WOTC_ABH_FEAT_BOON_OF_BLAZING_DAWN">
 		<requirements>[level:19]</requirements>
 		<supports>Epic Boon</supports>
 		<prerequisite>Level 19+</prerequisite>
@@ -30,7 +30,7 @@
 			<select type="Feat Feature" name="Burst of Sunlight" supports="Burst of Sunlight" default="ID_WOTC_ABH_FEAT_FEATURE_BOON_OF_BLAZING_DAWN_BURST_OF_SUNLIGHT"/>
 		</rules>
 	</element>
-	<element name="Burst of Sunlight" type="Feat Feature" source="Astarion’s Book of Hungers" id="ID_WOTC_ABH_FEAT_FEATURE_BOON_OF_BLAZING_DAWN_BURST_OF_SUNLIGHT">
+	<element name="Burst of Sunlight" type="Feat Feature" source="Astarionâ€™s Book of Hungers" id="ID_WOTC_ABH_FEAT_FEATURE_BOON_OF_BLAZING_DAWN_BURST_OF_SUNLIGHT">
 		<compendium display="false" />
 		<supports>Burst of Sunlight</supports>
 		<description>
@@ -41,7 +41,7 @@
 		</sheet>
 	</element>
 
-	<element name="Boon of Looming Shadows" type="Feat" source="Astarion’s Book of Hungers" id="ID_WOTC_ABH_FEAT_BOON_OF_LOOMING_SHADOWS">
+	<element name="Boon of Looming Shadows" type="Feat" source="Astarionâ€™s Book of Hungers" id="ID_WOTC_ABH_FEAT_BOON_OF_LOOMING_SHADOWS">
 		<requirements>[level:19]</requirements>
 		<supports>Epic Boon</supports>
 		<prerequisite>Level 19+</prerequisite>
@@ -60,7 +60,7 @@
 			<select type="Feat Feature" name="Dancing Silhouette" supports="Dancing Silhouette" default="ID_WOTC_ABH_FEAT_FEATURE_BOON_OF_LOOMING_SHADOWS_DANCING_SILHOUETTE"/>
 		</rules>
 	</element>
-	<element name="Dancing Silhouette" type="Feat Feature" source="Astarion’s Book of Hungers" id="ID_WOTC_ABH_FEAT_FEATURE_BOON_OF_LOOMING_SHADOWS_DANCING_SILHOUETTE">
+	<element name="Dancing Silhouette" type="Feat Feature" source="Astarionâ€™s Book of Hungers" id="ID_WOTC_ABH_FEAT_FEATURE_BOON_OF_LOOMING_SHADOWS_DANCING_SILHOUETTE">
 		<compendium display="false" />
 		<supports>Dancing Silhouette</supports>
 		<description>
@@ -71,7 +71,7 @@
 		</sheet>
 	</element>
 
-	<element name="Boon of Misty Escape" type="Feat" source="Astarion’s Book of Hungers" id="ID_WOTC_ABH_FEAT_BOON_OF_MISTY_ESCAPE">
+	<element name="Boon of Misty Escape" type="Feat" source="Astarionâ€™s Book of Hungers" id="ID_WOTC_ABH_FEAT_BOON_OF_MISTY_ESCAPE">
 		<requirements>[level:19]</requirements>
 		<supports>Epic Boon</supports>
 		<prerequisite>Level 19+</prerequisite>
@@ -90,7 +90,7 @@
 			<select type="Feat Feature" name="Boon of Misty Escape" supports="Boon of Misty Escape" />
 		</rules>
 	</element>
-	<element name="Intelligence" type="Feat Feature" source="Astarion’s Book of Hungers" id="ID_WOTC_ABH_FEAT_FEATURE_BOON_OF_MISTY_ESCAPE_INTELLIGENCE">
+	<element name="Intelligence" type="Feat Feature" source="Astarionâ€™s Book of Hungers" id="ID_WOTC_ABH_FEAT_FEATURE_BOON_OF_MISTY_ESCAPE_INTELLIGENCE">
 		<compendium display="false" />
 		<supports>Boon of Misty Escape</supports>
 		<description>
@@ -103,7 +103,7 @@
 			<stat name="intelligence" value="1" alt="Boon of Misty Escape" />
 		</rules>
 	</element>
-	<element name="Wisdom" type="Feat Feature" source="Astarion’s Book of Hungers" id="ID_WOTC_ABH_FEAT_FEATURE_BOON_OF_MISTY_ESCAPE_WISDOM">
+	<element name="Wisdom" type="Feat Feature" source="Astarionâ€™s Book of Hungers" id="ID_WOTC_ABH_FEAT_FEATURE_BOON_OF_MISTY_ESCAPE_WISDOM">
 		<compendium display="false" />
 		<supports>Boon of Misty Escape</supports>
 		<description>
@@ -116,7 +116,7 @@
 			<stat name="wisdom" value="1" alt="Boon of Misty Escape" />
 		</rules>
 	</element>
-	<element name="Charisma" type="Feat Feature" source="Astarion’s Book of Hungers" id="ID_WOTC_ABH_FEAT_FEATURE_BOON_OF_MISTY_ESCAPE_CHARISMA">
+	<element name="Charisma" type="Feat Feature" source="Astarionâ€™s Book of Hungers" id="ID_WOTC_ABH_FEAT_FEATURE_BOON_OF_MISTY_ESCAPE_CHARISMA">
 		<compendium display="false" />
 		<supports>Boon of Misty Escape</supports>
 		<description>
@@ -131,3 +131,4 @@
 	</element>
 
 </elements>
+

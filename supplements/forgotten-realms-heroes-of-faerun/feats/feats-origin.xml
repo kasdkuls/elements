@@ -1,23 +1,23 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Origin Feats</name>
-		<description>Origin Feats from Forgotten Realms: Heroes of Faerûn.</description>
+		<description>Origin Feats from Forgotten Realms: Heroes of FaerÃ»n.</description>
 		<author url="https://dndstore.wizards.com/us/en/product/1246485/heroes-of-faerun">Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="feats-origin.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/forgotten-realms-heroes-of-faerun/feats/feats-origin.xml" />
+			<file name="feats-origin.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/forgotten-realms-heroes-of-faerun/feats/feats-origin.xml" />
 		</update>
 	</info>
 		
-	<element name="Cult of the Dragon Initiate" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_CULT_OF_THE_DRAGON_INITIATE">
+	<element name="Cult of the Dragon Initiate" type="Feat" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_CULT_OF_THE_DRAGON_INITIATE">
 		<supports>Origin</supports>
 		<prerequisite>Origin Feat, Forgotten Realms Campaign</prerequisite>
 		<description>
 			<p class="flavor">Origin Feat</p>
 			<p>You gain the following benefits.</p>
 			<p class="indent"><b><i>Dragon's Tongue.</i></b> You know Draconic. If you already know Draconic when you select this feat, you instead learn one language of your choice.</p>
-			<p class="indent"><b><i>Dragon’s Terror.</i></b> You can take a Magic action to instill terror in a creature you can see within 30 feet of yourself. The target must succeed on a Wisdom saving throw (DC 8 plus your Wisdom modifier and Proficiency Bonus) or have the Frightened condition until the end of your next turn. If the target succeeds on the save or when the effect ends for a target, the target is immune to this effect for 24 hours.</p>
-			<p class="indent"><b><i>Inspired by Fear.</i></b> When you cause a creature to have the Frightened condition and you are the source of its fear, you can gain Heroic Inspiration if you lack it. Once you use this benefit, you can’t use it again until you finish a Short or Long Rest.</p>
+			<p class="indent"><b><i>Dragonâ€™s Terror.</i></b> You can take a Magic action to instill terror in a creature you can see within 30 feet of yourself. The target must succeed on a Wisdom saving throw (DC 8 plus your Wisdom modifier and Proficiency Bonus) or have the Frightened condition until the end of your next turn. If the target succeeds on the save or when the effect ends for a target, the target is immune to this effect for 24 hours.</p>
+			<p class="indent"><b><i>Inspired by Fear.</i></b> When you cause a creature to have the Frightened condition and you are the source of its fear, you can gain Heroic Inspiration if you lack it. Once you use this benefit, you canâ€™t use it again until you finish a Short or Long Rest.</p>
 		</description>
 		<sheet>
 			<description>You gain the following benefits.</description>
@@ -28,7 +28,7 @@
 			<select type="Feat Feature" name="Inspired by Fear" supports="Inspired by Fear" default="ID_WOTC_FRHOF_FEAT_FEATURE_CULT_OF_THE_DRAGON_INITIATE_INSPIRED_BY_FEAR" />
 		</rules>
 	</element>
-	<element name="Dragon's Terror" type="Feat Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_FEATURE_CULT_OF_THE_DRAGON_INITIATE_DRAGONS_TERROR">
+	<element name="Dragon's Terror" type="Feat Feature" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_FEATURE_CULT_OF_THE_DRAGON_INITIATE_DRAGONS_TERROR">
 		<compendium display="false" />
 		<supports>Dragon Terror</supports>
 		<description>
@@ -43,25 +43,25 @@
 			<stat name="dragon terror:dc" value="wisdom:modifier" />
 		</rules>
 	</element>
-	<element name="Inspired by Fear" type="Feat Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_FEATURE_CULT_OF_THE_DRAGON_INITIATE_INSPIRED_BY_FEAR">
+	<element name="Inspired by Fear" type="Feat Feature" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_FEATURE_CULT_OF_THE_DRAGON_INITIATE_INSPIRED_BY_FEAR">
 		<compendium display="false" />
 		<supports>Inspired by Fear</supports>
 		<description>
-			<p>When you cause a creature to have the Frightened condition and you are the source of its fear, you can gain Heroic Inspiration if you lack it. Once you use this benefit, you can’t use it again until you finish a Short or Long Rest.</p>
+			<p>When you cause a creature to have the Frightened condition and you are the source of its fear, you can gain Heroic Inspiration if you lack it. Once you use this benefit, you canâ€™t use it again until you finish a Short or Long Rest.</p>
 		</description>
 		<sheet usage="1/Short Rest">
 			<description>When you cause a creature to have the Frightened condition and you are the source of its fear, you can gain Heroic Inspiration if you lack it.</description>
 		</sheet>
 	</element>
 
-	<element name="Emerald Enclave Fledgling" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_EMERALD_ENCLAVE_FLEDGLING">
+	<element name="Emerald Enclave Fledgling" type="Feat" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_EMERALD_ENCLAVE_FLEDGLING">
 		<supports>Origin</supports>
 		<prerequisite>Origin Feat, Forgotten Realms Campaign</prerequisite>
 		<description>
 			<p class="flavor">Origin Feat</p>
 			<p>You gain the following benefits.</p>
 			<p class="indent"><b><i>Speak with Animals.</i></b> You always have the <i>Speak with Animals</i> spell prepared and can cast it with any spell slots you have. Intelligence, Wisdom, or Charisma is your spellcasting ability for this spell (choose when you select this feat). When you cast this spell as a Ritual, its duration is 8 hours.</p>
-			<p class="indent"><b><i>Tag Team.</i></b> When you take the Help action, you can switch places with a willing ally within 5 feet of yourself as part of that same action. This movement doesn’t provoke Opportunity Attacks. You can’t use this benefit if the ally has the Incapacitated condition.</p>
+			<p class="indent"><b><i>Tag Team.</i></b> When you take the Help action, you can switch places with a willing ally within 5 feet of yourself as part of that same action. This movement doesnâ€™t provoke Opportunity Attacks. You canâ€™t use this benefit if the ally has the Incapacitated condition.</p>
 		</description>
 		<sheet>
 			<description>You gain the following benefits.</description>
@@ -72,7 +72,7 @@
 			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SPEAK_WITH_ANIMALS" alt="Emerald Enclave Fledgling"/>
 		</rules>
 	</element>
-	<element name="Intelligence" type="Feat Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_FEATURE_EMERALD_ENCLAVE_FLEDGLING_SPEAK_WITH_ANIMALS_INTELLIGENCE">
+	<element name="Intelligence" type="Feat Feature" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_FEATURE_EMERALD_ENCLAVE_FLEDGLING_SPEAK_WITH_ANIMALS_INTELLIGENCE">
 		<compendium display="false" />
 		<supports>Fledgling Speak with Animals</supports>
 		<description>
@@ -82,7 +82,7 @@
 			<description>You always have the Speak with Animals spell prepared and can cast it with any spell slots you have, using Intelligence as your spellcasting ability. When you cast this spell as a Ritual, its duration is 8 hours.</description>
 		</sheet>
 	</element>
-	<element name="Wisdom" type="Feat Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_FEATURE_EMERALD_ENCLAVE_FLEDGLING_SPEAK_WITH_ANIMALS_WISDOM">
+	<element name="Wisdom" type="Feat Feature" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_FEATURE_EMERALD_ENCLAVE_FLEDGLING_SPEAK_WITH_ANIMALS_WISDOM">
 		<compendium display="false" />
 		<supports>Fledgling Speak with Animals</supports>
 		<description>
@@ -92,7 +92,7 @@
 			<description>You always have the Speak with Animals spell prepared and can cast it with any spell slots you have, using Wisdom as your spellcasting ability. When you cast this spell as a Ritual, its duration is 8 hours.</description>
 		</sheet>
 	</element>
-	<element name="Charisma" type="Feat Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_FEATURE_EMERALD_ENCLAVE_FLEDGLING_SPEAK_WITH_ANIMALS_CHARISMA">
+	<element name="Charisma" type="Feat Feature" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_FEATURE_EMERALD_ENCLAVE_FLEDGLING_SPEAK_WITH_ANIMALS_CHARISMA">
 		<compendium display="false" />
 		<supports>Fledgling Speak with Animals</supports>
 		<description>
@@ -102,29 +102,29 @@
 			<description>You always have the Speak with Animals spell prepared and can cast it with any spell slots you have, using Charisma as your spellcasting ability. When you cast this spell as a Ritual, its duration is 8 hours.</description>
 		</sheet>
 	</element>
-	<element name="Tag Team" type="Feat Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_FEATURE_EMERALD_ENCLAVE_TAG_TEAM">
+	<element name="Tag Team" type="Feat Feature" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_FEATURE_EMERALD_ENCLAVE_TAG_TEAM">
 		<compendium display="false" />
 		<supports>Tag Team</supports>
 		<description>
-			<p>When you take the Help action, you can switch places with a willing ally within 5 feet of yourself as part of that same action. This movement doesn’t provoke Opportunity Attacks. You can’t use this benefit if the ally has the Incapacitated condition.</p>
+			<p>When you take the Help action, you can switch places with a willing ally within 5 feet of yourself as part of that same action. This movement doesnâ€™t provoke Opportunity Attacks. You canâ€™t use this benefit if the ally has the Incapacitated condition.</p>
 		</description>
 		<sheet>
-			<description>When you take the Help action, you can switch places with a willing ally who isn't Incapacitated within 5 feet of yourself as part of that same action. This movement doesn’t provoke Opportunity Attacks.</description>
+			<description>When you take the Help action, you can switch places with a willing ally who isn't Incapacitated within 5 feet of yourself as part of that same action. This movement doesnâ€™t provoke Opportunity Attacks.</description>
 		</sheet>
 	</element>
 
-	<element name="Harper Agent" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_HARPER_AGENT">
+	<element name="Harper Agent" type="Feat" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_HARPER_AGENT">
 		<supports>Origin</supports>
 		<prerequisite>Origin Feat, Forgotten Realms Campaign</prerequisite>
 		<description>
 			<p class="flavor">Origin Feat</p>
 			<p>You gain the following benefits.</p>
-			<p class="indent"><b><i>Thieves' Cant.</i></b> You know Thieves’ Cant.</p>
+			<p class="indent"><b><i>Thieves' Cant.</i></b> You know Thievesâ€™ Cant.</p>
 			<p class="indent"><b><i>Instrument Training.</i></b> You gain proficiency with a Musical Instrument of your choice.</p>
-			<p class="indent"><b><i>Distracting Melody.</i></b> When you take the Help action to assist an ally’s attack roll, the enemy you’re distracting can be within 30 feet of you, rather than within 5 feet of you, provided the enemy can see or hear you.</p>
+			<p class="indent"><b><i>Distracting Melody.</i></b> When you take the Help action to assist an allyâ€™s attack roll, the enemy youâ€™re distracting can be within 30 feet of you, rather than within 5 feet of you, provided the enemy can see or hear you.</p>
 		</description>
 		<sheet>
-			<description>When you take the Help action to assist an ally’s attack roll, the enemy you’re distracting can be within 30 feet of you, rather than within 5 feet of you, provided the enemy can see or hear you.</description>
+			<description>When you take the Help action to assist an allyâ€™s attack roll, the enemy youâ€™re distracting can be within 30 feet of you, rather than within 5 feet of you, provided the enemy can see or hear you.</description>
 		</sheet>
 		<rules>
 			<grant type="Language" id="ID_LANGUAGE_THIEVES_CANT" />
@@ -132,7 +132,7 @@
 		</rules>
 	</element>
 
-	<element name="Lords' Alliance Agent" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_LORDS_ALLIANCE_AGENT">
+	<element name="Lords' Alliance Agent" type="Feat" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_LORDS_ALLIANCE_AGENT">
 		<supports>Origin</supports>
 		<prerequisite>Origin Feat, Forgotten Realms Campaign</prerequisite>
 		<description>
@@ -149,7 +149,7 @@
 			<select type="Feat Feature" name="Reassert Honor" supports="Reassert Honor" default="ID_WOTC_FRHOF_FEAT_FEATURE_LORDS_ALLIANCE_AGENT_REASSERT_HONOR" />
 		</rules>
 	</element>
-	<element name="Inspiring Strike" type="Feat Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_FEATURE_LORDS_ALLIANCE_AGENT_INSPIRING_STRIKE">
+	<element name="Inspiring Strike" type="Feat Feature" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_FEATURE_LORDS_ALLIANCE_AGENT_INSPIRING_STRIKE">
 		<compendium display="false" />
 		<supports>Inspiring Strike</supports>
 		<description>
@@ -159,7 +159,7 @@
 			<description>when you score a Critical Hit against a creature, you can choose an ally within 30 feet of yourself who can see or hear you. That ally gains Heroic Inspiration.</description>
 		</sheet>
 	</element>
-	<element name="Reassert Honor" type="Feat Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_FEATURE_LORDS_ALLIANCE_AGENT_REASSERT_HONOR">
+	<element name="Reassert Honor" type="Feat Feature" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_FEATURE_LORDS_ALLIANCE_AGENT_REASSERT_HONOR">
 		<compendium display="false" />
 		<supports>Reassert Honor</supports>
 		<description>
@@ -170,31 +170,31 @@
 		</sheet>
 	</element>
 
-	<element name="Purple Dragon Rook" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_PURPLE_DRAGON_ROOK">
+	<element name="Purple Dragon Rook" type="Feat" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_PURPLE_DRAGON_ROOK">
 		<supports>Origin</supports>
 		<prerequisite>Origin Feat, Forgotten Realms Campaign</prerequisite>
 		<description>
 			<p class="flavor">Origin Feat</p>
 			<p>You gain the following benefits.</p>
 			<p class="indent"><b><i>Entreat.</i></b> You gain proficiency in one of the following skills: <i>Insight, Performance,</i> or <i>Persuasion.</i></p>
-			<p class="indent"><b><i>Rallying Cry.</i></b> When you roll Initiative and don’t have the Incapacitated condition, you can choose a number of creatures equal to your Proficiency Bonus that you can see within 30 feet of yourself. Those creatures gain Heroic Inspiration.</p>
-			<p class="indent">Once you use this benefit, you can’t do so again until you finish a Long Rest.</p>
+			<p class="indent"><b><i>Rallying Cry.</i></b> When you roll Initiative and donâ€™t have the Incapacitated condition, you can choose a number of creatures equal to your Proficiency Bonus that you can see within 30 feet of yourself. Those creatures gain Heroic Inspiration.</p>
+			<p class="indent">Once you use this benefit, you canâ€™t do so again until you finish a Long Rest.</p>
 		</description>
 		<sheet usage="1/Long Rest">
-			<description>When you roll Initiative and don’t have the Incapacitated condition, choose up to {{proficiency}} creatures that you can see within 30 feet of yourself. Those creatures gain Heroic Inspiration.</description>
+			<description>When you roll Initiative and donâ€™t have the Incapacitated condition, choose up to {{proficiency}} creatures that you can see within 30 feet of yourself. Those creatures gain Heroic Inspiration.</description>
 		</sheet>
 		<rules>
 			<select type="Proficiency" name="Skill Proficiency (Purple Dragon Rook)" supports="ID_PROFICIENCY_SKILL_INSIGHT|ID_PROFICIENCY_SKILL_PERFORMANCE|ID_PROFICIENCY_SKILL_PERSUASION" />
 		</rules>
 	</element>
 
-	<element name="Spellfire Spark" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_SPELLFIRE_SPARK">
+	<element name="Spellfire Spark" type="Feat" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_SPELLFIRE_SPARK">
 		<supports>Origin</supports>
 		<prerequisite>Origin Feat, Forgotten Realms Campaign</prerequisite>
 		<description>
 			<p class="flavor">Origin Feat</p>
 			<p>You gain the following benefits.</p>
-			<p class="indent"><b><i>Magic Absorption.</i></b> Once per turn, when you take damage from a spell or magical effect, you reduce the total damage taken by 1d4. You can’t use this benefit if you have the Incapacitated condition.</p>
+			<p class="indent"><b><i>Magic Absorption.</i></b> Once per turn, when you take damage from a spell or magical effect, you reduce the total damage taken by 1d4. You canâ€™t use this benefit if you have the Incapacitated condition.</p>
 			<p class="indent"><b><i>Spellfire Flame.</i></b> You learn the <i>Sacred Flame</i> cantrip. Intelligence, Wisdom, or Charisma is your spellcasting ability for this spell (choose when you select this feat). You can also cast this cantrip as a Bonus Action a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.</p>
 		</description>
 		<sheet>
@@ -206,17 +206,17 @@
 			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SACRED_FLAME" alt="Spellfire Spark"/>
 		</rules>
 	</element>
-	<element name="Magic Absorption" type="Feat Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_FEATURE_SPELLFIRE_SPARK_MAGIC_ABSORPTION">
+	<element name="Magic Absorption" type="Feat Feature" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_FEATURE_SPELLFIRE_SPARK_MAGIC_ABSORPTION">
 		<compendium display="false" />
 		<supports>Magic Absorption</supports>
 		<description>
-			<p>Once per turn, when you take damage from a spell or magical effect, you reduce the total damage taken by 1d4. You can’t use this benefit if you have the Incapacitated condition.</p>
+			<p>Once per turn, when you take damage from a spell or magical effect, you reduce the total damage taken by 1d4. You canâ€™t use this benefit if you have the Incapacitated condition.</p>
 		</description>
 		<sheet usage="1/Turn">
 			<description>When you take damage from a spell or magical effect and don't have the Incapacitated condition, you reduce the total damage taken by 1d4.</description>
 		</sheet>
 	</element>
-	<element name="Intelligence" type="Feat Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_FEATURE_SPELLFIRE_SPARK_SPELLFIRE_FLAME_INTELLIGENCE">
+	<element name="Intelligence" type="Feat Feature" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_FEATURE_SPELLFIRE_SPARK_SPELLFIRE_FLAME_INTELLIGENCE">
 		<compendium display="false" />
 		<supports>Spellfire Flame</supports>
 		<description>
@@ -226,7 +226,7 @@
 			<description>You can cast Sacred Flame as a Bonus Action, using Intelligence as your spellcasting ability.</description>
 		</sheet>
 	</element>
-	<element name="Wisdom" type="Feat Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_FEATURE_SPELLFIRE_SPARK_SPELLFIRE_FLAME_WISDOM">
+	<element name="Wisdom" type="Feat Feature" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_FEATURE_SPELLFIRE_SPARK_SPELLFIRE_FLAME_WISDOM">
 		<compendium display="false" />
 		<supports>Spellfire Flame</supports>
 		<description>
@@ -236,7 +236,7 @@
 			<description>You can cast Sacred Flame as a Bonus Action, using Wisdom as your spellcasting ability.</description>
 		</sheet>
 	</element>
-	<element name="Charisma" type="Feat Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_FEATURE_SPELLFIRE_SPARK_SPELLFIRE_FLAME_CHARISMA">
+	<element name="Charisma" type="Feat Feature" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_FEATURE_SPELLFIRE_SPARK_SPELLFIRE_FLAME_CHARISMA">
 		<compendium display="false" />
 		<supports>Spellfire Flame</supports>
 		<description>
@@ -247,13 +247,13 @@
 		</sheet>
 	</element>
 
-	<element name="Tyro of the Gauntlet" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_TYRO_OF_THE_GAUNTLET">
+	<element name="Tyro of the Gauntlet" type="Feat" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_TYRO_OF_THE_GAUNTLET">
 		<supports>Origin</supports>
 		<prerequisite>Origin Feat, Forgotten Realms Campaign</prerequisite>
 		<description>
 			<p class="flavor">Origin Feat</p>
 			<p>You gain the following benefits.</p>
-			<p class="indent"><b><i>Stand as One.</i></b> When an ally within 5 feet of you is subjected to an effect that would push or pull it, you can take a Reaction to prevent that ally from being pushed or pulled. To receive this benefit, the ally can’t have the Incapacitated condition.</p>
+			<p class="indent"><b><i>Stand as One.</i></b> When an ally within 5 feet of you is subjected to an effect that would push or pull it, you can take a Reaction to prevent that ally from being pushed or pulled. To receive this benefit, the ally canâ€™t have the Incapacitated condition.</p>
 			<p class="indent"><b><i>Vigilant.</i></b> When you take the Ready action, the next attack roll made against you has Disadvantage before the start of your next turn.</p>
 		</description>
 		<sheet>
@@ -264,17 +264,17 @@
 			<select type="Feat Feature" name="Vigilant" supports="Vigilant" default="ID_WOTC_FRHOF_FEAT_FEATURE_TYRO_OF_THE_GAUNTLET_VIGILANT" />
 		</rules>
 	</element>
-	<element name="Stand as One" type="Feat Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_FEATURE_TYRO_OF_THE_GAUNTLET_STAND_AS_ONE">
+	<element name="Stand as One" type="Feat Feature" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_FEATURE_TYRO_OF_THE_GAUNTLET_STAND_AS_ONE">
 		<compendium display="false" />
 		<supports>Stand as One</supports>
 		<description>
-			<p>When an ally within 5 feet of you is subjected to an effect that would push or pull it, you can take a Reaction to prevent that ally from being pushed or pulled. To receive this benefit, the ally can’t have the Incapacitated condition.</p>
+			<p>When an ally within 5 feet of you is subjected to an effect that would push or pull it, you can take a Reaction to prevent that ally from being pushed or pulled. To receive this benefit, the ally canâ€™t have the Incapacitated condition.</p>
 		</description>
 		<sheet action="Reaction">
 			<description>When an ally within 5 feet of you without the Incapacitated condition is subjected to an effect that would push or pull it, you can prevent that ally from being pushed or pulled.</description>
 		</sheet>
 	</element>
-	<element name="Vigilant" type="Feat Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_FEATURE_TYRO_OF_THE_GAUNTLET_VIGILANT">
+	<element name="Vigilant" type="Feat Feature" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_FEATURE_TYRO_OF_THE_GAUNTLET_VIGILANT">
 		<compendium display="false" />
 		<supports>Vigilant</supports>
 		<description>
@@ -285,7 +285,7 @@
 		</sheet>
 	</element>
 
-	<element name="Zhentarim Ruffian" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_ZHENTARIM_RUFFIAN">
+	<element name="Zhentarim Ruffian" type="Feat" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_ZHENTARIM_RUFFIAN">
 		<supports>Origin</supports>
 		<prerequisite>Origin Feat, Forgotten Realms Campaign</prerequisite>
 		<description>
@@ -302,7 +302,7 @@
 			<select type="Feat Feature" name="Family First" supports="Family First" default="ID_WOTC_FRHOF_FEAT_FEATURE_ZHENTARIM_RUFFIAN_FAMILY_FIRST" />
 		</rules>
 	</element>
-	<element name="Exploit Opening" type="Feat Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_FEATURE_ZHENTARIM_RUFFIAN_EXPLOIT_OPENING">
+	<element name="Exploit Opening" type="Feat Feature" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_FEATURE_ZHENTARIM_RUFFIAN_EXPLOIT_OPENING">
 		<compendium display="false" />
 		<supports>Exploit Opening</supports>
 		<description>
@@ -312,7 +312,7 @@
 			<description>When you roll damage for an Opportunity Attack, you can roll the damage dice twice and use either roll against the target.</description>
 		</sheet>
 	</element>
-	<element name="Family First" type="Feat Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_WOTC_FRHOF_FEAT_FEATURE_ZHENTARIM_RUFFIAN_FAMILY_FIRST">
+	<element name="Family First" type="Feat Feature" source="Forgotten Realms: Heroes of FaerÃ»n" id="ID_WOTC_FRHOF_FEAT_FEATURE_ZHENTARIM_RUFFIAN_FAMILY_FIRST">
 		<compendium display="false" />
 		<supports>Family First</supports>
 		<description>
@@ -324,3 +324,4 @@
 	</element>
 
 </elements>
+

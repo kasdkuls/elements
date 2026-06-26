@@ -1,15 +1,15 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Rings</name>
-		<description>Magical Rings from the Dungeon Master’s Guide 2024</description>
+		<description>Magical Rings from the Dungeon Masterâ€™s Guide 2024</description>
 		<author url="https://marketplace.dndbeyond.com/core-rules/3710000?pid=DB3710000">Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="items-rings.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/core/dungeon-masters-guide-2024/items/items-rings.xml" />
+			<file name="items-rings.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/core/dungeon-masters-guide-2024/items/items-rings.xml" />
 		</update>
 	</info>
 
-	<element name="Ring of Animal Influence" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_ANIMAL_INFLUENCE">
+	<element name="Ring of Animal Influence" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_ANIMAL_INFLUENCE">
 		<description>
 			<p>This ring has 3 charges, and it regains 1d3 expended charges daily at dawn. While wearing the ring, you can expend 1 charge to cast one of the following spells (save DC 13) from it:</p>
 			<ul>
@@ -36,7 +36,7 @@
 			<set name="charges">3</set>
 		</setters>
 	</element>
-	<element name="Ring of Djinni Summoning" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_DJINNI_SUMMONING">
+	<element name="Ring of Djinni Summoning" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_DJINNI_SUMMONING">
 		<description>
 			<p>While wearing this ring, you can take a Magic action to summon a particular Djinni from the Elemental Plane of Air. The djinni appears in an unoccupied space you choose within 120 feet of yourself. It remains as long as you maintain Concentration, to a maximum of 1 hour, or until it drops to 0 Hit Points.</p>
 			<p class="indent">While summoned, the djinni is Friendly to you and your allies, and it obeys your commands. If you fail to command it, the djinni defends itself against attackers but takes no other actions.</p>
@@ -53,7 +53,7 @@
 		</setters>
 	</element>
 
-	<element name="Ring of Air Elemental Command" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_AIR_ELEMENTAL_COMMAND">
+	<element name="Ring of Air Elemental Command" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_AIR_ELEMENTAL_COMMAND">
 		<description>
 			<p>This <i>Ring of Elemental Command</i> is linked to the Elemental Plane of Air. Every <i>Ring of Elemental Command</i> has the following two properties:</p>
 			<ul>
@@ -91,7 +91,7 @@
 			<grant type="Language" id="ID_LANGUAGE_PRIMORDIAL" />
 			</rules>
 	</element>
-	<element name="Ring of Earth Elemental Command" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_EARTH_ELEMENTAL_COMMAND">
+	<element name="Ring of Earth Elemental Command" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_EARTH_ELEMENTAL_COMMAND">
 		<description>
 			<p>This <i>Ring of Elemental Command</i> is linked to the Elemental Plane of Earth. Every <i>Ring of Elemental Command</i> has the following two properties:</p>
 			<ul>
@@ -128,7 +128,7 @@
 			<grant type="Language" id="ID_LANGUAGE_PRIMORDIAL" />
 		</rules>
 	</element>
-	<element name="Ring of Fire Elemental Command" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_FIRE_ELEMENTAL_COMMAND">
+	<element name="Ring of Fire Elemental Command" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_FIRE_ELEMENTAL_COMMAND">
 		<description>
 			<p>This <i>Ring of Elemental Command</i> is linked to the Elemental Plane of Fire. Every <i>Ring of Elemental Command</i> has the following two properties:</p>
 			<ul>
@@ -165,7 +165,7 @@
 			<grant type="Language" id="ID_LANGUAGE_PRIMORDIAL" />
 		</rules>
 	</element>
-	<element name="Ring of Water Elemental Command" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_WATER_ELEMENTAL_COMMAND">
+	<element name="Ring of Water Elemental Command" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_WATER_ELEMENTAL_COMMAND">
 		<description>
 			<p>This <i>Ring of Elemental Command</i> is linked to the Elemental Plane of Water. Every <i>Ring of Elemental Command</i> has the following two properties:</p>
 			<ul>
@@ -206,7 +206,7 @@
 		</rules>
 	</element>
 
-	<element name="Ring of Evasion" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_EVASION">
+	<element name="Ring of Evasion" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_EVASION">
 		<description>
 			<p>This ring has 3 charges, and it regains 1d3 expended charges daily at dawn. When you fail a Dexterity saving throw while wearing the ring, you can take a Reaction to expend 1 charge to succeed on that save instead.</p>
 		</description>
@@ -220,7 +220,7 @@
 			<set name="charges">3</set>
 		</setters>
 	</element>
-	<element name="Ring of Feather Falling" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_FEATHER_FALLING">
+	<element name="Ring of Feather Falling" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_FEATHER_FALLING">
 		<description>
 			<p>When you fall while wearing this ring, you descend 60 feet per round and take no damage from falling.</p>
 		</description>
@@ -233,7 +233,7 @@
 			<set name="rarity">Rare</set>
 		</setters>
 	</element>
-	<element name="Ring of Free Action" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_FREE_ACTION">
+	<element name="Ring of Free Action" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_FREE_ACTION">
 		<description>
 			<p>While you wear this ring, Difficult Terrain doesn't cost you extra movement. In addition, magic can neither reduce any of your Speeds nor cause you to have the Paralyzed or Restrained condition.</p>
 		</description>
@@ -246,7 +246,7 @@
 			<set name="rarity">Rare</set>
 		</setters>
 	</element>
-	<element name="Ring of Invisibility" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_INVISIBILITY">
+	<element name="Ring of Invisibility" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_INVISIBILITY">
 		<description>
 			<p>While wearing this ring, you can take a Magic action to give yourself the Invisible condition. You remain Invisible until the ring is removed or until you take a Bonus Action to become visible again.</p>
 		</description>
@@ -259,7 +259,7 @@
 			<set name="rarity">Legendary</set>
 		</setters>
 	</element>
-	<element name="Ring of Jumping" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_JUMPING">
+	<element name="Ring of Jumping" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_JUMPING">
 		<description>
 			<p>While wearing this ring, you can cast the <i>Jump</i> spell from it, but can target only yourself when you do so.</p>
 			<div class="reference">
@@ -276,7 +276,7 @@
 			<set name="attunement">true</set>
 		</setters>
 	</element>
-	<element name="Ring of Mind Shielding" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_MIND_SHIELDING">
+	<element name="Ring of Mind Shielding" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_MIND_SHIELDING">
 		<description>
 			<p>While wearing this ring, you are immune to magic that allows other creatures to read your thoughts, determine whether you are lying, know your alignment, or know your creature type. Creatures can telepathically communicate with you only if you allow it.</p>
 			<p class="indent">You can take a Magic action to cause the ring to become imperceptible until you take another Magic action to make it perceptible, until you remove the ring, or until you die.</p>
@@ -291,7 +291,7 @@
 			<set name="rarity">Uncommon</set>
 		</setters>
 	</element>
-	<element name="Ring of Protection" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_PROTECTION">
+	<element name="Ring of Protection" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_PROTECTION">
 		<description>
 			<p>You gain a +1 bonus to Armor Class and saving throws while wearing this ring.</p>
 		</description>
@@ -313,7 +313,7 @@
 			<stat name="charisma:save:misc" value="1" />
 		</rules>
 	</element>
-	<element name="Ring of Regeneration" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_REGENERATION">
+	<element name="Ring of Regeneration" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_REGENERATION">
 		<description>
 			<p>While wearing this ring, you regain 1d6 Hit Points every 10 minutes if you have at least 1 Hit Point. If you lose a body part, the ring causes the missing part to regrow and return to full functionality after 1d6 + 1 days if you have at least 1 Hit Point the whole time.</p>
 		</description>
@@ -327,7 +327,7 @@
 		</setters>
 	</element>
 
-	<element name="Ring of Resistance, Acid" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_RESISTANCE_ACID">
+	<element name="Ring of Resistance, Acid" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_RESISTANCE_ACID">
 		<description>
 			<p>You have Resistance to Acid damage while wearing this ring. The ring is set with pearl.</p>
 		</description>
@@ -343,7 +343,7 @@
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_ACID" />
 		</rules>
 	</element>
-	<element name="Ring of Resistance, Cold" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_RESISTANCE_COLD">
+	<element name="Ring of Resistance, Cold" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_RESISTANCE_COLD">
 		<description>
 			<p>You have Resistance to Cold damage while wearing this ring. The ring is set with tourmaline.</p>
 		</description>
@@ -359,7 +359,7 @@
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_COLD" />
 		</rules>
 	</element>
-	<element name="Ring of Resistance, Fire" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_RESISTANCE_FIRE">
+	<element name="Ring of Resistance, Fire" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_RESISTANCE_FIRE">
 		<description>
 			<p>You have Resistance to Fire damage while wearing this ring. The ring is set with garnet.</p>
 		</description>
@@ -375,7 +375,7 @@
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FIRE" />
 		</rules>
 	</element>
-	<element name="Ring of Resistance, Force" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_RESISTANCE_FORCE">
+	<element name="Ring of Resistance, Force" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_RESISTANCE_FORCE">
 		<description>
 			<p>You have Resistance to Force damage while wearing this ring. The ring is set with sapphire.</p>
 		</description>
@@ -391,7 +391,7 @@
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FORCE" />
 		</rules>
 	</element>
-	<element name="Ring of Resistance, Lightning" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_RESISTANCE_LIGHTNING">
+	<element name="Ring of Resistance, Lightning" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_RESISTANCE_LIGHTNING">
 		<description>
 			<p>You have Resistance to Lightning damage while wearing this ring. The ring is set with citrine.</p>
 		</description>
@@ -407,7 +407,7 @@
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_LIGHTNING" />
 		</rules>
 	</element>
-	<element name="Ring of Resistance, Necrotic" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_RESISTANCE_NECROTIC">
+	<element name="Ring of Resistance, Necrotic" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_RESISTANCE_NECROTIC">
 		<description>
 			<p>You have Resistance to Necrotic damage while wearing this ring. The ring is set with jet.</p>
 		</description>
@@ -423,7 +423,7 @@
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_NECROTIC" />
 		</rules>
 	</element>
-	<element name="Ring of Resistance, Poison" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_RESISTANCE_POISON">
+	<element name="Ring of Resistance, Poison" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_RESISTANCE_POISON">
 		<description>
 			<p>You have Resistance to Poison damage while wearing this ring. The ring is set with amethyst.</p>
 		</description>
@@ -439,7 +439,7 @@
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_POISON" />
 		</rules>
 	</element>
-	<element name="Ring of Resistance, Psychic" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_RESISTANCE_PSYCHIC">
+	<element name="Ring of Resistance, Psychic" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_RESISTANCE_PSYCHIC">
 		<description>
 			<p>You have Resistance to Psychic damage while wearing this ring. The ring is set with jade.</p>
 		</description>
@@ -455,7 +455,7 @@
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_PSYCHIC" />
 		</rules>
 	</element>
-	<element name="Ring of Resistance, Radiant" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_RESISTANCE_RADIANT">
+	<element name="Ring of Resistance, Radiant" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_RESISTANCE_RADIANT">
 		<description>
 			<p>You have Resistance to Radiant damage while wearing this ring. The ring is set with topaz.</p>
 		</description>
@@ -471,7 +471,7 @@
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_RADIANT" />
 		</rules>
 	</element>
-	<element name="Ring of Resistance, Thunder" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_RESISTANCE_THUNDER">
+	<element name="Ring of Resistance, Thunder" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_RESISTANCE_THUNDER">
 		<description>
 			<p>You have Resistance to Thunder damage while wearing this ring. The ring is set with spinel.</p>
 		</description>
@@ -488,7 +488,7 @@
 		</rules>
 	</element>
 
-	<element name="Ring of Shooting Stars" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_SHOOTING_STARS" >
+	<element name="Ring of Shooting Stars" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_SHOOTING_STARS" >
 		<description>
 			<p>You can cast <i>Dancing Lights</i> or <i>Light</i> from the ring.</p>
 			<p>The ring has 6 charges and regains 1d6 expended charges daily at dawn. You can expend its charges to use the properties below.</p>
@@ -528,7 +528,7 @@
 			<set name="charges">6</set>
 		</setters>
 	</element>
-	<element name="Ring of Spell Storing" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_SPELL_STORING">
+	<element name="Ring of Spell Storing" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_SPELL_STORING">
 		<description>
 			<p>This ring stores spells cast into it, holding them until the attuned wearer uses them. The ring can store up to 5 levels worth of spells at a time. When found, it contains 1d6 - 1 levels of stored spells chosen by the DM.</p>
 			<p class="indent">Any creature can cast a spell of level 1 through 5 into the ring by touching the ring as the spell is cast. The spell has no effect other than to be stored in the ring. If the ring can't hold the spell, the spell is expended without effect. The level of the slot used to cast the spell determines how much space it uses.</p>
@@ -543,7 +543,7 @@
 			<set name="rarity">Rare</set>
 		</setters>
 	</element>
-	<element name="Ring of Spell Turning" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_SPELL_TURNING">
+	<element name="Ring of Spell Turning" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_SPELL_TURNING">
 		<description>
 			<p>While wearing this ring, you have Advantage on saving throws against spells. If you succeed on the save for a spell of level 7 or lower, the spell has no effect on you. If that spell targeted only you and didn't create an area of effect, you can take a Reaction to deflect the spell back at the spell's caster; the caster must make a saving throw against the spell using their own spell save DC.</p>
 		</description>
@@ -556,7 +556,7 @@
 			<set name="rarity">Legendary</set>
 		</setters>
 	</element>
-	<element name="Ring of Swimming" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_SWIMMING">
+	<element name="Ring of Swimming" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_SWIMMING">
 		<description>
 			<p>You have a Swim Speed of 40 feet while wearing this ring.</p>
 		</description>
@@ -571,7 +571,7 @@
 			<stat name="speed:swim" value="40" bonus="base" />
 		</rules>
 	</element>
-	<element name="Ring of Telekinesis" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_TELEKINESIS">
+	<element name="Ring of Telekinesis" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_TELEKINESIS">
 		<description>
 			<p>While wearing this ring, you can cast <i>Telekinesis</i> from it.</p>
 			<div class="reference">
@@ -587,7 +587,7 @@
 			<set name="rarity">Very Rare</set>
 		</setters>
 	</element>
-	<element name="Ring of the Ram" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_THE_RAM">
+	<element name="Ring of the Ram" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_THE_RAM">
 		<description>
 			<p>This ring has 3 charges and regains 1d3 expended charges daily at dawn. While wearing the ring, you can take a Magic action to expend 1 to 3 charges to make a ranged spell attack against one creature you can see within 60 feet of yourself. The ring produces a spectral ram's head and makes its attack roll with a +7 bonus. On a hit, for each charge you spend, the target takes 2d10 Force damage and is pushed 5 feet away from you.</p>
 			<p class="indent">Alternatively, you can expend 1 to 3 of the ring's charges as a Magic action to try to break a nonmagical object you can see within 60 feet of yourself that isn't being worn or carried. The ring makes a Strength check with a +5 bonus for each charge you spend.</p>
@@ -602,7 +602,7 @@
 			<set name="charges">3</set>
 		</setters>
 	</element>
-	<element name="Ring of Three Wishes" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_THREE_WISHES">
+	<element name="Ring of Three Wishes" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_THREE_WISHES">
 		<description>
 			<p>While wearing this ring, you can expend 1 of its 3 charges to cast <i>Wish</i> from it. The ring becomes nonmagical when you use the last charge.</p>
 			<div class="reference">
@@ -618,7 +618,7 @@
 			<set name="charges">3</set>
 		</setters>
 	</element>
-	<element name="Ring of Warmth" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_WARMTH">
+	<element name="Ring of Warmth" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_WARMTH">
 		<description>
 			<p>If you take Cold damage while wearing this ring, the ring reduces the damage you take by 2d8.</p>
 			<p class="indent">In addition, while wearing this ring, you and everything you wear and carry are unharmed by temperatures of 0 degrees Fahrenheit or lower.</p>
@@ -632,7 +632,7 @@
 			<set name="rarity">Uncommon</set>
 		</setters>
 	</element>
-	<element name="Ring of Water Walking" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_WATER_WALKING">
+	<element name="Ring of Water Walking" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_WATER_WALKING">
 		<description>
 			<p>While wearing this ring, you cast <i>Water Walk</i> from it, targeting only yourself.</p>
 			<div class="reference">
@@ -647,7 +647,7 @@
 			<set name="rarity">Uncommon</set>
 		</setters>
 	</element>
-	<element name="Ring of X-ray Vision" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_XRAY_VISION">
+	<element name="Ring of X-ray Vision" type="Magic Item" source="Dungeon Masterâ€™s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_XRAY_VISION">
 		<description>
 			<p>While wearing this ring, you can take a Magic action to gain X-ray vision with a range of 30 feet for 1 minute. To you, solid objects within that radius appear transparent and don't prevent light from passing through them. The vision can penetrate 1 foot of stone, 1 inch of common metal, or up to 3 feet of wood or dirt. Thicker substances or a thin sheet of lead block the vision.</p>
 			<p class="indent">Whenever you use the ring again before taking a Long Rest, you must succeed on a DC 15 Constitution saving throw or gain 1 Exhaustion level.</p>

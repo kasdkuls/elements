@@ -1,9 +1,9 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Planar Philosopher Background</name>
 		<update version="0.0.1">
-			<file name="background-planar-philosopher.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/sigil-and-the-outlands/backgrounds/background-planar-philosopher.xml" />
+			<file name="background-planar-philosopher.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/supplements/sigil-and-the-outlands/backgrounds/background-planar-philosopher.xml" />
 		</update>
 	</info>
 
@@ -107,3 +107,4 @@
 		</rules>
 	</element>
 </elements>
+

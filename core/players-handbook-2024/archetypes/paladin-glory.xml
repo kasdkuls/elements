@@ -1,15 +1,15 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <elements>
 	<info>
 		<name>Oath of Glory</name>
-		<description>The Oath of Glory subclass from the Player’s Handbook 2024.</description>
+		<description>The Oath of Glory subclass from the Playerâ€™s Handbook 2024.</description>
 		<author url="https://dndstore.wizards.com/us/en/product/1001494/2024-player-s-handbook-digital-plus-physical-bundle">Wizards of the Coast</author>
 		<update version="0.0.1">
-			<file name="paladin-glory.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/core/players-handbook-2024/archetypes/paladin-glory.xml" />
+			<file name="paladin-glory.xml" url="https://raw.githubusercontent.com/kasdkuls/elements/2024e/core/players-handbook-2024/archetypes/paladin-glory.xml" />
 		</update>
 	</info>
 
-	<element name="Oath of Glory" type="Archetype" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_PALADIN_OATH_OF_GLORY">
+	<element name="Oath of Glory" type="Archetype" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_PALADIN_OATH_OF_GLORY">
 		<supports>Paladin Subclass</supports>
 		<description>
 			<p class="flavor">Strive for the Heights of Heroism</p>
@@ -38,7 +38,7 @@
 		</rules>
 	</element>
 
-	<element name="Level 3: Inspiring Smite" type="Archetype Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_GLORY_INSPIRING_SMITE">
+	<element name="Level 3: Inspiring Smite" type="Archetype Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_GLORY_INSPIRING_SMITE">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_PALADIN_OATH_OF_GLORY_INSPIRING_SMITE</requirements>
 		<description>
 			<p>Immediately after you cast <i>Divine Smite</i> you can expend one use of your Channel Divinity and distribute Temporary Hit Points to creatures of your choice within 30 feet of yourself, which can include you. The total number of Temporary Hit Points equals 2d8 plus your Paladin level, divided among the chosen creatures however you like.</p>
@@ -48,7 +48,7 @@
 		</sheet>
 	</element>
 
-	<element name="Level 3: Oath Spells" type="Archetype Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_GLORY_OATH_SPELLS">
+	<element name="Level 3: Oath Spells" type="Archetype Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_GLORY_OATH_SPELLS">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_PALADIN_OATH_OF_GLORY_OATH_SPELLS</requirements>
 		<description>
 			<p>The magic of your oath ensures you always have certain spells ready; when you reach a Paladin level specified in the Oath of Glory Spells table, you thereafter always have the listed spells prepared.</p>
@@ -79,7 +79,7 @@
 		</rules>
 	</element>
 
-	<element name="Level 3: Peerless Athlete" type="Archetype Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_GLORY_PEERLESS_ATHLETE">
+	<element name="Level 3: Peerless Athlete" type="Archetype Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_GLORY_PEERLESS_ATHLETE">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_PALADIN_OATH_OF_GLORY_PEERLESS_ATHLETE</requirements>
 		<description>
 			<p>As a Bonus Action, you can expend one use of your Channel Divinity to augment your athleticism. For 1 hour, you have Advantage on Strength (Athletics) and Dexterity (Acrobatics) checks, and the distance of your Long and High Jumps increases by 10 feet (this extra distance costs movement as normal).</p>
@@ -89,7 +89,7 @@
 		</sheet>
 	</element>
 
-	<element name="Level 7: Aura of Alacrity" type="Archetype Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_GLORY_AURA_OF_ALACRITY">
+	<element name="Level 7: Aura of Alacrity" type="Archetype Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_GLORY_AURA_OF_ALACRITY">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_PALADIN_OATH_OF_GLORY_AURA_OF_ALACRITY</requirements>
 		<description>
 			<p>Your Speed increases by 10 feet.</p>
@@ -103,7 +103,7 @@
 		</rules>
 	</element>
 
-	<element name="Level 15: Glorious Defense" type="Archetype Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_GLORY_GLORIOUS_DEFENSE">
+	<element name="Level 15: Glorious Defense" type="Archetype Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_GLORY_GLORIOUS_DEFENSE">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_PALADIN_OATH_OF_GLORY_GLORIOUS_DEFENSE</requirements>
 		<description>
 			<p>You can turn defense into a sudden strike. When you or another creature you can see within 10 feet of you is hit by an attack roll, you can take a Reaction to grant a bonus to the target's AC against that attack, potentially causing it to miss. The bonus equals your Charisma modifier (minimum of +1). If the attack misses, you can make one attack with a weapon against the attacker as part of this Reaction, if the attacker is within your weapon's range.</p>
@@ -120,19 +120,19 @@
 		</rules>
 	</element>
 
-	<element name="Level 20: Living Legend" type="Archetype Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_GLORY_LIVING_LEGEND">
+	<element name="Level 20: Living Legend" type="Archetype Feature" source="Playerâ€™s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_PALADIN_OATH_OF_GLORY_LIVING_LEGEND">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_PALADIN_OATH_OF_GLORY_LIVING_LEGEND</requirements>
 		<description>
-			<p>You can empower yourself with the legends—whether true or exaggerated—of your great deeds. As a Bonus Action, you gain the benefits below for 10 minutes. Once you use this feature, you can't use it again until you finish a Long Rest. You can also restore your use of it by expending a level 5 spell slot (no action required).</p>
+			<p>You can empower yourself with the legendsâ€”whether true or exaggeratedâ€”of your great deeds. As a Bonus Action, you gain the benefits below for 10 minutes. Once you use this feature, you can't use it again until you finish a Long Rest. You can also restore your use of it by expending a level 5 spell slot (no action required).</p>
 			<p class="indent"><b><i>Charismatic.</i></b> You are blessed with an otherworldly presence and have Advantage on all Charisma checks.</p>
 			<p class="indent"><b><i>Saving Throw Reroll.</i></b> If you fail a saving throw, you can take a Reaction to reroll it. You must use this new roll.</p>
 			<p class="indent"><b><i>Unerring Strike.</i></b> Once on each of your turns when you make an attack roll with a weapon and miss, you can cause that attack to hit instead.</p>
 		</description>
 		<sheet alt="Living Legend" action="Bonus Action" usage="1/Long Rest">
 			<description>For 10 minutes, you gain the following benefits: &#13;
-			• You have Advantage on all Charisma checks. &#13;
-			• If you fail a saving throw you can take a Reaction to reroll it. You must use this new roll. &#13;
-			• Once on each of your turns when you make an attack roll with a weapon and miss, you can cause that attack to hit instead. &#13;
+			â€¢ You have Advantage on all Charisma checks. &#13;
+			â€¢ If you fail a saving throw you can take a Reaction to reroll it. You must use this new roll. &#13;
+			â€¢ Once on each of your turns when you make an attack roll with a weapon and miss, you can cause that attack to hit instead. &#13;
 			You can expend a level 5 spell slot to use this feature again.</description>
 		</sheet>
 	</element>	
@@ -145,3 +145,4 @@
 	<element name="Glorious Defense Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_PALADIN_OATH_OF_GLORY_GLORIOUS_DEFENSE" />
 	<element name="Living Legend Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_PALADIN_OATH_OF_GLORY_LIVING_LEGEND" />
 </elements>
+
